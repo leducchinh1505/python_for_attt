@@ -265,7 +265,7 @@
    "False",
    "True",
    "None",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 1,
   "explanation": "Chuỗi so sánh theo thứ tự từ điển (Lexicographical order) dựa trên mã Unicode. 'a' (97) > 'A' (65) là True. Với '12' và '2', ký tự đầu tiên '1' có mã Unicode nhỏ hơn '2', nên '12' < '2' là True. True and True = True.",
@@ -589,7 +589,7 @@
    "Python",
    "P",
    "python",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 3,
   "explanation": "Chuỗi (string) trong Python là đối tượng bất biến (immutable). Bạn không thể thay đổi giá trị của từng ký tự bằng phép gán index. Hành động này sẽ gây ra TypeError.",
@@ -985,7 +985,7 @@
   "options": [
    "25",
    "105",
-   "TypeError",
+   "Báo lỗi TypeError",
    "1015"
   ],
   "answer": 3,
@@ -1054,9 +1054,9 @@
   "code": "s = \"BKHN\"\ns[0] = \"P\"\nprint(s)",
   "options": [
    "BKHN",
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "PKHN",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 3,
   "explanation": "String trong Python là đối tượng bất biến (immutable). Ta không thể thay đổi giá trị của một ký tự thông qua phép gán chỉ số. Điều này gây ra TypeError.",
@@ -1834,7 +1834,7 @@
   "options": [
    "Done",
    "DoneDone",
-   "SyntaxError",
+   "Báo lỗi SyntaxError",
    "Không in gì"
   ],
   "answer": 0,
@@ -1858,7 +1858,7 @@
    "None",
    "20",
    "10",
-   "IndexError"
+   "Báo lỗi IndexError"
   ],
   "answer": 1,
   "explanation": "Trong Python, một danh sách rỗng '[]' được coi là False (falsy). Do đó biểu thức 'if data' nhận giá trị False, x nhận giá trị sau 'else'.",
@@ -2119,7 +2119,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "score = 85\nif score > 70:\n    res = \"Khá\"\nelif score > 80:\n    res = \"Giỏi\"\nelse:\n    res = \"Trung bình\"\nprint(res)",
   "options": [
-   "SyntaxError",
+   "Báo lỗi SyntaxError",
    "Khá",
    "Khá\nGiỏi",
    "Giỏi"
@@ -2144,7 +2144,7 @@
   "options": [
    "18 not H",
    "18 is H",
-   "ZeroDivisionError",
+   "Báo lỗi ZeroDivisionError",
    "0 is H"
   ],
   "answer": 1,
@@ -2262,7 +2262,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "a = [1, 2]\nfor x in a:\n    a.append(x * 2)\n    if len(a) > 4: break\nprint(a)",
   "options": [
-   "RuntimeError",
+   "Báo lỗi RuntimeError",
    "[1, 2]",
    "[1, 2, 2, 4]",
    "[1, 2, 2, 4, 4]"
@@ -2411,7 +2411,7 @@
    "6",
    "5",
    "4",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 1,
   "explanation": "append thêm list [3, 4] như 1 phần tử duy nhất (độ dài tăng 1), extend nối từng phần tử của [5, 6] vào list (độ dài tăng 2). Tổng độ dài là 2 + 1 + 2 = 5.",
@@ -2686,7 +2686,7 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "a = [1, 2, 3]\nb = ['x', 'y']\nprint(list(zip(a, b)))",
   "options": [
-   "ValueError",
+   "Báo lỗi ValueError",
    "[(1, 'x'), (2, 'y'), (3, None)]",
    "[(1, 'x'), (2, 'y'), (3, 'y')]",
    "[(1, 'x'), (2, 'y')]"
@@ -2758,7 +2758,7 @@
   "options": [
    "99",
    "1",
-   "TypeError",
+   "Báo lỗi TypeError",
    "3"
   ],
   "answer": 1,
@@ -2782,7 +2782,7 @@
    "cherry",
    "apple",
    "banana",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Hàm sort sắp xếp list theo khóa (key) là phần tử thứ hai của mỗi tuple (x[1]). Tuple có giá trị nhỏ nhất là ('banana', 1), do đó phần tử đầu tiên sau khi sắp xếp là 'banana'.",
@@ -2828,7 +2828,7 @@
    "(1, 2, 3, 4)",
    "(1, 2, 3, 4, 1, 2, 3, 4)",
    "(4, 6)",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Toán tử cộng (+) trên tuple thực hiện phép nối (concatenation) hai tuple lại với nhau, tạo ra tuple mới (1, 2, 3, 4).",
@@ -2894,9 +2894,9 @@
   "question": "Kết quả của chương trình sau là gì?",
   "code": "x = (5)\ny = (5,)\nprint(type(x) == type(y))",
   "options": [
-   "SyntaxError",
+   "Báo lỗi SyntaxError",
    "True",
-   "TypeError",
+   "Báo lỗi TypeError",
    "False"
   ],
   "answer": 3,
@@ -2919,7 +2919,7 @@
   "options": [
    "50",
    "22",
-   "IndexError",
+   "Báo lỗi IndexError",
    "21"
   ],
   "answer": 3,
@@ -3035,7 +3035,7 @@
    "4",
    "10",
    "6",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "List comprehension [r[1] for r in m] lấy phần tử tại chỉ số 1 của mỗi dòng r. Đó là [2, 4]. Hàm sum([2, 4]) trả về 6.",
@@ -3059,7 +3059,7 @@
    "[1, 2, 3]",
    "None",
    "[3, 1, 2]",
-   "AttributeError"
+   "Báo lỗi AttributeError"
   ],
   "answer": 1,
   "explanation": "Phương thức sort() của list thực hiện sắp xếp tại chỗ (in-place) và luôn trả về giá trị None.",
@@ -3103,7 +3103,7 @@
   "code": "t = (1, [2, 3])\nt[1].append(4)\nprint(t)",
   "options": [
    "(1, 4)",
-   "TypeError",
+   "Báo lỗi TypeError",
    "(1, [2, 3, 4])",
    "(1, [2, 3], 4)"
   ],
@@ -3343,7 +3343,7 @@
   "options": [
    "2 [1, 2, 3, 1]",
    "1 [2, 3, 2, 1]",
-   "ValueError",
+   "Báo lỗi ValueError",
    "2 [1, 3, 2, 1]"
   ],
   "answer": 3,
@@ -3365,7 +3365,7 @@
   "code": "m = [[1, 2], [3, 4], [5, 6]]\nres = [sum(c) for c in zip(*m)]\nprint(res)",
   "options": [
    "[3, 7, 11]",
-   "TypeError",
+   "Báo lỗi TypeError",
    "[9, 12]",
    "[[1, 3, 5], [2, 4, 6]]"
   ],
@@ -3391,7 +3391,7 @@
    "None [1, 3, 4]",
    "[1, 3, 4] [3, 1, 4]",
    "[1, 3, 4] [1, 3, 4]",
-   "AttributeError"
+   "Báo lỗi AttributeError"
   ],
   "answer": 0,
   "explanation": "Phương thức sort() sắp xếp tại chỗ (in-place) và luôn trả về giá trị None. Biến nums bị thay đổi, nhưng res nhận giá trị None.",
@@ -3457,7 +3457,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "items = [1, 2, 3, 4, 5]\nfor x in items:\n    if x % 2 == 0:\n        items.remove(x)\nprint(items)",
   "options": [
-   "RuntimeError",
+   "Báo lỗi RuntimeError",
    "[1, 3, 4, 5]",
    "[1, 3, 5]",
    "[1, 2, 3, 4, 5]"
@@ -3480,8 +3480,8 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "t1 = (1)\nt2 = (1,)\nprint(type(t1) == type(t2))",
   "options": [
-   "TypeError",
-   "NameError",
+   "Báo lỗi TypeError",
+   "Báo lỗi NameError",
    "True",
    "False"
   ],
@@ -3504,7 +3504,7 @@
   "code": "tp = (1, [2, 3])\ntp[1].append(4)\nprint(tp)",
   "options": [
    "(1, [2, 3, 4])",
-   "TypeError",
+   "Báo lỗi TypeError",
    "(1, [2, 3], 4)",
    "(1, 2, 3, 4)"
   ],
@@ -3551,7 +3551,7 @@
   "code": "a = [1, 2]\nprint(a[2:])",
   "options": [
    "[]",
-   "IndexError",
+   "Báo lỗi IndexError",
    "[2]",
    "None"
   ],
@@ -3768,7 +3768,7 @@
   "options": [
    "5",
    "0",
-   "IndexError",
+   "Báo lỗi IndexError",
    "None"
   ],
   "answer": 0,
@@ -3987,7 +3987,7 @@
    "20",
    "121",
    "101",
-   "KeyError"
+   "Báo lỗi KeyError"
   ],
   "answer": 1,
   "explanation": "Phương thức get(key, default) trả về giá trị của key nếu tồn tại, ngược lại trả về default. d.get('age', 20) trả về 20 vì 'age' không có trong dict. d.get('id', 0) trả về 101. Tổng là 121.",
@@ -4123,7 +4123,7 @@
   "code": "text = 'PTIT'\ncount = {}\nfor char in text:\n    count[char] = count.get(char, 0) + 1\nprint(count['T'])",
   "options": [
    "1",
-   "KeyError",
+   "Báo lỗi KeyError",
    "0",
    "2"
   ],
@@ -4330,7 +4330,7 @@
   "code": "original = {'scores': [8, 9]}\ncopy_dict = original.copy()\ncopy_dict['scores'].append(10)\nprint(original['scores'])",
   "options": [
    "[8, 9]",
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "[8, 9, 10]",
    "None"
   ],
@@ -4491,9 +4491,9 @@
   "code": "d = {\"PTIT\": \"VN\"}\nprint(d[\"HUST\"])",
   "options": [
    "VN",
-   "KeyError",
+   "Báo lỗi KeyError",
    "None",
-   "SyntaxError"
+   "Báo lỗi SyntaxError"
   ],
   "answer": 1,
   "explanation": "Khi truy cập một khóa không tồn tại trong dictionary bằng cú pháp d[key], Python sẽ ném ra ngoại lệ KeyError.",
@@ -4514,7 +4514,7 @@
   "code": "d = {\"a\": 1, \"b\": 2}\nx = d.get(\"c\", 3) + d.get(\"a\", 0)\nprint(x)",
   "options": [
    "3",
-   "KeyError",
+   "Báo lỗi KeyError",
    "4",
    "1"
   ],
@@ -4539,7 +4539,7 @@
    "26",
    "USD",
    "25",
-   "KeyError"
+   "Báo lỗi KeyError"
   ],
   "answer": 0,
   "explanation": "Đây là dictionary lồng nhau. rates[\"USD\"] trả về dictionary {'buy': 25, 'sell': 26}, sau đó lấy tiếp khóa [\"sell\"] trả về 26.",
@@ -4559,10 +4559,10 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "d = {[1, 2]: \"numbers\"}\nprint(d)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "{[1, 2]: 'numbers'}",
-   "SyntaxError",
-   "KeyError"
+   "Báo lỗi SyntaxError",
+   "Báo lỗi KeyError"
   ],
   "answer": 0,
   "explanation": "Khóa của dictionary phải là kiểu dữ liệu hashable (không thể thay đổi như int, str, tuple). List là kiểu mutable nên không thể làm khóa, gây ra TypeError.",
@@ -4584,7 +4584,7 @@
   "options": [
    "1",
    "3",
-   "TypeError",
+   "Báo lỗi TypeError",
    "2"
   ],
   "answer": 3,
@@ -4675,7 +4675,7 @@
   "code": "info = {\"id\": \"B21\", \"gpa\": 3.5}\ninfo[\"gpa\"] = 3.8\nprint(info[\"gpa\"])",
   "options": [
    "None",
-   "TypeError",
+   "Báo lỗi TypeError",
    "3.8",
    "3.5"
   ],
@@ -4699,7 +4699,7 @@
   "options": [
    "2",
    "0",
-   "KeyError",
+   "Báo lỗi KeyError",
    "1"
   ],
   "answer": 0,
@@ -4842,7 +4842,7 @@
    "30",
    "10",
    "0",
-   "KeyError"
+   "Báo lỗi KeyError"
   ],
   "answer": 1,
   "explanation": "Phương thức get(key, default) trả về giá trị của khóa nếu tồn tại, ngược lại trả về giá trị mặc định. points.get(\"C\", 0) trả về 0 vì \"C\" không có trong dict. points.get(\"A\", 0) trả về 10. Tổng là 10.",
@@ -4862,9 +4862,9 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "info = {\"id\": \"S01\", [1, 2]: \"Group\"}\nprint(info[\"id\"])",
   "options": [
-   "TypeError",
-   "SyntaxError",
-   "KeyError",
+   "Báo lỗi TypeError",
+   "Báo lỗi SyntaxError",
+   "Báo lỗi KeyError",
    "S01"
   ],
   "answer": 0,
@@ -4887,7 +4887,7 @@
   "options": [
    "1",
    "2",
-   "KeyError",
+   "Báo lỗi KeyError",
    "3"
   ],
   "answer": 1,
@@ -4911,7 +4911,7 @@
   "options": [
    "6",
    "3",
-   "TypeError",
+   "Báo lỗi TypeError",
    "2"
   ],
   "answer": 1,
@@ -4932,7 +4932,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "d = {\"a\": 1, \"b\": 2}\nval = d.pop(\"c\", 3)\nprint(val, len(d))",
   "options": [
-   "KeyError",
+   "Báo lỗi KeyError",
    "3 1",
    "3 2",
    "None 2"
@@ -4955,7 +4955,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "x = {}\nprint(type(x))",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "<class 'set'>",
    "<class 'dict'>",
    "{}"
@@ -5048,7 +5048,7 @@
   "code": "counter = {}\nfor char in \"PTIT\":\n    counter[char] = counter.get(char, 0) + 1\nprint(counter[\"T\"])",
   "options": [
    "2",
-   "KeyError",
+   "Báo lỗi KeyError",
    "1",
    "0"
   ],
@@ -5071,7 +5071,7 @@
   "code": "d = {\"id\": 1}\nd[\"ID\"] = 2\nprint(len(d))",
   "options": [
    "2",
-   "KeyError",
+   "Báo lỗi KeyError",
    "Error",
    "1"
   ],
@@ -5260,9 +5260,9 @@
   "question": "Kết quả của đoạn chương trình sau là gì?",
   "code": "s1 = {1, 2, 3}\ns2 = {}\ntry:\n    print(s1 | s2)\nexcept Exception as e:\n    print(type(e).__name__)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "set()",
-   "KeyError",
+   "Báo lỗi KeyError",
    "{1, 2, 3}"
   ],
   "answer": 0,
@@ -5285,7 +5285,7 @@
   "options": [
    "5",
    "10",
-   "KeyError",
+   "Báo lỗi KeyError",
    "15"
   ],
   "answer": 1,
@@ -5308,7 +5308,7 @@
   "options": [
    "1",
    "3",
-   "RuntimeError",
+   "Báo lỗi RuntimeError",
    "2"
   ],
   "answer": 1,
@@ -5330,8 +5330,8 @@
   "code": "rates = {\"USD\": {\"buy\": 25, \"sell\": 26}, \"EUR\": {\"buy\": 27}}\nval = rates.get(\"EUR\").get(\"sell\", 30)\nval += rates.get(\"JPY\", {}).get(\"buy\", 5)\nprint(val)",
   "options": [
    "30",
-   "KeyError",
-   "AttributeError",
+   "Báo lỗi KeyError",
+   "Báo lỗi AttributeError",
    "35"
   ],
   "answer": 3,
@@ -5398,10 +5398,10 @@
   "question": "Chương trình sau phát sinh lỗi gì?",
   "code": "data = {}\ndata[(1, 2)] = \"A\"\ndata[[3, 4]] = \"B\"\nprint(data[(1, 2)])",
   "options": [
-   "KeyError",
+   "Báo lỗi KeyError",
    "A",
-   "SyntaxError",
-   "TypeError"
+   "Báo lỗi SyntaxError",
+   "Báo lỗi TypeError"
   ],
   "answer": 3,
   "explanation": "Khóa của dictionary phải là kiểu dữ liệu hashable (không thay đổi được). Tuple (1, 2) là hashable nên hợp lệ, nhưng List [3, 4] là unhashable (có thể thay đổi), do đó gây ra lỗi TypeError khi cố dùng làm khóa.",
@@ -5588,9 +5588,9 @@
   "code": "def thong_tin(ten, tuoi):\n    print(ten, tuoi)\n\nthong_tin(tuoi=20, ten=\"An\")",
   "options": [
    "An 20",
-   "TypeError",
+   "Báo lỗi TypeError",
    "20 An",
-   "SyntaxError"
+   "Báo lỗi SyntaxError"
   ],
   "answer": 0,
   "explanation": "Khi gọi hàm bằng đối số từ khóa (keyword arguments), thứ tự truyền vào không quan trọng, Python sẽ khớp tên biến trong lời gọi với tên tham số định nghĩa trong hàm.",
@@ -5612,7 +5612,7 @@
   "options": [
    "[1]\n[2]",
    "[1, 2]\n[2, 2]",
-   "TypeError",
+   "Báo lỗi TypeError",
    "[1]\n[1, 2]"
   ],
   "answer": 3,
@@ -5659,7 +5659,7 @@
    "<class 'tuple'> 6",
    "<class 'list'> 6",
    "<class 'dict'> 6",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Cú pháp `*args` gom tất cả các đối số vị trí thừa thành một tuple. Do đó `type(args)` là `<class 'tuple'>` và tổng là `6`.",
@@ -5704,7 +5704,7 @@
   "options": [
    "False",
    "[2, 4, 6, 8]",
-   "TypeError",
+   "Báo lỗi TypeError",
    "True"
   ],
   "answer": 0,
@@ -5749,7 +5749,7 @@
   "code": "def dem_lui(n):\n    if n <= 0:\n        return \"Done\"\n    return str(n) + \" \" + dem_lui(n - 2)\n\nprint(dem_lui(5))",
   "options": [
    "5 3 1",
-   "RecursionError",
+   "Báo lỗi RecursionError",
    "5 4 3 2 1 Done",
    "5 3 1 Done"
   ],
@@ -5985,7 +5985,7 @@
    "15",
    "4",
    "10",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Hàm đệ quy tính tổng tuple `args`. `tinh(1, 2, 3, 4)` -> `1 + tinh(2, 3, 4)` -> `1 + 2 + tinh(3, 4)` -> `1 + 2 + 3 + tinh(4)` -> `1 + 2 + 3 + 4 + tinh()` -> `10 + 0 = 10`.",
@@ -6053,8 +6053,8 @@
   "code": "n = 5\ndef update_n():\n    n = n + 1\n    print(n)\n\nupdate_n()",
   "options": [
    "5",
-   "UnboundLocalError",
-   "NameError",
+   "Báo lỗi UnboundLocalError",
+   "Báo lỗi NameError",
    "6"
   ],
   "answer": 1,
@@ -6075,7 +6075,7 @@
   "question": "Kết quả của chương trình sau là gì?",
   "code": "def show_data(*args):\n    print(type(args), args[0])\n\nshow_data(10, 20, 30)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "<class 'int'> 10",
    "<class 'tuple'> 10",
    "<class 'list'> 10"
@@ -6124,7 +6124,7 @@
    "Alo, An!",
    "Chào, An!",
    "An, Alo!",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Khi gọi hàm bằng đối số từ khóa (keyword arguments), thứ tự các đối số không quan trọng.",
@@ -6169,7 +6169,7 @@
   "options": [
    "13",
    "3",
-   "TypeError",
+   "Báo lỗi TypeError",
    "10"
   ],
   "answer": 0,
@@ -6214,10 +6214,10 @@
   "question": "Lỗi gì xảy ra trong đoạn code sau?",
   "code": "def test(a=1, b):\n    return a + b\n\nprint(test(2, 3))",
   "options": [
-   "NameError",
+   "Báo lỗi NameError",
    "5",
-   "TypeError",
-   "SyntaxError"
+   "Báo lỗi TypeError",
+   "Báo lỗi SyntaxError"
   ],
   "answer": 3,
   "explanation": "Trong định nghĩa hàm, các tham số có giá trị mặc định (default arguments) phải luôn nằm sau các tham số không có giá trị mặc định.",
@@ -6384,7 +6384,7 @@
   "options": [
    "[1]\n[10, 2]\n[1, 2, 3]",
    "[1]\n[10, 2]\n[1, 3]",
-   "RuntimeError",
+   "Báo lỗi RuntimeError",
    "[1]\n[10, 2]\n[3]"
   ],
   "answer": 1,
@@ -6407,8 +6407,8 @@
   "options": [
    "6",
    "5",
-   "NameError",
-   "UnboundLocalError"
+   "Báo lỗi NameError",
+   "Báo lỗi UnboundLocalError"
   ],
   "answer": 3,
   "explanation": "Bên trong hàm update_x, phép gán 'x =' làm cho x trở thành biến cục bộ. Tuy nhiên, vế phải 'x + 1' cố gắng truy cập x cục bộ trước khi nó được gán giá trị, dẫn đến UnboundLocalError. Muốn dùng x toàn cục phải khai báo 'global x'.",
@@ -6452,7 +6452,7 @@
   "code": "def my_func(a, b, *args):\n    return sum(args) + a + b\n\nprint(my_func(1, 2, 3, 4, 5))",
   "options": [
    "12",
-   "TypeError",
+   "Báo lỗi TypeError",
    "3",
    "15"
   ],
@@ -6685,7 +6685,7 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "import io\n\ncontent = \"10\\n20\\nabc\\n30\"\nf = io.StringIO(content)\ntotal = 0\nfor line in f:\n    try:\n        total += int(line.strip())\n    except ValueError:\n        continue\nprint(total)",
   "options": [
-   "ValueError",
+   "Báo lỗi ValueError",
    "30",
    "60",
    "0"
@@ -6712,7 +6712,7 @@
    "2 'Python\\n'",
    "3 'Python'",
    "3 'Python\\n'",
-   "IndexError"
+   "Báo lỗi IndexError"
   ],
   "answer": 2,
   "explanation": "readlines() trả về list các dòng và GIỮ NGUYÊN ký tự '\n' ở cuối mỗi dòng (trừ dòng cuối nếu file không kết thúc bằng xuống dòng). Có 3 dòng nên len là 3; dòng đầu là 'Python\n'. Muốn bỏ '\n' thì dùng line.strip() hoặc read().splitlines().",
@@ -6781,7 +6781,7 @@
   "code": "my_dict = {\"name\": \"Học viện\", \"year\": 1953}\ntry:\n    print(my_dict[\"location\"])\nexcept KeyError:\n    print(\"Lỗi Key\")\nexcept Exception:\n    print(\"Lỗi chung\")",
   "options": [
    "None",
-   "KeyError",
+   "Báo lỗi KeyError",
    "Lỗi chung",
    "Lỗi Key"
   ],
@@ -7063,7 +7063,7 @@
   "options": [
    "-5",
    "Neg",
-   "ValueError",
+   "Báo lỗi ValueError",
    "Error"
   ],
   "answer": 3,
@@ -7133,7 +7133,7 @@
    "30",
    "60",
    "40",
-   "ValueError"
+   "Báo lỗi ValueError"
   ],
   "answer": 2,
   "explanation": "Vòng lặp duyệt qua các phần tử. int(\"10\") = 10. int(\"20.5\") gây ra ValueError vì chuỗi chứa dấu chấm (không phải số nguyên), rơi vào block except cộng thêm 0. int(\"30\") = 30. Tổng là 10 + 0 + 30 = 40.",
@@ -7178,7 +7178,7 @@
   "code": "import json\nraw = '{\"code\": \"IT1\", \"scores\": [8, 9, 7]}'\ndata = json.loads(raw)\nres = sum(data[\"scores\"]) / len(data[\"scores\"])\nprint(f\"{data['code']}:{res:.1f}\")",
   "options": [
    "IT1:8",
-   "KeyError",
+   "Báo lỗi KeyError",
    "IT1:8.0",
    "IT1:24.0"
   ],
@@ -7227,7 +7227,7 @@
    "K-Error",
    "None",
    "V-Error",
-   "KeyError"
+   "Báo lỗi KeyError"
   ],
   "answer": 0,
   "explanation": "Khi truy cập một key không tồn tại trong dictionary bằng cú pháp d[key], Python sẽ ném ra ngoại lệ KeyError. Vì có khối except KeyError, chương trình in ra 'K-Error'.",
@@ -7321,7 +7321,7 @@
    "Age: 20",
    "Gen-Error",
    "T-Error",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Phép cộng giữa chuỗi (str) và số (int) gây ra TypeError. Vì TypeError được liệt kê trước Exception (lớp cha), nó sẽ bắt được lỗi này trước.",
@@ -7441,7 +7441,7 @@
   "code": "import json\ns = '{\"mon\": \"Python\", \"tin_chi\": 3}'\ntry:\n    data = json.loads(s)\n    print(data[\"Tin_chi\"])\nexcept KeyError:\n    print(\"Loi Key\")\nexcept json.JSONDecodeError:\n    print(\"Loi JSON\")",
   "options": [
    "Loi JSON",
-   "KeyError",
+   "Báo lỗi KeyError",
    "3",
    "Loi Key"
   ],
@@ -7539,7 +7539,7 @@
    "Không in gì",
    "Error 1",
    "Error 2",
-   "FileNotFoundError"
+   "Báo lỗi FileNotFoundError"
   ],
   "answer": 1,
   "explanation": "Khi mở file không tồn tại ở chế độ 'r', Python ném ra FileNotFoundError. Do except FileNotFoundError đứng trước, nó sẽ bắt được lỗi này.",
@@ -7560,7 +7560,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "data = [1, 0, \"2\"]\nfor x in data:\n    try:\n        print(10 // int(x), end=\" \")\n    except (ValueError, ZeroDivisionError):\n        print(\"E\", end=\" \")",
   "options": [
-   "ZeroDivisionError",
+   "Báo lỗi ZeroDivisionError",
    "10 E 5",
    "10 0 5",
    "10 E E"
@@ -7680,10 +7680,10 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "class Point:\n    def __init__(self, x, y):\n        self.x = x\n        self.y = y\np = Point(3, 4)\nprint(p.x + p.y)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "34",
    "7",
-   "AttributeError"
+   "Báo lỗi AttributeError"
   ],
   "answer": 2,
   "explanation": "p.x có giá trị 3 và p.y có giá trị 4. Phép toán p.x + p.y thực hiện 3 + 4 = 7.",
@@ -7706,7 +7706,7 @@
    "Dog",
    "None",
    "Buddy",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Đối tượng d được khởi tạo với name là \"Buddy\", câu lệnh print(d.name) in ra \"Buddy\".",
@@ -7727,7 +7727,7 @@
   "code": "class Cat:\n    def __init__(self, name):\n        self.name = name\n    def __str__(self):\n        return f\"Cat: {self.name}\"\nc = Cat(\"Miu\")\nprint(c)",
   "options": [
    "<__main__.Cat object>",
-   "TypeError",
+   "Báo lỗi TypeError",
    "Miu",
    "Cat: Miu"
   ],
@@ -7775,7 +7775,7 @@
    "5",
    "25",
    "10",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "m.val được gán bằng 5. Phương thức double() trả về val * 2 = 10.",
@@ -7821,7 +7821,7 @@
    "Rex Some sound",
    "None Woof",
    "Rex Woof",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Dog kế thừa Animal, lấy name là 'Rex'. Phương thức speak() bị ghi đè trả về 'Woof'. Kết quả là 'Rex Woof'.",
@@ -7887,7 +7887,7 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "class Item:\n    def __init__(self, name, price):\n        self.name = name\n        self.price = price\nitems = [Item(\"A\", 100), Item(\"B\", 50), Item(\"C\", 200)]\ntotal = sum(i.price for i in items)\nprint(total)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "150",
    "350.0",
    "350"
@@ -8005,7 +8005,7 @@
    "CBA",
    "ABC",
    "C",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 1,
   "explanation": "C gọi super().process() (tức B.process()), B gọi super().process() (tức A.process() trả về 'A'). Kết quả chuỗi nối thành 'ABC'.",
@@ -8119,8 +8119,8 @@
   "options": [
    "Mimi",
    "s.name",
-   "AttributeError",
-   "TypeError"
+   "Báo lỗi AttributeError",
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Trong Python, tham số đầu tiên của phương thức (thường đặt là self) chỉ là một quy ước đặt tên. Bạn có thể dùng bất kỳ tên biến nào (như 's'), Python vẫn hiểu đó là tham chiếu đến đối tượng hiện tại.",
@@ -8141,7 +8141,7 @@
   "question": "Giá trị in ra của chương trình là gì?",
   "code": "class A:\n    x = 1\n    def __init__(self):\n        self.x = 2\na = A()\nprint(a.x, A.x)",
   "options": [
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "2 2",
    "2 1",
    "1 1"
@@ -8166,8 +8166,8 @@
   "options": [
    "0",
    "None",
-   "TypeError",
-   "AttributeError"
+   "Báo lỗi TypeError",
+   "Báo lỗi AttributeError"
   ],
   "answer": 3,
   "explanation": "Đối tượng 's' đã được gán thuộc tính 'score', nhưng thuộc tính 'age' chưa bao giờ được định nghĩa hay gán giá trị, do đó Python tung ra lỗi AttributeError khi truy cập.",
@@ -8187,7 +8187,7 @@
   "question": "Kết quả của đoạn code này là gì?",
   "code": "class Box:\n    def __str__(self):\n        return \"Chiec hop\"\nb = Box()\nprint(b)",
   "options": [
-   "TypeError",
+   "Báo lỗi TypeError",
    "Box",
    "Chiec hop",
    "<__main__.Box object>"
@@ -8211,7 +8211,7 @@
   "code": "class P:\n    def f(self): return 10\nclass C(P):\n    def f(self): return super().f() + 5\nobj = C()\nprint(obj.f())",
   "options": [
    "10",
-   "RecursionError",
+   "Báo lỗi RecursionError",
    "15",
    "5"
   ],
@@ -8237,7 +8237,7 @@
    "1",
    "3",
    "2",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Danh sách L chứa các đối tượng Item. Phương thức sort với key là lambda lấy thuộc tính 'v' của từng đối tượng để so sánh. Sau khi sắp xếp, Item có v=1 nằm ở đầu danh sách.",
@@ -8258,10 +8258,10 @@
   "question": "Chương trình sau phát sinh lỗi gì?",
   "code": "class Dog:\n    def bark():\n        return \"Woof\"\nd = Dog()\nprint(d.bark())",
   "options": [
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "Woof",
-   "NameError",
-   "TypeError"
+   "Báo lỗi NameError",
+   "Báo lỗi TypeError"
   ],
   "answer": 3,
   "explanation": "Phương thức bark() được định nghĩa không có tham số self. Khi gọi d.bark(), Python tự động truyền đối tượng 'd' vào làm đối số đầu tiên, dẫn đến lỗi TypeError vì hàm không nhận đối số nào.",
@@ -8332,7 +8332,7 @@
    "1",
    "2",
    "0",
-   "AttributeError"
+   "Báo lỗi AttributeError"
   ],
   "answer": 0,
   "explanation": "Biến 'items' được khai báo ở mức lớp (class attribute) và là một list (kiểu dữ liệu thay đổi được - mutable). Tất cả các đối tượng của Store đều dùng chung danh sách này. Khi s1 thêm phần tử, s2 cũng thấy sự thay đổi đó.",
@@ -8401,8 +8401,8 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "class Bird:\n    def __init__(name):\n        self.name = name\n\nb = Bird(\"Eagle\")\nprint(b.name)",
   "options": [
-   "AttributeError",
-   "TypeError",
+   "Báo lỗi AttributeError",
+   "Báo lỗi TypeError",
    "None",
    "Eagle"
   ],
@@ -8471,8 +8471,8 @@
   "code": "class Base:\n    def __init__(self):\n        self.v = 10\nclass Sub(Base):\n    def __init__(self):\n        self.x = 20\ns = Sub()\nprint(s.v + s.x)",
   "options": [
    "30",
-   "TypeError",
-   "AttributeError",
+   "Báo lỗi TypeError",
+   "Báo lỗi AttributeError",
    "10"
   ],
   "answer": 2,
@@ -8540,7 +8540,7 @@
   "question": "Đoạn code sau in ra gì?",
   "code": "class Point:\n    def __init__(self, x): self.x = x\npts = [Point(1), Point(2), Point(3)]\nres = [p.x for p in pts if p.x % 2 != 0]\nprint(res)",
   "options": [
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "[1, 3]",
    "[2]",
    "[1, 2, 3]"
@@ -8870,7 +8870,7 @@
    "None",
    "[3, 2, 1]",
    "[1, 2, 3]",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 0,
   "explanation": "Hàm random.shuffle() thay đổi danh sách truyền vào ngay tại chỗ (in-place) và trả về giá trị None.",
@@ -8914,7 +8914,7 @@
   "question": "Trong Python 3.11, thư viện statistics xử lý tập dữ liệu có nhiều yếu vị (multimodal) như thế nào qua hàm mode()? Kết quả sau là gì?",
   "code": "import statistics\ndata = [1, 2, 2, 3, 3, 4]\nprint(statistics.mode(data))",
   "options": [
-   "StatisticsError",
+   "Báo lỗi StatisticsError",
    "3",
    "[2, 3]",
    "2"
@@ -9169,9 +9169,9 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "import math as m\nresult = math.sqrt(16)\nprint(result)",
   "options": [
-   "NameError",
+   "Báo lỗi NameError",
    "4.0",
-   "AttributeError",
+   "Báo lỗi AttributeError",
    "4"
   ],
   "answer": 0,
@@ -9265,7 +9265,7 @@
    "1",
    "365",
    "366",
-   "TypeError"
+   "Báo lỗi TypeError"
   ],
   "answer": 2,
   "explanation": "Phép trừ hai đối tượng date trả về một đối tượng timedelta. Từ 20/05/2023 đến 20/05/2024 là một năm. Vì năm 2024 là năm nhuận (tháng 2 có 29 ngày), khoảng cách là 366 ngày.",
@@ -9285,8 +9285,8 @@
   "question": "Đoạn code sau in ra kết quả gì?",
   "code": "from math import pi\npi = 3.14\nimport math\nprint(math.pi == pi)",
   "options": [
-   "NameError",
-   "TypeError",
+   "Báo lỗi NameError",
+   "Báo lỗi TypeError",
    "False",
    "True"
   ],
@@ -9394,5 +9394,2598 @@
   "source": "exam",
   "reserve": false,
   "expect": "True"
+ },
+ {
+  "id": "DM-01",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả in ra màn hình là gì?",
+  "code": "s = 'Python Programming'\nprint(s[7:11])",
+  "options": [
+   "ogram",
+   "thong",
+   "Progr",
+   "Prog"
+  ],
+  "answer": 3,
+  "explanation": "Cắt chuỗi s[7:11] lấy các ký tự từ chỉ số 7 đến 10. Chỉ số 7 là chữ 'P', 8 là 'r', 9 là 'o', 10 là 'g'. Ký tự ở chỉ số 11 ('r') không được bao gồm.",
+  "hint": "Đếm chỉ số bắt đầu từ 0 và nhớ rằng cận trên của slice luôn bị loại trừ.",
+  "errorCategory": "logic",
+  "tags": [
+   "string-slice"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-02",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "x = '10'\ny = '20'\nprint(x + y * 2)",
+  "options": [
+   "1040",
+   "Báo lỗi TypeError",
+   "102020",
+   "50"
+  ],
+  "answer": 2,
+  "explanation": "Trong Python, toán tử * trên chuỗi dùng để lặp chuỗi ('20' * 2 = '2020'). Toán tử + dùng để nối chuỗi. Kết quả là '10' + '2020' = '102020'.",
+  "hint": "Hãy chú ý kiểu dữ liệu của x và y là chuỗi, không phải số.",
+  "errorCategory": "execution",
+  "tags": [
+   "string-ops"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-03",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để chuyển 'hello world' thành 'Hello World'.",
+  "code": "text = 'hello world'\nresult = text.___()",
+  "options": [
+   "title",
+   "swapcase",
+   "capitalize",
+   "upper"
+  ],
+  "answer": 0,
+  "explanation": "Phương thức title() viết hoa chữ cái đầu tiên của mỗi từ. capitalize() chỉ viết hoa chữ đầu tiên của toàn bộ chuỗi.",
+  "hint": "Cần phương thức tác động lên từng từ trong câu.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "text = 'hello world'\nprint(text.___())",
+   "expect": "Hello World"
+  }
+ },
+ {
+  "id": "DM-04",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "a = [1, 2, 3]\nb = a\nb.append(4)\nprint(len(a))",
+  "options": [
+   "3",
+   "4",
+   "Báo lỗi AttributeError",
+   "5"
+  ],
+  "answer": 1,
+  "explanation": "Trong Python, phép gán b = a tạo ra một tham chiếu mới đến cùng một đối tượng danh sách. Khi thay đổi b, a cũng thay đổi theo vì chúng cùng trỏ vào một vùng nhớ.",
+  "hint": "Danh sách là kiểu dữ liệu tham chiếu (mutable).",
+  "errorCategory": "concept",
+  "tags": [
+   "list-reference"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-05",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả của biểu thức là gì?",
+  "code": "nums = [10, 20, 30, 40, 50]\nprint(nums[-3:-1])",
+  "options": [
+   "[30, 40]",
+   "[30, 40, 50]",
+   "[40, 50]",
+   "[20, 30]"
+  ],
+  "answer": 0,
+  "explanation": "Chỉ số âm đếm từ cuối danh sách: -1 là 50, -2 là 40, -3 là 30. Slice [-3:-1] lấy từ 30 đến sát 50, tức là [30, 40].",
+  "hint": "Chỉ số -1 luôn là phần tử cuối cùng, và slice không lấy phần tử ở cận trên.",
+  "errorCategory": "logic",
+  "tags": [
+   "list-slice"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-06",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Thay lệnh nào để xóa khoảng trắng thừa ở hai đầu chuỗi?",
+  "code": "s = ' Python '\nclean_s = s.___()\nprint(len(clean_s))  # 6",
+  "options": [
+   "replace",
+   "strip",
+   "rstrip",
+   "lstrip"
+  ],
+  "answer": 1,
+  "explanation": "strip() xóa khoảng trắng ở cả hai đầu. lstrip() chỉ xóa bên trái, rstrip() chỉ xóa bên phải.",
+  "hint": "Cần xóa khoảng trắng ở cả đầu và cuối.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "s = ' Python '\nprint(len(s.___()))",
+   "expect": "6"
+  }
+ },
+ {
+  "id": "DM-07",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "In ra giá trị gì?",
+  "code": "val = 'Python3.10'\nprint(val.isalnum())",
+  "options": [
+   "True",
+   "False",
+   "Báo lỗi SyntaxError",
+   "None"
+  ],
+  "answer": 1,
+  "explanation": "isalnum() trả về True nếu chuỗi chỉ chứa chữ cái và chữ số. Dấu chấm '.' trong 'Python3.10' không phải là ký tự chữ cái hay chữ số.",
+  "hint": "Kiểm tra xem tất cả ký tự trong chuỗi có thuộc tập chữ cái hoặc chữ số không.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-08",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "x = 5\ny = 2\nprint(x // y, x % y, x ** y)",
+  "options": [
+   "2.0 1 25",
+   "2.5 1 25",
+   "2 1 10",
+   "2 1 25"
+  ],
+  "answer": 3,
+  "explanation": "// là chia lấy nguyên (5 // 2 = 2), % là chia lấy dư (5 % 2 = 1), ** là lũy thừa (5^2 = 25).",
+  "hint": "Ôn lại các toán tử số học cơ bản trong Python.",
+  "errorCategory": "implementation",
+  "tags": [
+   "operators"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-09",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "s = 'a,b,c,d'\nitems = s.split(',')\nprint('-'.join(items[1:3]))",
+  "options": [
+   "a-b-c",
+   "b-c",
+   "b-c-d",
+   "b,c"
+  ],
+  "answer": 1,
+  "explanation": "items là ['a', 'b', 'c', 'd']. items[1:3] lấy ['b', 'c']. Sau đó dùng '-' nối chúng lại thành 'b-c'.",
+  "hint": "Phối hợp split để tách và join để nối chuỗi.",
+  "errorCategory": "method",
+  "tags": [
+   "string-join-split"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-10",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để nối danh sách ký tự thành chuỗi.",
+  "code": "chars = ['P', 'y', 't', 'h', 'o', 'n']\ntext = ___.join(chars)\nprint(text)  # Python",
+  "options": [
+   "' '",
+   "','",
+   "'\\n'",
+   "''"
+  ],
+  "answer": 3,
+  "explanation": "Sử dụng chuỗi rỗng '' làm ký tự nối để các phần tử trong danh sách dính liền vào nhau.",
+  "hint": "Nếu dùng dấu phẩy hay dấu cách, chuỗi kết quả sẽ có các ký tự đó xen giữa.",
+  "errorCategory": "method",
+  "tags": [
+   "string-join"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "chars = ['P', 'y', 't', 'h', 'o', 'n']\ntext = ___.join(chars)\nprint(text)",
+   "expect": "Python"
+  }
+ },
+ {
+  "id": "DM-11",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "In ra giá trị nào?",
+  "code": "numbers = [1, 2, 3, 4, 5]\nres = [x**2 for x in numbers if x % 2 != 0]\nprint(res)",
+  "options": [
+   "[1, 4, 9, 16, 25]",
+   "[1, 9, 25]",
+   "[4, 16]",
+   "[1, 3, 5]"
+  ],
+  "answer": 1,
+  "explanation": "List comprehension lọc các số lẻ (1, 3, 5) và bình phương chúng (1^2, 3^2, 5^2), thu được [1, 9, 25].",
+  "hint": "Xác định các giá trị thỏa mãn điều kiện x % 2 != 0 trước khi bình phương.",
+  "errorCategory": "execution",
+  "tags": [
+   "list-comprehension"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-12",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "lst = [10, 20, 30]\nlst.insert(1, 15)\nprint(lst)",
+  "options": [
+   "[10, 20, 15, 30]",
+   "[10, 20, 30, 15]",
+   "[15, 10, 20, 30]",
+   "[10, 15, 20, 30]"
+  ],
+  "answer": 3,
+  "explanation": "Hàm insert(index, object) chèn giá trị 15 vào đúng vị trí chỉ số 1, đẩy các phần tử phía sau sang phải.",
+  "hint": "Vị trí chỉ số 1 ban đầu là số 20.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-13",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "lst = [1, 2, 3, 2, 1]\nlst.remove(2)\nprint(lst)",
+  "options": [
+   "[1, 3, 2, 1]",
+   "[1, 2, 3, 1]",
+   "[1, 2, 3, 2]",
+   "[1, 3, 1]"
+  ],
+  "answer": 0,
+  "explanation": "Phương thức remove(value) xóa lần xuất hiện ĐẦU TIÊN của giá trị đó trong danh sách.",
+  "hint": "Số 2 xuất hiện hai lần, hãy xem số nào bị xóa trước.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-14",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "tup = (1, 2, [3, 4])\ntup[2][0] = 99\nprint(tup)",
+  "options": [
+   "Báo lỗi TypeError",
+   "(99, 2, [3, 4])",
+   "(1, 2, [99, 4])",
+   "(1, 2, [3, 4])"
+  ],
+  "answer": 2,
+  "explanation": "Tuple là bất biến (không thể thay đổi các phần tử của nó), nhưng nếu phần tử của nó là một danh sách (mutable), ta vẫn có thể thay đổi nội dung của danh sách đó.",
+  "hint": "Thay đổi xảy ra bên trong danh sách nằm ở vị trí index 2.",
+  "errorCategory": "concept",
+  "tags": [
+   "tuple-mutation"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-15",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Hàm nào sắp xếp mà không thay đổi danh sách gốc?",
+  "code": "data = [5, 2, 8, 1]\nnew_data = ___(data)",
+  "options": [
+   "data.sort",
+   "sorted",
+   "sort",
+   "order"
+  ],
+  "answer": 1,
+  "explanation": "sorted() trả về một danh sách mới đã được sắp xếp, trong khi data.sort() sắp xếp trực tiếp trên danh sách gốc (in-place).",
+  "hint": "Cần một hàm trả về giá trị mới thay vì phương thức của list.",
+  "errorCategory": "method",
+  "tags": [
+   "sorting"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "data = [5, 2, 8, 1]\nnew_data = ___(data)\nprint(new_data, data)",
+   "expect": "[1, 2, 5, 8] [5, 2, 8, 1]"
+  }
+ },
+ {
+  "id": "DM-16",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "matrix = [[1, 2], [3, 4], [5, 6]]\nprint([row[1] for row in matrix])",
+  "options": [
+   "[5, 6]",
+   "[2, 4, 6]",
+   "[1, 2]",
+   "[1, 3, 5]"
+  ],
+  "answer": 1,
+  "explanation": "List comprehension duyệt qua từng danh sách con (row) và lấy phần tử ở chỉ số 1 (phần tử thứ hai) của mỗi hàng: 2, 4, 6.",
+  "hint": "Truy xuất phần tử thứ hai của mỗi danh sách con.",
+  "errorCategory": "implementation",
+  "tags": [
+   "list-comprehension"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-17",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "In ra kết quả nào?",
+  "code": "a = [1, 2]\nb = [3, 4]\na.extend(b)\nprint(len(a))",
+  "options": [
+   "Báo lỗi TypeError",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Hàm extend() nối thêm tất cả các phần tử của b vào a. a trở thành [1, 2, 3, 4], có độ dài là 4.",
+  "hint": "Khác với append (thêm cả danh sách b như 1 phần tử), extend thêm từng phần tử của b.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-18",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "output",
+  "question": "`pop()` không có tham số xóa phần tử nào?",
+  "code": "lst = ['a', 'b', 'c', 'd']\nitem = lst.pop()\nprint(item, lst)",
+  "options": [
+   "'a' ['b','c','d']",
+   "Báo lỗi IndexError",
+   "'d' ['a','b','c']",
+   "'c' ['a','b','d']"
+  ],
+  "answer": 2,
+  "explanation": "pop() khi không truyền index sẽ mặc định xóa và trả về phần tử cuối cùng của danh sách.",
+  "hint": "Danh sách hoạt động như một ngăn xếp khi dùng pop().",
+  "errorCategory": "implementation",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "verify": "lst = ['a', 'b', 'c', 'd']\nitem = lst.pop()\nprint(repr(item), str(lst).replace(', ', ','))"
+ },
+ {
+  "id": "DM-19",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "nums = [1, 2, 3, 4, 5]\nprint(nums[::-2])",
+  "options": [
+   "[1, 3, 5]",
+   "[4, 2]",
+   "[5, 4, 3, 2, 1]",
+   "[5, 3, 1]"
+  ],
+  "answer": 3,
+  "explanation": "Slice [::-2] bắt đầu từ cuối danh sách, duyệt ngược về đầu với bước nhảy là 2. Các phần tử lấy được: 5, 3, 1.",
+  "hint": "Bước nhảy âm có nghĩa là duyệt ngược.",
+  "errorCategory": "logic",
+  "tags": [
+   "list-slice"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-20",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để lấy x, còn phần còn lại gán vào y.",
+  "code": "data = (10, 20, 30, 40)\nx, ___ = data",
+  "options": [
+   "*y",
+   "&y",
+   "y",
+   "y*"
+  ],
+  "answer": 0,
+  "explanation": "Toán tử * (starred expression) được dùng trong unpacking để thu thập các giá trị còn lại vào một danh sách.",
+  "hint": "Cách này cho phép biến y nhận tất cả phần tử còn thừa.",
+  "errorCategory": "syntax",
+  "tags": [
+   "unpacking"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "data = (10, 20, 30, 40)\nx, ___ = data\nprint(x, y)",
+   "expect": "10 [20, 30, 40]"
+  }
+ },
+ {
+  "id": "DM-21",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "output",
+  "question": "In ra giá trị nào?",
+  "code": "x = 10\nif x > 5:\n    print('A')\nelif x > 8:\n    print('B')\nelse:\n    print('C')",
+  "options": [
+   "B",
+   "C",
+   "A B",
+   "A"
+  ],
+  "answer": 3,
+  "explanation": "Python thực hiện cấu trúc if-elif theo thứ tự từ trên xuống. Ngay khi điều kiện đầu tiên (x > 5) đúng, nó in 'A' và thoát khỏi cấu trúc rẽ nhánh.",
+  "hint": "Cấu trúc rẽ nhánh sẽ dừng lại ở điều kiện đúng đầu tiên tìm thấy.",
+  "errorCategory": "logic",
+  "tags": [
+   "if-else"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-22",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "count = 0\nfor i in range(1, 10, 3):\n    count += i\nprint(count)",
+  "options": [
+   "15",
+   "22",
+   "12",
+   "10"
+  ],
+  "answer": 2,
+  "explanation": "range(1, 10, 3) tạo ra các số: 1, 4, 7 (dừng trước 10). Tổng: 1 + 4 + 7 = 12.",
+  "hint": "Xác định các giá trị của i trong vòng lặp dựa trên bước nhảy.",
+  "errorCategory": "execution",
+  "tags": [
+   "for-range"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-23",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào bỏ qua lần lặp hiện tại?",
+  "code": "for i in range(5):\n    if i == 2:\n        ___\n    print(i, end=' ')",
+  "options": [
+   "break",
+   "continue",
+   "pass",
+   "exit"
+  ],
+  "answer": 1,
+  "explanation": "continue dùng để bỏ qua phần còn lại của thân vòng lặp trong lần lặp hiện tại và chuyển ngay sang lần lặp kế tiếp.",
+  "hint": "Phân biệt với break (dừng hẳn vòng lặp).",
+  "errorCategory": "logic",
+  "tags": [
+   "break-continue"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "for i in range(5):\n    if i == 2:\n        ___\n    print(i, end=' ')",
+   "expect": "0 1 3 4"
+  }
+ },
+ {
+  "id": "DM-24",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "i = 1\nwhile i < 5:\n    if i % 3 == 0:\n        break\n    i += 1\nprint(i)",
+  "options": [
+   "1",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "Vòng lặp chạy từ i=1. Khi i tăng lên 3, điều kiện i % 3 == 0 đúng, lệnh break được thực thi để thoát vòng lặp ngay lập tức.",
+  "hint": "Tìm giá trị của i khiến lệnh break được gọi.",
+  "errorCategory": "logic",
+  "tags": [
+   "while-loop"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-25",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "lst = ['Python', '', 'Java', None, 'C++']\nclean = [x for x in lst if x]\nprint(len(clean))",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "Trong Python, chuỗi rỗng '' và giá trị None được coi là False khi đánh giá logic. Chỉ có 'Python', 'Java', 'C++' là True nên được giữ lại.",
+  "hint": "Hãy xem các giá trị Falsy trong Python gồm những gì.",
+  "errorCategory": "logic",
+  "tags": [
+   "truthy-falsy"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-26",
+  "topic": "T2",
+  "difficulty": 2,
+  "type": "output",
+  "question": "In 'Hello' bao nhiêu lần?",
+  "code": "for i in range(2):\n    for j in range(3):\n        if i == j:\n            continue\n        print('Hello')",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "6"
+  ],
+  "answer": 1,
+  "explanation": "Với i=0, j chạy qua 0 (skip), 1, 2 -> in 2 lần. Với i=1, j chạy qua 0, 1 (skip), 2 -> in 2 lần. Tổng cộng in 4 lần.",
+  "hint": "Liệt kê từng cặp giá trị của i và j, loại trừ các trường hợp i bằng j.",
+  "errorCategory": "logic",
+  "tags": [
+   "nested-loops",
+   "continue"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "verify": "count = 0\nfor i in range(2):\n    for j in range(3):\n        if i == j:\n            continue\n        count += 1\nprint(count)"
+ },
+ {
+  "id": "DM-27",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "theory",
+  "question": "Điều kiện nào kiểm tra 'key' KHÔNG nằm trong `d`?",
+  "code": "",
+  "options": [
+   "if not 'key' in d.values():",
+   "if 'key' !in d:",
+   "if 'key' is not d:",
+   "if 'key' not in d:"
+  ],
+  "answer": 3,
+  "explanation": "Trong Python, cú pháp chuẩn để kiểm tra sự không tồn tại của một khóa trong dict là dùng toán tử 'not in'.",
+  "hint": "Toán tử kiểm tra thành viên (membership) kết hợp với phủ định.",
+  "errorCategory": "syntax",
+  "tags": [
+   "membership-operators",
+   "dict-keys"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-28",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Giá trị của `res` là gì?",
+  "code": "a = 15\nres = 'Even' if a % 2 == 0 else 'Odd'",
+  "options": [
+   "Even",
+   "True",
+   "False",
+   "Odd"
+  ],
+  "answer": 3,
+  "explanation": "Đây là biểu thức điều kiện (ternary operator). Vì 15 chia 2 dư 1 (khác 0), phần 'else' được thực thi, trả về 'Odd'.",
+  "hint": "Kiểm tra điều kiện a chia hết cho 2 hay không.",
+  "errorCategory": "logic",
+  "tags": [
+   "ternary-operator",
+   "modulo"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "verify": "a = 15\nres = 'Even' if a % 2 == 0 else 'Odd'\nprint(res)"
+ },
+ {
+  "id": "DM-29",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Vòng lặp chạy bao nhiêu lần?",
+  "code": "x = 10\nwhile x > 0:\n    x -= 3",
+  "options": [
+   "10",
+   "Lặp vô tận",
+   "3",
+   "4"
+  ],
+  "answer": 3,
+  "explanation": "Các giá trị của x lần lượt là: 10 (bắt đầu), 7 (lần 1), 4 (lần 2), 1 (lần 3), -2 (lần 4). Khi x = -2, điều kiện x > 0 sai nên dừng lại.",
+  "hint": "Trừ dần x đi 3 đơn vị mỗi lần cho đến khi x không còn lớn hơn 0.",
+  "errorCategory": "logic",
+  "tags": [
+   "while-loop",
+   "loop-counter"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "verify": "x = 10\ncount = 0\nwhile x > 0:\n    x -= 3\n    count += 1\nprint(count)"
+ },
+ {
+  "id": "DM-30",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điều kiện nào dừng vòng lặp khi người dùng nhập 'quit'?",
+  "code": "while True:\n    msg = input()\n    if ___:\n        break",
+  "options": [
+   "msg == 'quit'",
+   "msg.equals('quit')",
+   "msg.lower() == 'quit'",
+   "msg is 'quit'"
+  ],
+  "answer": 0,
+  "explanation": "Sử dụng toán tử so sánh == để kiểm tra giá trị chuỗi. Python không dùng equals() như Java và không nên dùng 'is' để so sánh nội dung chuỗi.",
+  "hint": "Dùng toán tử so sánh bằng cơ bản giữa hai biến/giá trị.",
+  "errorCategory": "syntax",
+  "tags": [
+   "break",
+   "string-comparison"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "msgs = ['QUIT', ''.join(['qu', 'it']), 'x']\nn = 0\nfor msg in msgs:\n    n += 1\n    if ___:\n        break\nprint(n)",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "DM-31",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "student = {'name': 'An', 'age': 20}\nprint(student.get('score', 10))",
+  "options": [
+   "Báo lỗi KeyError",
+   "10",
+   "0",
+   "None"
+  ],
+  "answer": 1,
+  "explanation": "Phương thức get() trả về giá trị mặc định (ở đây là 10) nếu khóa tìm kiếm ('score') không tồn tại trong từ điển.",
+  "hint": "Phương thức get() giúp tránh lỗi khi truy cập khóa không tồn tại.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-get",
+   "default-value"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-32",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "d = {'a': 1, 'b': 2}\nd['c'] = 3\nd['a'] = 10\nprint(len(d))",
+  "options": [
+   "Báo lỗi KeyError",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Ban đầu có 2 phần tử. Thêm 'c' là 3. Cập nhật 'a' thì số lượng phần tử không đổi. Vậy len(d) là 3.",
+  "hint": "Số lượng phần tử trong dict chỉ tăng khi thêm khóa mới, không tăng khi cập nhật khóa cũ.",
+  "errorCategory": "logic",
+  "tags": [
+   "dict-update",
+   "len-function"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-33",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "output",
+  "question": "In ra giá trị nào?",
+  "code": "info = {'x': 10, 'y': 20}\nfor k, v in info.items():\n    if v == 20:\n        print(k)",
+  "options": [
+   "x",
+   "y",
+   "20",
+   "('y', 20)"
+  ],
+  "answer": 1,
+  "explanation": "Vòng lặp duyệt qua các cặp key-value. Khi giá trị v bằng 20, code in ra khóa k tương ứng là 'y'.",
+  "hint": "Tìm khóa có giá trị tương ứng bằng 20.",
+  "errorCategory": "logic",
+  "tags": [
+   "dict-items",
+   "for-loop"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-34",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Lệnh nào xóa khóa 'age' và lấy ra giá trị của nó?",
+  "code": "data = {'name': 'Bình', 'age': 22, 'city': 'Hà Nội'}\nage_val = data.___ ",
+  "options": [
+   "remove('age')",
+   "pop('age')",
+   "del('age')",
+   "get('age')"
+  ],
+  "answer": 1,
+  "explanation": "Phương thức pop() xóa khóa được chỉ định và trả về giá trị của khóa đó. del là một câu lệnh, không trả về giá trị.",
+  "hint": "Tìm phương thức vừa xóa vừa trả về giá trị.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-pop"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "data = {'age': 22}\nval = data.___\nprint(val, data)",
+   "expect": "22 {}"
+  }
+ },
+ {
+  "id": "DM-35",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "d1 = {'a': 1, 'b': 2}\nd2 = {'b': 3, 'c': 4}\nd1.update(d2)\nprint(d1['b'])",
+  "options": [
+   "5",
+   "Báo lỗi KeyError",
+   "2",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Khi update(), nếu khóa đã tồn tại ('b'), giá trị của nó sẽ bị ghi đè bởi giá trị từ từ điển mới (3).",
+  "hint": "Chú ý khi hai từ điển có cùng khóa thì giá trị nào sẽ được giữ lại.",
+  "errorCategory": "logic",
+  "tags": [
+   "dict-update"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-36",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "keys = ['a', 'b', 'c']\nvals = [1, 2, 3]\nd = dict(zip(keys, vals))\nprint(d['b'])",
+  "options": [
+   "2",
+   "('b', 2)",
+   "1",
+   "3"
+  ],
+  "answer": 0,
+  "explanation": "zip ghép cặp các phần tử cùng chỉ số: ('a',1), ('b',2), ('c',3). Hàm dict() biến các cặp này thành từ điển. d['b'] truy xuất giá trị 2.",
+  "hint": "Zip kết hợp hai danh sách thành các cặp tuple.",
+  "errorCategory": "concept",
+  "tags": [
+   "zip-function",
+   "dict-constructor"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-37",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Trả về kết quả nào?",
+  "code": "scores = {'Nam': 8, 'Lan': 9, 'An': 7}\nprint(sorted(scores))",
+  "options": [
+   "[9, 8, 7]",
+   "['An', 'Lan', 'Nam']",
+   "['Nam', 'Lan', 'An']",
+   "[7, 8, 9]"
+  ],
+  "answer": 1,
+  "explanation": "Khi truyền một dict vào hàm sorted(), Python sẽ lấy danh sách các khóa và sắp xếp chúng theo thứ tự bảng chữ cái (A-Z).",
+  "hint": "Mặc định sorted() trên dict sẽ làm việc với các khóa (keys).",
+  "errorCategory": "method",
+  "tags": [
+   "sorted-function",
+   "dict-keys"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-38",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Giá trị in ra là gì?",
+  "code": "users = {'u1': {'name': 'Tuấn', 'roles': ['admin', 'user']}}\nprint(users['u1']['roles'][1])",
+  "options": [
+   "user",
+   "u1",
+   "admin",
+   "Tuấn"
+  ],
+  "answer": 0,
+  "explanation": "Truy cập lồng nhau: users['u1'] lấy dict con, ['roles'] lấy danh sách roles, [1] lấy phần tử thứ hai của danh sách đó ('user').",
+  "hint": "Bóc tách từng lớp từ ngoài vào trong: dict -> dict -> list.",
+  "errorCategory": "logic",
+  "tags": [
+   "nested-dict",
+   "list-index"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-39",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào lấy tất cả giá trị trong từ điển?",
+  "code": "d = {'x': 100, 'y': 200}\nvals = list(d.___())",
+  "options": [
+   "items",
+   "values",
+   "keys",
+   "get_all"
+  ],
+  "answer": 1,
+  "explanation": "Phương thức values() trả về một view object chứa các giá trị của từ điển.",
+  "hint": "Phân biệt giữa keys (khóa), values (giá trị) và items (cả hai).",
+  "errorCategory": "method",
+  "tags": [
+   "dict-values"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "d = {'x': 100, 'y': 200}\nvals = list(d.___())\nprint(vals)",
+   "expect": "[100, 200]"
+  }
+ },
+ {
+  "id": "DM-40",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "d = {x: x**2 for x in range(1, 4)}\nprint(d)",
+  "options": [
+   "[1, 4, 9]",
+   "{(1,1), (2,4), (3,9)}",
+   "{1, 4, 9}",
+   "{1: 1, 2: 4, 3: 9}"
+  ],
+  "answer": 3,
+  "explanation": "Đây là dict comprehension. Với x chạy từ 1 đến 3, nó tạo ra các cặp key: x và value: x bình phương.",
+  "hint": "range(1, 4) tạo ra các số 1, 2, 3.",
+  "errorCategory": "concept",
+  "tags": [
+   "dict-comprehension"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-41",
+  "topic": "T5",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "def add_item(item, lst=[]):\n    lst.append(item)\n    return lst\n\nprint(add_item(1))\nprint(add_item(2))",
+  "options": [
+   "[1, 2] rồi [1, 2]",
+   "Báo lỗi NameError",
+   "[1] rồi [1, 2]",
+   "[1] rồi [2]"
+  ],
+  "answer": 2,
+  "explanation": "Trong Python, giá trị mặc định của tham số (lst=[]) chỉ được tạo ra một lần khi định nghĩa hàm. Các lần gọi hàm sau đó sẽ dùng chung danh sách này.",
+  "hint": "Lưu ý hành vi của mutable default arguments trong Python.",
+  "errorCategory": "edge",
+  "tags": [
+   "default-args",
+   "mutable-defaults"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-42",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "def calc(a, b=2, c=3):\n    return a + b * c\nprint(calc(5, c=4))",
+  "options": [
+   "14",
+   "Báo lỗi TypeError",
+   "23",
+   "13"
+  ],
+  "answer": 3,
+  "explanation": "a=5, b dùng giá trị mặc định là 2, c được truyền là 4. Kết quả: 5 + 2 * 4 = 13.",
+  "hint": "Xác định giá trị của từng tham số dựa trên vị trí và tên gọi.",
+  "errorCategory": "logic",
+  "tags": [
+   "default-args",
+   "keyword-args"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-43",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào để hàm thay đổi biến `x` toàn cục?",
+  "code": "x = 10\ndef update():\n    ___ x\n    x = 20",
+  "options": [
+   "extern",
+   "nonlocal",
+   "static",
+   "global"
+  ],
+  "answer": 3,
+  "explanation": "Từ khóa global cho phép hàm truy cập và sửa đổi biến được định nghĩa ở phạm vi cấp cao nhất của script (module level).",
+  "hint": "Từ khóa dùng để đánh dấu biến thuộc phạm vi toàn cục.",
+  "errorCategory": "concept",
+  "tags": [
+   "global-keyword",
+   "scope"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "x = 10\ndef update():\n    ___ x\n    x = 20\nupdate()\nprint(x)",
+   "expect": "20"
+  }
+ },
+ {
+  "id": "DM-44",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "f = lambda x, y: x if x > y else y\nprint(f(12, 18))",
+  "options": [
+   "True",
+   "None",
+   "18",
+   "12"
+  ],
+  "answer": 2,
+  "explanation": "Hàm lambda này trả về số lớn hơn trong hai số x, y. Vì 12 không lớn hơn 18, nó trả về y (18).",
+  "hint": "Phân tích biểu thức điều kiện bên trong lambda.",
+  "errorCategory": "logic",
+  "tags": [
+   "lambda",
+   "ternary-operator"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-45",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "def func(*args):\n    return sum(args)\nprint(func(1, 2, 3, 4))",
+  "options": [
+   "Báo lỗi TypeError",
+   "(1, 2, 3, 4)",
+   "10",
+   "4"
+  ],
+  "answer": 2,
+  "explanation": "*args gom tất cả các đối số truyền vào thành một tuple (1, 2, 3, 4). sum() tính tổng các phần tử đó bằng 10.",
+  "hint": "*args dùng để nhận số lượng đối số biến đổi.",
+  "errorCategory": "concept",
+  "tags": [
+   "args-packing",
+   "sum-function"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-46",
+  "topic": "T7",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "class Dog:\n    species = 'Canine'\n    def __init__(self, name):\n        self.name = name\n\nd1 = Dog('Buddy')\nd2 = Dog('Milo')\nDog.species = 'Mammal'\nprint(d1.species, d2.name)",
+  "options": [
+   "Mammal Buddy",
+   "Mammal Milo",
+   "Canine Buddy",
+   "Canine Milo"
+  ],
+  "answer": 1,
+  "explanation": "species là class attribute, dùng chung cho mọi instance. Khi thay đổi Dog.species, d1.species cũng đổi theo. d2.name là instance attribute riêng của d2.",
+  "hint": "Phân biệt thuộc tính lớp (class attribute) và thuộc tính đối tượng (instance attribute).",
+  "errorCategory": "concept",
+  "tags": [
+   "class-attribute",
+   "instance-attribute"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-47",
+  "topic": "T7",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả là gì?",
+  "code": "class A:\n    def show(self):\n        return 'A'\nclass B(A):\n    def show(self):\n        return super().show() + 'B'\n\nprint(B().show())",
+  "options": [
+   "AB",
+   "B",
+   "A",
+   "BA"
+  ],
+  "answer": 0,
+  "explanation": "Lớp B kế thừa từ A. super().show() gọi phương thức của lớp cha (trả về 'A'), sau đó nối thêm chuỗi 'B'.",
+  "hint": "super() cho phép gọi phương thức từ lớp cha.",
+  "errorCategory": "concept",
+  "tags": [
+   "inheritance",
+   "super"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-48",
+  "topic": "T6",
+  "difficulty": 2,
+  "type": "output",
+  "question": "Kết quả in ra là gì?",
+  "code": "try:\n    res = 10 / 0\nexcept ZeroDivisionError:\n    res = 'Err'\nfinally:\n    res += '!'\nprint(res)",
+  "options": [
+   "Err",
+   "Err!",
+   "Báo lỗi UnboundLocalError",
+   "!"
+  ],
+  "answer": 1,
+  "explanation": "Phát sinh ZeroDivisionError nên res được gán 'Err'. Khối finally luôn thực thi, nối thêm '!' vào res thành 'Err!'.",
+  "hint": "Khối finally luôn chạy dù có lỗi hay không.",
+  "errorCategory": "execution",
+  "tags": [
+   "try-except-finally",
+   "exception-handling"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true
+ },
+ {
+  "id": "DM-49",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Chế độ nào mở 'data.txt' để ghi thêm vào cuối file?",
+  "code": "with open('data.txt', ___) as f:\n    f.write('Hello\\n')",
+  "options": [
+   "'r'",
+   "'a'",
+   "'x'",
+   "'w'"
+  ],
+  "answer": 1,
+  "explanation": "Chế độ 'a' (append) dùng để mở file và ghi thêm dữ liệu vào cuối mà không xóa nội dung cũ.",
+  "hint": "Ký tự viết tắt của 'append'.",
+  "errorCategory": "theory",
+  "tags": [
+   "file-modes",
+   "file-write"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "check": {
+   "code": "with open('test_q49.txt', 'w') as f: f.write('Old')\nwith open('test_q49.txt', ___) as f: f.write('New')\nwith open('test_q49.txt', 'r') as f: print(f.read())",
+   "expect": "OldNew"
+  }
+ },
+ {
+  "id": "DM-50",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "output",
+  "question": "File `test.txt` có 3 dòng 'A\\nB\\nC'. Kết quả là gì?",
+  "code": "with open('test.txt') as f:\n    lines = f.readlines()\nprint(len(lines))",
+  "options": [
+   "3",
+   "Báo lỗi FileNotFoundError",
+   "5",
+   "1"
+  ],
+  "answer": 0,
+  "explanation": "readlines() đọc toàn bộ file và trả về một danh sách (list), trong đó mỗi phần tử là một dòng của file. File có 3 dòng thì list có 3 phần tử.",
+  "hint": "readlines() biến mỗi dòng thành một phần tử trong danh sách.",
+  "errorCategory": "method",
+  "tags": [
+   "file-readlines",
+   "len-function"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "demo": true,
+  "verify": "open('test.txt', 'w').write('A\\nB\\nC')\nwith open('test.txt') as f:\n    lines = f.readlines()\nprint(len(lines))"
+ },
+ {
+  "id": "T1-Q55",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Toán tử nào thực hiện phép chia lấy phần nguyên?",
+  "code": "a = 10\nb = 3\nprint(a ___ b)  # 3",
+  "options": [
+   "/",
+   "div",
+   "%",
+   "//"
+  ],
+  "answer": 3,
+  "explanation": "Toán tử // thực hiện chia lấy phần nguyên (floor division). Toán tử / trả về số thực, % lấy phần dư, và div không phải toán tử Python.",
+  "hint": "Kết quả là 3, không phải 3.33 hay 1.",
+  "errorCategory": "syntax",
+  "tags": [
+   "floor-div-mod"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "a = 10\nb = 3\nprint(a ___ b)  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T1-Q56",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để đảo ngược chuỗi 'Python'.",
+  "code": "s = 'Python'\nprint(s[___])  # nohtyP",
+  "options": [
+   "-1",
+   "0:-1",
+   "reverse",
+   "::-1"
+  ],
+  "answer": 3,
+  "explanation": "Cú pháp slicing [start:stop:step] với step là -1 sẽ duyệt chuỗi ngược từ cuối về đầu.",
+  "hint": "Sử dụng slicing với bước nhảy âm.",
+  "errorCategory": "syntax",
+  "tags": [
+   "string-index-slice"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s = 'Python'\nprint(s[___])  # nohtyP",
+   "expect": "nohtyP"
+  }
+ },
+ {
+  "id": "T1-Q57",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào đếm số lần xuất hiện của ký tự 'a'?",
+  "code": "txt = 'banana'\nprint(txt.___('a'))  # 3",
+  "options": [
+   "search",
+   "find",
+   "count",
+   "len"
+  ],
+  "answer": 2,
+  "explanation": "Phương thức count() trả về số lần một giá trị xuất hiện trong chuỗi. find() trả về vị trí đầu tiên, len() là hàm đo độ dài.",
+  "hint": "Tên phương thức có nghĩa là 'đếm' trong tiếng Anh.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "txt = 'banana'\nprint(txt.___('a'))  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T1-Q58",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Hàm nào chuyển đổi một chuỗi số thực thành kiểu dữ liệu float?",
+  "code": "val = '19.5'\nprice = ___(val) + 0.5\nprint(price)  # 20.0",
+  "options": [
+   "double",
+   "str",
+   "float",
+   "int"
+  ],
+  "answer": 2,
+  "explanation": "float() dùng để ép kiểu sang số thực. int() sẽ báo lỗi nếu chuỗi chứa dấu chấm thập phân. double không có trong Python.",
+  "hint": "Cần giữ lại phần thập phân để cộng toán học.",
+  "errorCategory": "concept",
+  "tags": [
+   "type-conversion"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "val = '19.5'\nprice = ___ (val) + 0.5\nprint(price)  # 20.0",
+   "expect": "20.0"
+  }
+ },
+ {
+  "id": "T1-Q59",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào tách chuỗi thành một danh sách dựa trên ký tự phân cách?",
+  "code": "path = 'A/B/C'\nfolders = path.___('/')\nprint(len(folders))  # 3",
+  "options": [
+   "split",
+   "divide",
+   "strip",
+   "join"
+  ],
+  "answer": 0,
+  "explanation": "split('/') cắt chuỗi tại mỗi dấu gạch chéo và trả về list. join() làm ngược lại, strip() chỉ xóa khoảng trắng hai đầu.",
+  "hint": "Cắt chuỗi thành các phần nhỏ.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "path = 'A/B/C'\nfolders = path.___('/')\nprint(len(folders))  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T1-Q60",
+  "topic": "T1",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Phương thức nào kết nối các phần tử của list thành một chuỗi?",
+  "code": "words = ['A', 'B']\nres = '-'.___(words)\nprint(res)  # A-B",
+  "options": [
+   "merge",
+   "concat",
+   "split",
+   "join"
+  ],
+  "answer": 3,
+  "explanation": "join() là phương thức của chuỗi dùng để nối các phần tử trong một iterable (như list) bằng ký tự ngăn cách.",
+  "hint": "Phương thức này được gọi từ ký tự phân cách, không phải từ list.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "words = ['A', 'B']\nres = '-'.___(words)\nprint(res)  # A-B",
+   "expect": "A-B"
+  }
+ },
+ {
+  "id": "T1-Q61",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Toán tử nào dùng để tính lũy thừa (ví dụ 2 mũ 3)?",
+  "code": "x = 2\ny = 3\nprint(x ___ y)  # 8",
+  "options": [
+   "^",
+   "pow",
+   "**",
+   "*"
+  ],
+  "answer": 2,
+  "explanation": "Trong Python, ** là toán tử lũy thừa. ^ là toán tử bitwise XOR.",
+  "hint": "Không dùng dấu ^ như trong Excel hay toán học thông thường.",
+  "errorCategory": "syntax",
+  "tags": [
+   "type-conversion"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "x = 2\ny = 3\nprint(x ___ y)  # 8",
+   "expect": "8"
+  }
+ },
+ {
+  "id": "T1-Q62",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào kiểm tra chuỗi có bắt đầu bằng một từ khóa không?",
+  "code": "name = 'test.py'\nprint(name.___('test'))  # True",
+  "options": [
+   "startswith",
+   "begins",
+   "find",
+   "index"
+  ],
+  "answer": 0,
+  "explanation": "startswith() trả về True nếu chuỗi bắt đầu bằng giá trị chỉ định. begins không tồn tại trong Python.",
+  "hint": "Tên phương thức rất trực quan: 'bắt đầu với'.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "name = 'test.py'\nprint(name.___('test'))  # True",
+   "expect": "True"
+  }
+ },
+ {
+  "id": "T1-Q63",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Tiền tố nào dùng để tạo chuỗi định dạng (f-string)?",
+  "code": "name = 'An'\nprint(___'Hi {name}')  # Hi An",
+  "options": [
+   "s",
+   "f",
+   "str",
+   "format"
+  ],
+  "answer": 1,
+  "explanation": "Đặt chữ 'f' hoặc 'F' trước dấu nháy chuỗi để sử dụng f-string, cho phép đưa biến vào trong dấu ngoặc nhọn {}.",
+  "hint": "Ký tự đầu tiên của từ 'format'.",
+  "errorCategory": "syntax",
+  "tags": [
+   "fstring-format"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "name = 'An'\nprint(___'Hi {name}')",
+   "expect": "Hi An"
+  }
+ },
+ {
+  "id": "T1-Q64",
+  "topic": "T1",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để thay đổi toàn bộ ký tự '+' thành '#'.",
+  "code": "s = 'C++'\nprint(s.___('+', '#'))  # C##",
+  "options": [
+   "swap",
+   "change",
+   "replace",
+   "update"
+  ],
+  "answer": 2,
+  "explanation": "replace(old, new) thay thế tất cả các lần xuất hiện của chuỗi cũ bằng chuỗi mới.",
+  "hint": "Phương thức 'thay thế'.",
+  "errorCategory": "method",
+  "tags": [
+   "string-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s = 'C++'\nprint(s.___('+', '#'))  # C##",
+   "expect": "C##"
+  }
+ },
+ {
+  "id": "T2-Q55",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền tham số vào hàm range() để vòng lặp in ra kết quả: 2 5 8.",
+  "code": "for i in range(2, 10, ___):\n    print(i, end=' ')  # 2 5 8",
+  "options": [
+   "2",
+   "4",
+   "step=3",
+   "3"
+  ],
+  "answer": 3,
+  "explanation": "Trong hàm range(start, stop, step), tham số thứ ba (step) quy định khoảng cách giữa các số. Để nhảy từ 2 lên 5 rồi lên 8, bước nhảy phải là 3.",
+  "hint": "Khoảng cách giữa các giá trị 2, 5, 8 là bao nhiêu?",
+  "errorCategory": "method",
+  "tags": [
+   "for-range"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "for i in range(2, 10, ___):\n    print(i, end=' ')  # 2 5 8",
+   "expect": "2 5 8 "
+  }
+ },
+ {
+  "id": "T2-Q56",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào dùng để bỏ qua các lệnh còn lại trong lần lặp hiện tại và chuyển sang lần lặp kế tiếp?",
+  "code": "for i in range(4):\n    if i == 1: ___\n    print(i, end=' ')  # 0 2 3",
+  "options": [
+   "continue",
+   "break",
+   "skip",
+   "pass"
+  ],
+  "answer": 0,
+  "explanation": "'continue' dùng để ngắt lần lặp hiện tại và bắt đầu lần lặp mới. 'break' sẽ dừng hẳn vòng lặp, 'pass' không làm gì cả.",
+  "hint": "Từ khóa nào có nghĩa là 'tiếp tục' vòng lặp mới mà không chạy code bên dưới?",
+  "errorCategory": "syntax",
+  "tags": [
+   "break-continue"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "for i in range(4):\n    if i == 1: ___\n    print(i, end=' ')  # 0 2 3",
+   "expect": "0 2 3 "
+  }
+ },
+ {
+  "id": "T2-Q57",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Hoàn thiện biểu thức điều kiện rút gọn (ternary operator) để biến res nhận giá trị 'High'.",
+  "code": "x = 5\nres = 'High' ___ x > 3 else 'Low'\nprint(res)  # High",
+  "options": [
+   "if",
+   "then",
+   "when",
+   "?"
+  ],
+  "answer": 0,
+  "explanation": "Cấu trúc toán tử 3 ngôi trong Python là: [giá trị nếu đúng] if [điều kiện] else [giá trị nếu sai].",
+  "hint": "Python sử dụng từ khóa điều kiện thông thường trong biểu thức viết trên một dòng.",
+  "errorCategory": "syntax",
+  "tags": [
+   "if-elif"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "x = 5\nres = 'High' ___ x > 3 else 'Low'\nprint(res)  # High",
+   "expect": "High"
+  }
+ },
+ {
+  "id": "T2-Q58",
+  "topic": "T2",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Sử dụng hàm nào để lấy cả chỉ số (index) và giá trị của các phần tử trong danh sách?",
+  "code": "items = ['a', 'b']\nfor i, v in ___(items):\n    print(i, end='')  # 01",
+  "options": [
+   "list",
+   "range",
+   "zip",
+   "enumerate"
+  ],
+  "answer": 3,
+  "explanation": "Hàm enumerate() trả về một đối tượng liệt kê chứa các cặp (chỉ số, giá trị).",
+  "hint": "Hàm này thường dùng khi bạn cần 'đánh số' các phần tử trong vòng lặp.",
+  "errorCategory": "method",
+  "tags": [
+   "for-range"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "items = ['a', 'b']\nfor i, v in ___(items):\n    print(i, end='')  # 01",
+   "expect": "01"
+  }
+ },
+ {
+  "id": "T2-Q59",
+  "topic": "T2",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền từ khóa để dừng vòng lặp ngay lập tức khi biến n đạt giá trị 3.",
+  "code": "n = 0\nwhile n < 10:\n    n += 1\n    if n == 3: ___\nprint(n)  # 3",
+  "options": [
+   "stop",
+   "continue",
+   "exit",
+   "break"
+  ],
+  "answer": 3,
+  "explanation": "'break' kết thúc vòng lặp bao quanh nó ngay lập tức. Trong ví dụ này, khi n=3, vòng lặp dừng và in ra giá trị hiện tại của n.",
+  "hint": "Từ khóa này thường dùng để thoát khỏi vòng lặp vô tận.",
+  "errorCategory": "syntax",
+  "tags": [
+   "break-continue"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "n = 0\nwhile n < 10:\n    n += 1\n    if n == 3: ___\nprint(n)  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T2-Q60",
+  "topic": "T2",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền giá trị vào range() để biến s nhận tổng của các số từ 0 đến 3.",
+  "code": "s = 0\nfor i in range(___):\n    s += i\nprint(s)  # 6",
+  "options": [
+   "3",
+   "1, 3",
+   "4",
+   "5"
+  ],
+  "answer": 2,
+  "explanation": "range(4) sinh ra các số 0, 1, 2, 3. Tổng 0+1+2+3 = 6. range(3) chỉ đến số 2.",
+  "hint": "Số trong range(n) là số kết thúc nhưng không bao gồm chính nó.",
+  "errorCategory": "concept",
+  "tags": [
+   "for-range"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s = 0\nfor i in range(___):\n    s += i\nprint(s)  # 6",
+   "expect": "6"
+  }
+ },
+ {
+  "id": "T3-Q73",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền phương thức để thêm danh sách [3, 4] như một phần tử duy nhất vào cuối danh sách a.",
+  "code": "a = [1, 2]\na.___([3, 4])\nprint(len(a)) # 3",
+  "options": [
+   "append",
+   "add",
+   "insert",
+   "extend"
+  ],
+  "answer": 0,
+  "explanation": "Phương thức append thêm toàn bộ đối tượng truyền vào làm một phần tử cuối. extend sẽ giải nén list và thêm từng phần tử (khi đó len sẽ là 4).",
+  "hint": "Phương thức này thêm 'nguyên khối' đối tượng vào cuối list.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "a = [1, 2]\na.___([3, 4])\nprint(len(a)) # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T3-Q74",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Sử dụng phương thức nào để chèn giá trị 'x' vào vị trí đầu tiên của danh sách?",
+  "code": "data = ['a', 'b']\ndata.___(0, 'x')\nprint(data[0]) # x",
+  "options": [
+   "insert",
+   "push",
+   "append",
+   "add"
+  ],
+  "answer": 0,
+  "explanation": "Phương thức insert(index, value) cho phép chèn một giá trị vào vị trí index chỉ định.",
+  "hint": "Cần một phương thức nhận hai tham số: vị trí và giá trị.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "data = ['a', 'b']\ndata.___ (0, 'x')\nprint(data[0]) # x",
+   "expect": "x"
+  }
+ },
+ {
+  "id": "T3-Q75",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền lệnh để xóa phần tử tại chỉ số 1 và gán giá trị đó cho biến val.",
+  "code": "nums = [10, 20, 30]\nval = nums.___(1)\nprint(val) # 20",
+  "options": [
+   "delete",
+   "remove",
+   "pop",
+   "discard"
+  ],
+  "answer": 2,
+  "explanation": "pop(index) xóa phần tử tại vị trí index và trả về giá trị của phần tử đó. remove(value) xóa theo giá trị và không trả về giá trị.",
+  "hint": "Phương thức này vừa xóa vừa lấy được giá trị ra.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "nums = [10, 20, 30]\nval = nums.___ (1)\nprint(val) # 20",
+   "expect": "20"
+  }
+ },
+ {
+  "id": "T3-Q76",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Dùng kỹ thuật slicing để đảo ngược danh sách ban đầu.",
+  "code": "items = [1, 2, 3]\nreversed_items = items[___]\nprint(reversed_items) # [3, 2, 1]",
+  "options": [
+   ":-1",
+   "-1",
+   "::-1",
+   "0:-1"
+  ],
+  "answer": 2,
+  "explanation": "Cú pháp [start:stop:step] với step là -1 sẽ duyệt danh sách từ cuối lên đầu.",
+  "hint": "Sử dụng bước nhảy (step) âm để đảo ngược.",
+  "errorCategory": "syntax",
+  "tags": [
+   "list-index-slice"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "items = [1, 2, 3]\nreversed_items = items[___]\nprint(reversed_items) # [3, 2, 1]",
+   "expect": "[3, 2, 1]"
+  }
+ },
+ {
+  "id": "T3-Q77",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Sử dụng hàm nào để tạo ra một danh sách mới đã được sắp xếp từ danh sách cũ mà không làm thay đổi danh sách cũ?",
+  "code": "a = [3, 1, 2]\nb = ___(a)\nprint(b) # [1, 2, 3]",
+  "options": [
+   "order",
+   "sorted",
+   "arrange",
+   "sort"
+  ],
+  "answer": 1,
+  "explanation": "sorted() là hàm có sẵn trả về list mới, trong khi sort() là phương thức của list và thay đổi trực tiếp list đó (trả về None).",
+  "hint": "Đây là hàm (function) chứ không phải phương thức (method) của list.",
+  "errorCategory": "method",
+  "tags": [
+   "sort-sorted"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "a = [3, 1, 2]\nb = ___(a)\nprint(b) # [1, 2, 3]",
+   "expect": "[1, 2, 3]"
+  }
+ },
+ {
+  "id": "T3-Q78",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Sử dụng kỹ thuật unpacking để lấy các phần tử ở giữa vào một danh sách.",
+  "code": "first, ___ , last = [1, 2, 3, 4, 5]\nprint(mid) # [2, 3, 4]",
+  "options": [
+   "...mid",
+   "mid",
+   "**mid",
+   "*mid"
+  ],
+  "answer": 3,
+  "explanation": "Toán tử * dùng trong unpacking sẽ gom tất cả các giá trị còn lại vào một danh sách.",
+  "hint": "Sử dụng toán tử 'star' để thu gom nhiều phần tử.",
+  "errorCategory": "syntax",
+  "tags": [
+   "unpacking"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "first, ___ , last = [1, 2, 3, 4, 5]\nprint(mid) # [2, 3, 4]",
+   "expect": "[2, 3, 4]"
+  }
+ },
+ {
+  "id": "T3-Q79",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Hoàn thiện cú pháp List Comprehension để tạo danh sách các bình phương.",
+  "code": "numbers = [1, 2, 3]\nsquares = [x*x ___ x in numbers]\nprint(squares) # [1, 4, 9]",
+  "options": [
+   "in",
+   "for",
+   "each",
+   "with"
+  ],
+  "answer": 1,
+  "explanation": "Cú pháp List Comprehension chuẩn là [expression for item in iterable].",
+  "hint": "Từ khóa dùng để lặp qua từng phần tử trong danh sách.",
+  "errorCategory": "syntax",
+  "tags": [
+   "list-comprehension"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "numbers = [1, 2, 3]\nsquares = [x*x ___ x in numbers]\nprint(squares) # [1, 4, 9]",
+   "expect": "[1, 4, 9]"
+  }
+ },
+ {
+  "id": "T3-Q80",
+  "topic": "T3",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Đếm số lần xuất hiện của giá trị 2 trong tuple.",
+  "code": "tup = (1, 2, 2, 3)\ncount_val = tup.___(2)\nprint(count_val) # 2",
+  "options": [
+   "index",
+   "len",
+   "count",
+   "find"
+  ],
+  "answer": 2,
+  "explanation": "Tuple chỉ có 2 phương thức là count() để đếm và index() để tìm vị trí.",
+  "hint": "Phương thức này dùng chung cho cả string, list và tuple để đếm số lượng.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "tup = (1, 2, 2, 3)\ncount_val = tup.___(2)\nprint(count_val) # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T3-Q81",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Phương thức nào tạo ra một bản sao nông (shallow copy) để khi thay đổi L2 không ảnh hưởng đến L1?",
+  "code": "L1 = [1, 2]\nL2 = L1.___()\nL2.append(3)\nprint(len(L1)) # 2",
+  "options": [
+   "clone",
+   "split",
+   "copy",
+   "dup"
+  ],
+  "answer": 2,
+  "explanation": "Phương thức copy() tạo ra một danh sách mới có nội dung giống danh sách cũ, tránh việc hai biến cùng trỏ vào một vùng nhớ.",
+  "hint": "Nếu gán L2 = L1, cả hai sẽ cùng trỏ vào một đối tượng. Cần tạo bản sao.",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "L1 = [1, 2]\nL2 = L1.___()\nL2.append(3)\nprint(len(L1)) # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T3-Q82",
+  "topic": "T3",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Xóa phần tử đầu tiên có giá trị 'red' xuất hiện trong danh sách.",
+  "code": "colors = ['red', 'blue', 'red']\ncolors.___('red')\nprint(len(colors)) # 2",
+  "options": [
+   "pop",
+   "remove",
+   "delete",
+   "discard"
+  ],
+  "answer": 1,
+  "explanation": "remove(value) tìm và xóa phần tử đầu tiên có giá trị bằng 'value'.",
+  "hint": "Phương thức này xóa dựa trên giá trị (value) chứ không dựa trên vị trí (index).",
+  "errorCategory": "method",
+  "tags": [
+   "list-methods"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "colors = ['red', 'blue', 'red']\ncolors.___('red')\nprint(len(colors)) # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T4-Q74",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền phương thức để thêm phần tử 3 vào tập hợp (set).",
+  "code": "s = {1, 2}\ns.___(3)\nprint(len(s))  # 3",
+  "options": [
+   "insert",
+   "append",
+   "push",
+   "add"
+  ],
+  "answer": 3,
+  "explanation": "Trong Python, phương thức add() được dùng để thêm một phần tử vào set. append() và insert() là của list, push() không tồn tại trong tập hợp Python.",
+  "hint": "Phương thức này dùng cho tập hợp, không phải danh sách.",
+  "errorCategory": "method",
+  "tags": [
+   "set-ops"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s = {1, 2}\ns.___ (3)\nprint(len(s))  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T4-Q75",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào lấy giá trị của khóa 'b', nếu không có thì trả về 0?",
+  "code": "d = {'a': 1}\nval = d.___('b', 0)\nprint(val)  # 0",
+  "options": [
+   "retrieve",
+   "get",
+   "fetch",
+   "find"
+  ],
+  "answer": 1,
+  "explanation": "Phương thức get(key, default) trả về giá trị của key nếu tồn tại, ngược lại trả về giá trị mặc định được cung cấp.",
+  "hint": "Đây là cách truy cập an toàn để tránh lỗi KeyError.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-access-get"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "d = {'a': 1}\nval = d.___('b', 0)\nprint(val)  # 0",
+   "expect": "0"
+  }
+ },
+ {
+  "id": "T4-Q76",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền phương thức để lặp qua cả khóa và giá trị của dictionary.",
+  "code": "d = {'id': 101, 'name': 'An'}\nfor k, v in d.___():\n    print(k, v)",
+  "options": [
+   "keys",
+   "values",
+   "items",
+   "pairs"
+  ],
+  "answer": 2,
+  "explanation": "Phương thức items() trả về một view chứa các cặp tuple (key, value), cho phép giải nén thành hai biến k và v.",
+  "hint": "Bạn cần cả 'khóa' và 'giá trị' trong mỗi lần lặp.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-iteration"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "d = {'id': 101, 'name': 'An'}\nfor k, v in d.___():\n    print(k, v)",
+   "expect": "id 101\nname An"
+  }
+ },
+ {
+  "id": "T4-Q77",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền phương thức để gộp các cặp key-value từ dictionary khác vào d.",
+  "code": "d = {'a': 1}\nd.___({'b': 2, 'c': 3})\nprint(len(d))  # 3",
+  "options": [
+   "merge",
+   "extend",
+   "append",
+   "update"
+  ],
+  "answer": 3,
+  "explanation": "update() cập nhật dictionary bằng cách thêm các cặp từ dictionary hoặc iterable khác, ghi đè nếu key đã tồn tại.",
+  "hint": "Phương thức này dùng để cập nhật nội dung từ một dict khác.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-update-delete"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "d = {'a': 1}\nd.___ ({'b': 2, 'c': 3})\nprint(len(d))  # 3",
+   "expect": "3"
+  }
+ },
+ {
+  "id": "T4-Q78",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào kiểm tra một khóa có tồn tại trong dictionary hay không?",
+  "code": "d = {'status': 'OK'}\nif 'status' ___ d:\n    print('Yes')  # Yes",
+  "options": [
+   "exists",
+   "contains",
+   "has",
+   "in"
+  ],
+  "answer": 3,
+  "explanation": "Toán tử 'in' được dùng để kiểm tra sự tồn tại của một khóa (key) trong dictionary.",
+  "hint": "Toán tử kiểm tra thành viên (membership operator).",
+  "errorCategory": "syntax",
+  "tags": [
+   "dict-access-get"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "d = {'status': 'OK'}\nif 'status' ___ d:\n    print('Yes')  # Yes",
+   "expect": "Yes"
+  }
+ },
+ {
+  "id": "T4-Q79",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền hàm để kết hợp hai danh sách thành một dictionary.",
+  "code": "keys = ['x', 'y']\nvals = [10, 20]\nd = dict(___(keys, vals))\nprint(d['y'])  # 20",
+  "options": [
+   "enumerate",
+   "combine",
+   "zip",
+   "map"
+  ],
+  "answer": 2,
+  "explanation": "Hàm zip() kết hợp các phần tử của các iterable thành các cặp tuple, sau đó dict() chuyển chúng thành dictionary.",
+  "hint": "Hàm này tạo ra các cặp tương ứng từ hai danh sách.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-update-delete"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "keys = ['x', 'y']\nvals = [10, 20]\nd = dict(___ (keys, vals))\nprint(d['y'])  # 20",
+   "expect": "20"
+  }
+ },
+ {
+  "id": "T4-Q80",
+  "topic": "T4",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền phương thức để xóa toàn bộ phần tử trong dictionary.",
+  "code": "d = {'a': 1, 'b': 2}\nd.___()\nprint(len(d))  # 0",
+  "options": [
+   "remove",
+   "empty",
+   "clear",
+   "delete"
+  ],
+  "answer": 2,
+  "explanation": "clear() là phương thức làm rỗng hoàn toàn một dictionary hoặc set trong Python.",
+  "hint": "Làm sạch (rỗng) đối tượng.",
+  "errorCategory": "method",
+  "tags": [
+   "dict-update-delete"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "d = {'a': 1, 'b': 2}\nd.___ ()\nprint(len(d))  # 0",
+   "expect": "0"
+  }
+ },
+ {
+  "id": "T4-Q81",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền phương thức để tìm các phần tử có ở s1 nhưng KHÔNG có ở s2.",
+  "code": "s1 = {1, 2, 3}\ns2 = {2, 3, 4}\nres = s1.___(s2)\nprint(res)  # {1}",
+  "options": [
+   "discard",
+   "difference",
+   "minus",
+   "remove"
+  ],
+  "answer": 1,
+  "explanation": "difference() thực hiện phép hiệu, trả về các phần tử chỉ thuộc về tập hợp gọi phương thức.",
+  "hint": "Phép toán lấy phần dư (phép hiệu) giữa hai tập hợp.",
+  "errorCategory": "method",
+  "tags": [
+   "set-ops"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s1 = {1, 2, 3}\ns2 = {2, 3, 4}\nres = s1.___ (s2)\nprint(res)  # {1}",
+   "expect": "{1}"
+  }
+ },
+ {
+  "id": "T4-Q82",
+  "topic": "T4",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Phương thức nào xóa phần tử 10 khỏi set mà không gây lỗi nếu 10 không tồn tại?",
+  "code": "s = {1, 2}\ns.___(10)\nprint(len(s))  # 2",
+  "options": [
+   "remove",
+   "pop",
+   "discard",
+   "delete"
+  ],
+  "answer": 2,
+  "explanation": "Khác với remove() sẽ báo lỗi KeyError, discard() sẽ không làm gì nếu phần tử cần xóa không có trong set.",
+  "hint": "Phương thức này an toàn hơn remove() khi không chắc phần tử có tồn tại hay không.",
+  "errorCategory": "method",
+  "tags": [
+   "set-ops"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "s = {1, 2}\ns.___ (10)\nprint(len(s))  # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T5-Q52",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền từ khóa để định nghĩa hàm nặc danh (lambda function) nhận vào x và trả về x bình phương.",
+  "code": "sq = ___ x: x*x\nprint(sq(4))  # 16",
+  "options": [
+   "def",
+   "func",
+   "inline",
+   "lambda"
+  ],
+  "answer": 3,
+  "explanation": "Từ khóa 'lambda' được dùng để tạo các hàm nặc danh ngắn gọn trên một dòng. 'def' dùng để định nghĩa hàm có tên đầy đủ.",
+  "hint": "Đây là đặc trưng của hàm nặc danh trong Python.",
+  "errorCategory": "syntax",
+  "tags": [
+   "lambda"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "sq = ___ x: x*x\nprint(sq(4))  # 16",
+   "expect": "16"
+  }
+ },
+ {
+  "id": "T5-Q53",
+  "topic": "T5",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Cú pháp nào giúp hàm nhận vào số lượng tham số vị trí (positional arguments) tùy ý?",
+  "code": "def my_sum(___):\n    return sum(args)\nprint(my_sum(1, 2, 3))  # 6",
+  "options": [
+   "list_args",
+   "args",
+   "*args",
+   "**args"
+  ],
+  "answer": 2,
+  "explanation": "Toán tử '*' trước tên tham số (thường đặt tên là args) dùng để gom tất cả các đối số vị trí truyền vào thành một tuple.",
+  "hint": "Sử dụng toán tử unpacking cho tham số vị trí.",
+  "errorCategory": "concept",
+  "tags": [
+   "args-kwargs"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "def my_sum(___):\n    return sum(args)\nprint(my_sum(1, 2, 3))  # 6",
+   "expect": "6"
+  }
+ },
+ {
+  "id": "T5-Q54",
+  "topic": "T5",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền tên hàm có sẵn để lọc ra các số chẵn từ danh sách dựa trên điều kiện của lambda.",
+  "code": "nums = [1, 2, 3, 4]\nres = list(___(lambda x: x % 2 == 0, nums))\nprint(res)  # [2, 4]",
+  "options": [
+   "find",
+   "map",
+   "select",
+   "filter"
+  ],
+  "answer": 3,
+  "explanation": "Hàm 'filter' nhận vào một hàm điều kiện và một iterable, trả về các phần tử thỏa mãn (True). 'map' dùng để biến đổi phần tử.",
+  "hint": "Hàm này dùng để 'gạn lọc' dữ liệu.",
+  "errorCategory": "method",
+  "tags": [
+   "lambda"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "nums = [1, 2, 3, 4]\nres = list(___(lambda x: x % 2 == 0, nums))\nprint(res)  # [2, 4]",
+   "expect": "[2, 4]"
+  }
+ },
+ {
+  "id": "T5-Q55",
+  "topic": "T5",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để hàm sử dụng giá trị 1 làm bước nhảy mặc định khi không được truyền.",
+  "code": "def count(n, step=___):\n    return n + step\nprint(count(10))  # 11",
+  "options": [
+   "default",
+   "1",
+   "0",
+   "None"
+  ],
+  "answer": 1,
+  "explanation": "Tham số mặc định được gán giá trị ngay trong định nghĩa hàm. Ở đây 10 + 1 = 11.",
+  "hint": "Nhìn vào kết quả 11 và đối số 10 truyền vào.",
+  "errorCategory": "theory",
+  "tags": [
+   "default-args"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "def count(n, step=___):\n    return n + step\nprint(count(10))  # 11",
+   "expect": "11"
+  }
+ },
+ {
+  "id": "T5-Q56",
+  "topic": "T5",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền biểu thức lambda để sắp xếp danh sách các tuple theo giá trị số đứng sau.",
+  "code": "pts = [(1, 8), (3, 2), (5, 4)]\npts.sort(key=___)\nprint(pts[0][1])  # 2",
+  "options": [
+   "itemgetter(1)",
+   "lambda x: x",
+   "lambda x: x[1]",
+   "lambda x: x[0]"
+  ],
+  "answer": 2,
+  "explanation": "key=lambda x: x[1] chỉ định việc sắp xếp dựa trên phần tử tại chỉ số 1 của mỗi tuple. (3, 2) có số 2 nhỏ nhất nên đứng đầu.",
+  "hint": "Cần truy cập vào phần tử thứ hai của mỗi đối tượng x.",
+  "errorCategory": "method",
+  "tags": [
+   "lambda"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "pts = [(1, 8), (3, 2), (5, 4)]\npts.sort(key=___)\nprint(pts[0][1])  # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T5-Q57",
+  "topic": "T5",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để hàm 'info' nhận các tham số dưới dạng từ điển (keyword arguments).",
+  "code": "def info(___):\n    return data.get('age')\nprint(info(name='An', age=20))  # 20",
+  "options": [
+   "data",
+   "*data",
+   "**data",
+   "dict_data"
+  ],
+  "answer": 2,
+  "explanation": "Toán tử '**' trước tên tham số dùng để gom các đối số dạng đặt tên (key=value) thành một dictionary.",
+  "hint": "Cú pháp này thường đi đôi với *args nhưng dành cho dictionary.",
+  "errorCategory": "syntax",
+  "tags": [
+   "args-kwargs"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "def info(___):\n    return data.get('age')\nprint(info(name='An', age=20))  # 20",
+   "expect": "20"
+  }
+ },
+ {
+  "id": "T6-Q48",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Chế độ (mode) nào được dùng để mở file nhằm ghi thêm nội dung vào cuối file mà không xóa nội dung cũ?",
+  "code": "f = open('data.txt', 'w')\nf.write('A')\nf.close()\nf = open('data.txt', '___')\nf.write('B')\nf.close()\nprint(open('data.txt').read())  # AB",
+  "options": [
+   "append",
+   "a",
+   "r",
+   "w"
+  ],
+  "answer": 1,
+  "explanation": "Chế độ 'a' (append) cho phép ghi thêm vào cuối file. 'w' sẽ xóa nội dung cũ, 'r' chỉ cho phép đọc, và 'append' không phải là mode hợp lệ.",
+  "hint": "Viết tắt của từ 'append'.",
+  "errorCategory": "concept",
+  "tags": [
+   "file-modes"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "f = open('data.txt', 'w')\nf.write('A')\nf.close()\nf = open('data.txt', '___')\nf.write('B')\nf.close()\nprint(open('data.txt').read())  # AB",
+   "expect": "AB"
+  }
+ },
+ {
+  "id": "T6-Q49",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Phương thức nào dùng để đọc tất cả các dòng trong file và trả về một danh sách (list)?",
+  "code": "with open('test.txt', 'w') as f:\n    f.write('line1\\nline2')\nwith open('test.txt', 'r') as f:\n    lines = f.___()\n    print(len(lines))  # 2",
+  "options": [
+   "readlines",
+   "readline",
+   "split",
+   "read"
+  ],
+  "answer": 0,
+  "explanation": "readlines() trả về một danh sách các dòng. readline() chỉ đọc 1 dòng, read() đọc toàn bộ thành 1 chuỗi duy nhất.",
+  "hint": "Phương thức này trả về số nhiều (các dòng).",
+  "errorCategory": "method",
+  "tags": [
+   "file-modes"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "with open('test.txt', 'w') as f:\n    f.write('line1\\nline2')\nwith open('test.txt', 'r') as f:\n    lines = f.___()\n    print(len(lines))  # 2",
+   "expect": "2"
+  }
+ },
+ {
+  "id": "T6-Q50",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào dùng để định nghĩa khối lệnh luôn luôn được thực thi, dù có lỗi xảy ra hay không?",
+  "code": "try:\n    x = 1 / 0\nexcept:\n    x = 0\n___:\n    print('Finish')  # Finish",
+  "options": [
+   "finally",
+   "catch",
+   "else",
+   "final"
+  ],
+  "answer": 0,
+  "explanation": "finally luôn chạy bất kể try có phát sinh lỗi hay không. else chỉ chạy khi không có lỗi. catch và final thuộc về các ngôn ngữ khác (Java/C#).",
+  "hint": "Thường dùng để đóng file hoặc giải phóng tài nguyên.",
+  "errorCategory": "syntax",
+  "tags": [
+   "try-except"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "try:\n    x = 1 / 0\nexcept:\n    x = 0\n___:\n    print('Finish')  # Finish",
+   "expect": "Finish"
+  }
+ },
+ {
+  "id": "T6-Q51",
+  "topic": "T6",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào được sử dụng để chủ động kích hoạt (ném ra) một ngoại lệ?",
+  "code": "def check_age(age):\n    if age < 0:\n        ___ ValueError('Tuổi không hợp lệ')\n\ntry:\n    check_age(-1)\nexcept ValueError:\n    print('Caught')  # Caught",
+  "options": [
+   "raise",
+   "except",
+   "error",
+   "throw"
+  ],
+  "answer": 0,
+  "explanation": "Trong Python, từ khóa 'raise' được dùng để ném ra một ngoại lệ. 'throw' được dùng trong Java/C++.",
+  "hint": "Đối lập với việc bắt lỗi (except).",
+  "errorCategory": "syntax",
+  "tags": [
+   "try-except"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "def check_age(age):\n    if age < 0:\n        ___ ValueError('Tuổi không hợp lệ')\n\ntry:\n    check_age(-1)\nexcept ValueError:\n    print('Caught')  # Caught",
+   "expect": "Caught"
+  }
+ },
+ {
+  "id": "T7-Q49",
+  "topic": "T7",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền tên phương thức khởi tạo để gán giá trị cho thuộc tính của đối tượng.",
+  "code": "class Pet:\n    def ___(self, n):\n        self.name = n\np = Pet('Mimi')\nprint(p.name)  # Mimi",
+  "options": [
+   "init",
+   "__start__",
+   "__init__",
+   "__construct__"
+  ],
+  "answer": 2,
+  "explanation": "Trong Python, __init__ là phương thức đặc biệt được gọi tự động khi khởi tạo một thực thể của lớp. init (thiếu gạch dưới) hay __construct__ (kiểu PHP) là sai cú pháp.",
+  "hint": "Đây là phương thức 'Magic method' bắt đầu và kết thúc bằng hai dấu gạch dưới.",
+  "errorCategory": "method",
+  "tags": [
+   "class-init"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "class Pet:\n    def ___(self, n):\n        self.name = n\np = Pet('Mimi')\nprint(p.name)  # Mimi",
+   "expect": "Mimi"
+  }
+ },
+ {
+  "id": "T7-Q50",
+  "topic": "T7",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Từ khóa nào đại diện cho chính thực thể (instance) đang thực hiện phương thức để truy cập thuộc tính?",
+  "code": "class Box:\n    def set_val(self, v):\n        ___.val = v\nb = Box()\nb.set_val(10)\nprint(b.val)  # 10",
+  "options": [
+   "self",
+   "me",
+   "cls",
+   "this"
+  ],
+  "answer": 0,
+  "explanation": "Python sử dụng tham số đầu tiên (thường đặt tên là self) để tham chiếu đến chính đối tượng hiện tại. 'this' phổ biến trong Java/C++ nhưng không phải từ khóa chuẩn trong Python.",
+  "hint": "Tham số này luôn xuất hiện ở vị trí đầu tiên trong danh sách tham số của phương thức lớp.",
+  "errorCategory": "concept",
+  "tags": [
+   "self"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "class Box:\n    def set_val(self, v):\n        ___.val = v\nb = Box()\nb.set_val(10)\nprint(b.val)  # 10",
+   "expect": "10"
+  }
+ },
+ {
+  "id": "T7-Q51",
+  "topic": "T7",
+  "difficulty": 1,
+  "type": "replace",
+  "question": "Điền vào chỗ trống để lớp Bird kế thừa từ lớp Animal.",
+  "code": "class Animal: pass\nclass Bird(___):\n    pass\nb = Bird()\nprint(isinstance(b, Animal))  # True",
+  "options": [
+   "parent",
+   "extends Animal",
+   "super",
+   "Animal"
+  ],
+  "answer": 3,
+  "explanation": "Để kế thừa trong Python, ta đặt tên lớp cha bên trong cặp ngoặc đơn ngay sau tên lớp con. Python không sử dụng từ khóa 'extends' như Java.",
+  "hint": "Chỉ cần điền tên của lớp cha vào giữa cặp ngoặc đơn.",
+  "errorCategory": "syntax",
+  "tags": [
+   "inheritance"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "class Animal: pass\nclass Bird(___):\n    pass\nb = Bird()\nprint(isinstance(b, Animal))  # True",
+   "expect": "True"
+  }
+ },
+ {
+  "id": "T7-Q52",
+  "topic": "T7",
+  "difficulty": 2,
+  "type": "replace",
+  "question": "Hàm nào được dùng để gọi phương thức m() của lớp cha từ lớp con?",
+  "code": "class A:\n    def m(self): return 1\nclass B(A):\n    def m(self): return ___().m() + 1\nprint(B().m())  # 2",
+  "options": [
+   "base",
+   "super",
+   "parent",
+   "this"
+  ],
+  "answer": 1,
+  "explanation": "Hàm super() trả về một đối tượng tạm thời của lớp cha, cho phép gọi các phương thức đã bị ghi đè (override) ở lớp con.",
+  "hint": "Hàm này giúp tránh việc gọi tên lớp cha một cách trực tiếp.",
+  "errorCategory": "method",
+  "tags": [
+   "inheritance-super"
+  ],
+  "source": "exam",
+  "reserve": false,
+  "check": {
+   "code": "class A:\n    def m(self): return 1\nclass B(A):\n    def m(self): return ___().m() + 1\nprint(B().m())  # 2",
+   "expect": "2"
+  }
  }
 ]

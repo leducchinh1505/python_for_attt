@@ -28,7 +28,7 @@ App bám theo format này ở hai chỗ:
 | Đường dẫn | Nội dung |
 |---|---|
 | `index.html` | App hoàn chỉnh (file duy nhất cần dùng) |
-| `data/mcq.json` | 401 câu trắc nghiệm, 8 chủ đề. 342 câu thuộc dạng của đề thi: 267 câu đọc code, 75 câu thay thế code |
+| `data/mcq.json` | 500 câu trắc nghiệm, 8 chủ đề: 305 câu đọc code, 135 câu điền/thay thế code (có 50 câu của đề minh họa, mã `DM-xx`) |
 | `data/coding.json` | 50 bài code kèm test và lời giải mẫu (16 bài list/dict ngắn theo format đề) |
 | `data/materials.json` | Tài liệu học theo chủ đề, mỗi mục ghi nguồn (giáo trình / đề cũ / bổ sung) |
 | `src/app.html` | Giao diện và logic |

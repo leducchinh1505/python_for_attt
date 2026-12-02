@@ -38,6 +38,12 @@ def fill(code, opt):
     return code.replace('___', opt.replace('\n', '\n' + indent), 1)
 
 
+def opt_output(o):
+    """Text phương án -> output thật: 'Báo lỗi X' là exception X; 'A rồi B' là hai dòng A, B."""
+    m = re.fullmatch(r'Báo lỗi (\w+)', o.strip())
+    return m.group(1) if m else o.replace(' rồi ', '\n')
+
+
 def check_mcq(q):
     out = []
     opts = q['options']
@@ -47,19 +53,23 @@ def check_mcq(q):
         return out + ['answer ngoài phạm vi']
     if re.search(r'(đáp án|phương án|câu|chọn)\s*[ABCD]\b', q.get('explanation', '') + q.get('hint', ''), re.I):
         out.append('giải thích nhắc chữ cái phương án (sẽ sai khi xáo trộn)')
-    if q['type'] == 'output' and q.get('code'):
-        k1, got, stdout = run_snippet(q['code'])
-        k2, got2, _ = run_snippet(q['code'])
+    if q['type'] == 'output' and (q.get('verify') or q.get('code')):
+        # `verify`: code chỉ dùng để kiểm chứng, khi code hiển thị không tự in ra text đáp án.
+        src = q.get('verify') or q['code']
+        k1, got, stdout = run_snippet(src)
+        k2, got2, _ = run_snippet(src)
         if (k1, got) != (k2, got2):
             out.append('code cho kết quả khác nhau giữa 2 lần chạy')
         if k1 == 'EXC' and stdout:
             out.append(f'in ra output trước khi lỗi {got}')
-        want = opts[q['answer']]
+        want = opt_output(opts[q['answer']])
         if norm(got) != norm(want):
-            match = [i for i, o in enumerate(opts) if norm(o) == norm(got)]
+            match = [i for i, o in enumerate(opts) if norm(opt_output(o)) == norm(got)]
             out.append(f"đáp án ghi {q['answer']}={want!r}, chạy thật ra {got!r}, khớp phương án {match}")
     elif q['type'] == 'replace':
-        code, expect = q.get('code', ''), q.get('expect')
+        # `check`: bản code chạy được để kiểm chứng (đề thật thường không có print).
+        chk = q.get('check') or {}
+        code, expect = chk.get('code', q.get('code', '')), chk.get('expect', q.get('expect'))
         if code.count('___') != 1 or expect is None:
             return out + ['câu replace cần đúng một ___ trong code và trường expect']
         ok = []

@@ -200,7 +200,7 @@ function md(src){
 }
 const srcBadge = s => `<span class="badge src-${esc(s)}">${esc(SRC[s]||s)}</span>`;
 function qBody(q,size=16,noQ=false){
-  return `${noQ?'':`<div style="font-size:${size}px;margin:6px 0 4px">${inline(q.question)}</div>`}${q.code?`<pre class="code">${esc(q.code)}</pre>`:''}${q.type==='replace'?`<div class="small muted" style="margin:-4px 0 2px">Kết quả mong muốn:</div><pre class="code expect">${q.expect?esc(q.expect):'(không in gì, chương trình chạy không lỗi)'}</pre>`:''}`}
+  return `${noQ?'':`<div style="font-size:${size}px;margin:6px 0 4px">${inline(q.question)}</div>`}${q.code?`<pre class="code">${esc(q.code)}</pre>`:''}${q.type==='replace'&&q.expect!==undefined?`<div class="small muted" style="margin:-4px 0 2px">Kết quả mong muốn:</div><pre class="code expect">${q.expect?esc(q.expect):'(không in gì, chương trình chạy không lỗi)'}</pre>`:''}`}
 const isPlain = q => q.type==='theory' || q.options.some(o=>o.length>60 && /\s[a-zà-ỹ]+\s/i.test(o) && !/[()\[\]=]/.test(o));
 
 /* ---------------- stats & mastery ---------------- */
@@ -813,10 +813,12 @@ function viewReview(v){
 /* ---------------- Mock exam ----------------
    Format theo thầy công bố: phần 1 trắc nghiệm (50 câu / 20 phút, đọc code hoặc thay thế code),
    phần 2 lập trình (2 bài / 15 phút, thao tác trên list và dict). Hai phần tính giờ riêng. */
-const MOCK_MIX={T1:7,T2:7,T3:8,T4:8,T5:6,T6:5,T7:5,T8:4};
-function buildMock(){
+// Theo đề minh họa của thầy: chuỗi 10, list 10, vòng lặp 10, dict 10, hàm 5, file/exception 3, OOP 2.
+const MOCK_MIX={T1:10,T2:10,T3:10,T4:10,T5:5,T6:3,T7:2,T8:0};
+const DEMO_IDS=MCQ.filter(q=>q.demo).map(q=>q.id);
+function buildMock(demo){
   const st=S.settings,nM=st.mockMcq,nC=st.mockCode;
-  const pool=MCQ.filter(q=>EXAM_TYPES.includes(q.type));
+  const pool=MCQ.filter(q=>EXAM_TYPES.includes(q.type)&&!q.demo);
   const pick=[],used=new Set();
   const take=(ids,n)=>{const c=shuffle(pool.filter(q=>ids.includes(q.topic)&&!used.has(q.id))).sort((a,b)=>(isSeen(a)-isSeen(b))||(a.reserve-b.reserve));for(const q of c.slice(0,n)){pick.push(q.id);used.add(q.id)}};
   const tot=Object.values(MOCK_MIX).reduce((a,b)=>a+b,0);
@@ -828,7 +830,7 @@ function buildMock(){
   for(const c of cpool){if(codes.length>=nC)break;if(!codes.includes(c.id))codes.push(c.id)}
   const now=Date.now();
   return {v:2,phase:pick.length?'mcq':'code',start:now,phaseStart:now,mcqMin:st.mockMcqMin,codeMin:st.mockCodeMin,mcqSec:0,
-    mcq:shuffle(pick),code:codes,ans:{},codeSrc:Object.fromEntries(codes.map(id=>[id,C_BY_ID[id].starter||''])),cur:0,curCode:0};
+    mcq:demo?DEMO_IDS.slice():shuffle(pick),demo:!!demo,code:codes,ans:{},codeSrc:Object.fromEntries(codes.map(id=>[id,C_BY_ID[id].starter||''])),cur:0,curCode:0};
 }
 function mockNextPhase(){
   const M=S.activeMock;if(!M)return;
@@ -849,8 +851,10 @@ function viewMock(v,[sub]){
       <div class="metric"><div class="l">Phần 2 · Lập trình</div><div class="v">${st.mockCode} bài / ${st.mockCodeMin} phút</div><div class="d">Thao tác trên list và dict, chấm bằng bộ test</div></div></div>
     <div class="fb warn"><strong>Nguồn cấu trúc đề:</strong><div class="body">Số câu, thời gian và dạng bài lấy theo thông báo của thầy. Thầy chưa nói tỷ trọng điểm, nên điểm ở đây tạm tính ${st.mcqWeight}% trắc nghiệm + ${100-st.mcqWeight}% code. Thầy có nói "có thể thêm phần khác", nên vẫn nên ôn đủ 8 chủ đề. Đổi các thông số trong Cài đặt.</div></div>
     <div class="card"><div class="row"><div><strong>Đề mới</strong><div class="small muted">Chỉ lấy câu dạng đọc code / thay thế code / tìm lỗi (${nPool} câu, bạn chưa làm ${nNew} câu), chia theo chủ đề, ưu tiên câu chưa làm. Bài code: một bài list, một bài dict, ưu tiên bài chưa đạt.</div></div><span class="spacer"></span><button class="primary" id="start">Bắt đầu thi</button></div></div>
+    ${DEMO_IDS.length?`<div class="card"><div class="row"><div><strong>Đề minh họa của thầy</strong><div class="small muted">Đúng ${DEMO_IDS.length} câu trắc nghiệm của đề minh họa, giữ nguyên thứ tự; phần code vẫn là 2 bài list/dict.</div></div><span class="spacer"></span><button id="start-demo">Làm đề minh họa</button></div></div>`:''}
     ${last?`<div class="card small">Lần gần nhất (${fmtDate(last.ts)}): <strong>${last.score.toFixed(1)}/10</strong> · trắc nghiệm ${last.mcqOk}/${last.mcqTotal} · code ${Math.round(last.codeRatio*100)}%. <a href="#/mock/result">Xem lại</a></div>`:''}`;
-    $('#start').onclick=()=>{S.activeMock=buildMock();save();route()};return}
+    $('#start').onclick=()=>{S.activeMock=buildMock();save();route()};
+    const sd=$('#start-demo');if(sd)sd.onclick=()=>{S.activeMock=buildMock(true);save();route()};return}
   const isM=M.phase==='mcq';
   const endAt=M.phaseStart+(isM?M.mcqMin:M.codeMin)*60000;
   const per=M.mcqMin*60000/Math.max(1,M.mcq.length);
