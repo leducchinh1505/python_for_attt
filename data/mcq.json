@@ -744,120 +744,135 @@
   "topic": "T1",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "s = \"python is fun\"\nprint(___)",
+  "question": "Điền phương thức để chuyển chữ cái đầu tiên của chuỗi thành chữ hoa.",
+  "code": "s = 'python is fun'\nprint(s.___())  # Python is fun",
   "options": [
-   "s.swapcase()",
-   "s.capitalize()",
-   "s.title()",
-   "s.upper()"
+   "swapcase",
+   "upper",
+   "capitalize",
+   "title"
   ],
-  "answer": 1,
-  "explanation": "capitalize() chỉ viết hoa chữ cái đầu tiên của cả chuỗi. title() viết hoa chữ cái đầu của mỗi từ, upper() viết hoa toàn bộ, swapcase() đảo ngược hoa-thường.",
-  "hint": "Phương thức nào chỉ viết hoa chữ cái đầu tiên của chuỗi?",
+  "answer": 2,
+  "explanation": "Phương thức capitalize() viết hoa chữ cái đầu tiên của toàn bộ chuỗi. title() viết hoa chữ đầu mỗi từ, upper() viết hoa toàn bộ.",
+  "hint": "Phương thức này chỉ tác động lên duy nhất ký tự ở chỉ số 0.",
   "errorCategory": "method",
   "tags": [
    "string-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "Python is fun"
+  "check": {
+   "code": "s = 'python is fun'\nprint(s.___())  # Python is fun",
+   "expect": "Python is fun"
+  }
  },
  {
   "id": "T1-Q34",
   "topic": "T1",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để in chuỗi đảo ngược nhưng bỏ đi ký tự cuối cùng của chuỗi gốc (tương đương ký tự đầu của chuỗi đảo).",
-  "code": "s = \"ABCDEF\"\nprint(___)",
+  "question": "Điền chỉ số slice để đảo ngược chuỗi nhưng bỏ qua ký tự cuối cùng của chuỗi gốc.",
+  "code": "s = 'ABCDEF'\nprint(s[___])  # EDCBA",
   "options": [
-   "s[-2::-1]",
-   "s[-1:0:-1]",
-   "s[::-1]",
-   "s[:-1:-1]"
+   "-2::-1",
+   ":-1:-1",
+   "-1:0:-1",
+   "::-1"
   ],
   "answer": 0,
-  "explanation": "s[-2::-1] bắt đầu từ ký tự 'E' (index -2), đi lùi về hết chuỗi gốc. s[-1:0:-1] sẽ dừng trước index 0 nên mất chữ 'A'.",
-  "hint": "Cần đảo ngược chuỗi và bắt đầu từ vị trí thứ hai tính từ bên phải.",
+  "explanation": "s[-2::-1] bắt đầu từ ký tự thứ 2 tính từ phải sang ('E'), bước nhảy -1 giúp đi ngược về đầu chuỗi.",
+  "hint": "Cần bắt đầu từ index -2 và đi lùi.",
   "errorCategory": "logic",
   "tags": [
    "string-index-slice"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "EDCBA"
+  "check": {
+   "code": "s = 'ABCDEF'\nprint(s[___])  # EDCBA",
+   "expect": "EDCBA"
+  }
  },
  {
   "id": "T1-Q35",
   "topic": "T1",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để lấy ra chữ số hàng chục của một số nguyên dương n.",
-  "code": "n = 123\nprint(___)",
+  "question": "Lệnh nào lấy ra chữ số hàng chục của số nguyên dương n?",
+  "code": "n = 123\nprint(___)  # 2",
   "options": [
-   "int(str(n)[0])",
-   "(n // 10) % 10",
+   "n // 100",
    "n // 10",
-   "n % 100"
+   "n % 100",
+   "(n // 10) % 10"
   ],
-  "answer": 1,
-  "explanation": "n // 10 loại bỏ chữ số hàng đơn vị (123 // 10 = 12). Sau đó lấy dư cho 10 để lấy chữ số cuối của kết quả đó (12 % 10 = 2).",
-  "hint": "Hãy kết hợp phép chia nguyên và phép chia lấy dư.",
+  "answer": 3,
+  "explanation": "n // 10 bỏ chữ số đơn vị (123 -> 12), sau đó % 10 lấy chữ số cuối cùng của kết quả đó (12 -> 2).",
+  "hint": "Kết hợp phép chia nguyên và phép chia lấy dư.",
   "errorCategory": "logic",
   "tags": [
    "floor-div-mod"
   ],
   "source": "supplement",
   "reserve": true,
-  "expect": "2"
+  "check": {
+   "code": "n = 123\nprint(___)  # 2",
+   "expect": "2"
+  }
  },
  {
   "id": "T1-Q36",
   "topic": "T1",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "x = \"5\"\ny = 2\nprint(___)",
+  "question": "Toán tử nào giúp lặp lại chuỗi x theo số lần y?",
+  "code": "x = '5'\ny = 2\nprint(___)  # 55",
   "options": [
-   "x + y",
+   "int(x) * y",
+   "x ** y",
    "x * y",
-   "str(int(x) * y)",
-   "int(x) * y"
+   "x + y"
   ],
-  "answer": 1,
-  "explanation": "Trong Python, khi nhân một chuỗi (string) với một số nguyên (int), chuỗi đó sẽ được lặp lại n lần. \"5\" * 2 = \"55\".",
-  "hint": "Làm thế nào để lặp lại một chuỗi nhiều lần?",
+  "answer": 2,
+  "explanation": "Trong Python, toán tử * khi dùng giữa một string và một int sẽ thực hiện phép lặp chuỗi.",
+  "hint": "String nhân với một số nguyên sẽ tạo ra chuỗi lặp lại.",
   "errorCategory": "concept",
   "tags": [
    "type-conversion"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "55"
+  "check": {
+   "code": "x = '5'\ny = 2\nprint(___)  # 55",
+   "expect": "55"
+  }
  },
  {
   "id": "T1-Q37",
   "topic": "T1",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để loại bỏ toàn bộ dấu gạch ngang trong chuỗi.",
-  "code": "p = \"0912-345-678\"\nprint(___)",
+  "question": "Điền phương thức để thay thế tất cả dấu gạch ngang thành chuỗi rỗng.",
+  "code": "p = '0912-345-678'\nprint(p.___('-', ''))  # 0912345678",
   "options": [
-   "\"\".join(p.split())",
-   "p.remove(\"-\")",
-   "p.replace(\"-\", \"\")",
-   "p.strip(\"-\")"
+   "strip",
+   "replace",
+   "remove",
+   "split"
   ],
-  "answer": 2,
-  "explanation": "replace(\"-\", \"\") thay thế tất cả các ký tự '-' bằng chuỗi rỗng. strip(\"-\") chỉ xóa ở hai đầu chuỗi. split() mặc định tách theo khoảng trắng chứ không phải dấu gạch ngang.",
-  "hint": "Sử dụng phương thức thay thế một mẫu ký tự trong chuỗi.",
+  "answer": 1,
+  "explanation": "replace(old, new) thay thế tất cả các lần xuất hiện của ký tự chỉ định trong chuỗi.",
+  "hint": "Tìm phương thức có chức năng thay thế (replace).",
   "errorCategory": "method",
   "tags": [
    "string-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "0912345678"
+  "check": {
+   "code": "p = '0912-345-678'\nprint(p.___('-', ''))  # 0912345678",
+   "expect": "0912345678"
+  }
  },
  {
   "id": "T1-Q38",
@@ -1118,19 +1133,19 @@
  {
   "id": "T1-Q49",
   "topic": "T1",
-  "difficulty": 1,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra tổng các chữ số của n.",
-  "code": "n = 1234\ntotal = ___\nprint(total)",
+  "question": "Điền tên hàm để chuyển đổi từng ký tự số trong chuỗi thành số nguyên.",
+  "code": "n = 123\ntotal = sum(map(___, str(n)))\nprint(total)  # 6",
   "options": [
-   "sum(int(d) for d in str(n))",
-   "sum(map(str, n))",
-   "int(sum(str(n)))",
-   "sum(n.split())"
+   "int",
+   "str",
+   "abs",
+   "float"
   ],
   "answer": 0,
-  "explanation": "Để tính tổng chữ số, ta chuyển n thành string để lặp qua từng ký tự, chuyển ngược từng ký tự thành int và dùng hàm sum().",
-  "hint": "Cần biến số thành chuỗi để truy cập từng chữ số.",
+  "explanation": "map(int, str(n)) áp dụng hàm int lên từng ký tự của chuỗi '123', tạo ra dãy số 1, 2, 3 để hàm sum tính tổng.",
+  "hint": "Hàm nào dùng để chuyển chuỗi thành số nguyên?",
   "errorCategory": "implementation",
   "tags": [
    "digit-sum",
@@ -1138,24 +1153,27 @@
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "10"
+  "check": {
+   "code": "n = 123\ntotal = sum(map(___, str(n)))\nprint(total)  # 6",
+   "expect": "6"
+  }
  },
  {
   "id": "T1-Q50",
   "topic": "T1",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `s = s.replace(\"H\", \"J\")`. Đoạn nào thay thế được dòng đó mà kết quả không đổi?",
-  "code": "s = \"Hello\"\n___\nprint(s)",
+  "question": "Điền slice để lấy phần còn lại của chuỗi s từ ký tự thứ hai trở đi.",
+  "code": "s = 'Hello'\ns = 'J' + ___\nprint(s)  # Jello",
   "options": [
-   "s = s.strip(\"H\")",
-   "s = \"J\" + s[1:]",
-   "s[0] = \"J\"",
-   "s.replace(\"H\", \"J\")"
+   "s[1:]",
+   "s[1]",
+   "s[0]",
+   "s[:1]"
   ],
-  "answer": 1,
-  "explanation": "Vì string bất biến, ta tạo chuỗi mới bằng cách ghép ký tự 'J' với phần còn lại của chuỗi cũ (s[1:]). s[0]='J' gây lỗi, còn s.replace() mà không gán lại thì s không đổi.",
-  "hint": "Cách thủ công để 'sửa' một ký tự trong chuỗi là cắt và ghép.",
+  "answer": 0,
+  "explanation": "String trong Python là bất biến, để thay đổi ta phải tạo chuỗi mới bằng cách ghép nối. s[1:] lấy từ index 1 đến hết.",
+  "hint": "Lấy các ký tự từ vị trí index 1.",
   "errorCategory": "method",
   "tags": [
    "string-immutable",
@@ -1163,7 +1181,10 @@
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "Jello"
+  "check": {
+   "code": "s = 'Hello'\ns = 'J' + ___\nprint(s)  # Jello",
+   "expect": "Jello"
+  }
  },
  {
   "id": "T1-Q52",
@@ -1192,50 +1213,56 @@
  {
   "id": "T1-Q53",
   "topic": "T1",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để định dạng số tiền có dấu phẩy ngăn cách hàng nghìn.",
-  "code": "money = 1000000\nprint(___)",
+  "question": "Mã định dạng nào dùng để ngăn cách hàng nghìn bằng dấu phẩy?",
+  "code": "money = 1000000\nprint(f'{money:___}')  # 1,000,000",
   "options": [
-   "money.format(\",\")",
-   "f\"{money:,}\"",
-   "f\"{money:.f}\"",
-   "f\"{money:format}\""
+   "_",
+   ":",
+   ".",
+   ","
   ],
-  "answer": 1,
-  "explanation": "Trong f-string, cú pháp {biến:,} sẽ tự động thêm dấu phẩy ngăn cách hàng nghìn cho số nguyên hoặc số thực.",
-  "hint": "Ký tự đặc biệt dùng để ngăn cách phần nghìn trong Python format là dấu phẩy.",
+  "answer": 3,
+  "explanation": "Trong f-string, ký tự ',' sau dấu hai chấm là mã định dạng để tự động thêm dấu phẩy phân tách phần nghìn.",
+  "hint": "Dấu câu thường dùng để phân tách hàng nghìn trong tiếng Anh.",
   "errorCategory": "syntax",
   "tags": [
    "fstring-format"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "1,000,000"
+  "check": {
+   "code": "money = 1000000\nprint(f'{money:___}')  # 1,000,000",
+   "expect": "1,000,000"
+  }
  },
  {
   "id": "T1-Q54",
   "topic": "T1",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để nối các từ trong list thành một đường dẫn (path).",
-  "code": "folders = [\"home\", \"user\", \"documents\"]\npath = ___\nprint(path)",
+  "question": "Điền ký tự nối để tạo thành đường dẫn thư mục từ danh sách.",
+  "code": "f = ['home', 'user']\npath = ___.join(f)\nprint(path)  # home/user",
   "options": [
-   "\"/\".join(folders)",
-   "str(folders).replace(\", \", \"/\")",
-   "\"/\".split(folders)",
-   "folders.join(\"/\")"
+   "','",
+   "' '",
+   "'/'",
+   "'\\'"
   ],
-  "answer": 0,
-  "explanation": "Phương thức join() thuộc lớp string, cú pháp là 'separator'.join(iterable). Nó nối các phần tử của list bằng separator.",
-  "hint": "Cẩn thận kẻo nhầm đối tượng gọi phương thức join.",
+  "answer": 2,
+  "explanation": "Phương thức join() được gọi từ chuỗi ngăn cách. '/' sẽ được chèn vào giữa các phần tử của list f.",
+  "hint": "Chuỗi ngăn cách trong kết quả là dấu gạch chéo.",
   "errorCategory": "method",
   "tags": [
    "string-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "home/user/documents"
+  "check": {
+   "code": "f = ['home', 'user']\npath = ___.join(f)\nprint(path)  # home/user",
+   "expect": "home/user"
+  }
  },
  {
   "id": "T2-Q01",
@@ -1969,43 +1996,46 @@
  {
   "id": "T2-Q35",
   "topic": "T2",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `total = total + i`. Đoạn code nào sau đây thay thế được dòng đó mà kết quả không đổi?",
-  "code": "total = 0\nfor i in range(1, 6):\n    ___\nprint(total)",
+  "question": "Toán tử gán nào tương đương với 'total = total + i'?",
+  "code": "total = 0\nfor i in range(1, 4):\n    total ___ i\nprint(total)  # 6",
   "options": [
-   "total == i",
-   "total += i",
-   "i += total",
-   "total =+ i"
+   "+=",
+   "+",
+   "=+",
+   "=="
   ],
-  "answer": 1,
-  "explanation": "Toán tử gán kết hợp 'total += i' tương đương hoàn toàn với 'total = total + i'. 'total =+ i' thực chất là gán total bằng giá trị dương của i.",
-  "hint": "Cú pháp viết tắt của phép cộng tích lũy trong Python.",
+  "answer": 0,
+  "explanation": "+= là toán tử gán cộng dồn, giúp cộng giá trị của i vào biến total hiện tại.",
+  "hint": "Toán tử viết tắt của phép cộng và gán.",
   "errorCategory": "syntax",
   "tags": [
    "accumulator"
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "15"
+  "check": {
+   "code": "total = 0\nfor i in range(1, 4):\n    total ___ i\nprint(total)  # 6",
+   "expect": "6"
+  }
  },
  {
   "id": "T2-Q36",
   "topic": "T2",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tính tổng các chữ số của n.",
-  "code": "n = 1234\ns = 0\nwhile n > 0:\n    ___\nprint(s)",
+  "question": "Điền phép toán để loại bỏ chữ số cuối cùng của n sau mỗi vòng lặp.",
+  "code": "n, s = 12, 0\nwhile n > 0:\n    s += n % 10\n    n = ___\nprint(s)  # 3",
   "options": [
-   "s += n // 10; n %= 10",
-   "n, s = n // 10, s + n // 10",
-   "s = n % 10; n //= 10",
-   "s, n = s + n % 10, n // 10"
+   "n / 10",
+   "n % 10",
+   "n // 10",
+   "n - 10"
   ],
-  "answer": 3,
-  "explanation": "Cách dùng tuple unpacking 's, n = s + n % 10, n // 10' cho phép cập nhật s (tổng) và n (loại bỏ chữ số cuối) cùng một lúc trên một dòng.",
-  "hint": "Cần lấy phần dư để cộng vào tổng và lấy phần nguyên để tiếp tục vòng lặp.",
+  "answer": 2,
+  "explanation": "Phép chia nguyên // 10 giúp loại bỏ chữ số hàng đơn vị của một số nguyên.",
+  "hint": "Dùng phép chia lấy phần nguyên cho 10.",
   "errorCategory": "implementation",
   "tags": [
    "digit-processing",
@@ -2013,24 +2043,27 @@
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "10"
+  "check": {
+   "code": "n, s = 12, 0\nwhile n > 0:\n    s += n % 10\n    n = ___\nprint(s)  # 3",
+   "expect": "3"
+  }
  },
  {
   "id": "T2-Q38",
   "topic": "T2",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tính tổng các phần tử trên đường chéo chính của ma trận vuông matrix.",
-  "code": "matrix = [[1, 2], [3, 4]]\ntotal = 0\nfor i in ___:\n    total += matrix[i][i]\nprint(total)",
+  "question": "Điền vùng lặp để i chạy qua các chỉ số của ma trận vuông m.",
+  "code": "m = [[1, 2], [3, 4]]\ntotal = 0\nfor i in ___:\n    total += m[i][i]\nprint(total)  # 5",
   "options": [
-   "range(len(matrix))",
-   "range(matrix)",
-   "enumerate(matrix)",
-   "matrix"
+   "range(m)",
+   "m",
+   "range(len(m))",
+   "enumerate(m)"
   ],
-  "answer": 0,
-  "explanation": "Để truy cập matrix[i][i], i phải là chỉ số từ 0 đến len-1. range(len(matrix)) tạo ra dãy chỉ số này.",
-  "hint": "Cần một dãy số nguyên để làm chỉ số truy cập phần tử.",
+  "answer": 2,
+  "explanation": "Để truy cập m[i][i], i phải là số nguyên từ 0 đến len-1. range(len(m)) tạo ra dãy số này.",
+  "hint": "Tạo dãy số từ 0 đến độ dài của ma trận trừ 1.",
   "errorCategory": "method",
   "tags": [
    "nested-loop",
@@ -2038,7 +2071,10 @@
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "5"
+  "check": {
+   "code": "m = [[1, 2], [3, 4]]\ntotal = 0\nfor i in ___:\n    total += m[i][i]\nprint(total)  # 5",
+   "expect": "5"
+  }
  },
  {
   "id": "T2-Q39",
@@ -2281,19 +2317,19 @@
  {
   "id": "T2-Q49",
   "topic": "T2",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tính tổng các chữ số của n.",
-  "code": "n = 567\ns = 0\nwhile n > 0:\n    ___\nprint(s)",
+  "question": "Điền toán tử thích hợp để loại bỏ chữ số hàng đơn vị của n trong vòng lặp tính tổng các chữ số.",
+  "code": "n = 567\ns = 0\nwhile n > 0:\n    s += n % 10\n    n ___= 10\nprint(s)  # 18",
   "options": [
-   "s += n // 10; n %= 10",
-   "s += n % 10; n //= 10",
-   "n //= 10; s += n % 10",
-   "s += n % 10; n /= 10"
+   "**",
+   "/",
+   "//",
+   "%"
   ],
-  "answer": 1,
-  "explanation": "Để lấy chữ số hàng đơn vị ta dùng n % 10, sau đó loại bỏ nó bằng n //= 10.",
-  "hint": "Dùng toán tử chia lấy dư và chia nguyên.",
+  "answer": 2,
+  "explanation": "Toán tử // thực hiện chia lấy phần nguyên, giúp loại bỏ chữ số cuối cùng sau khi đã cộng vào tổng s. Toán tử / sẽ biến n thành số thực.",
+  "hint": "Bạn cần chia lấy phần nguyên để loại bỏ chữ số cuối.",
   "errorCategory": "method",
   "tags": [
    "digit-processing",
@@ -2301,31 +2337,37 @@
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "18"
+  "check": {
+   "code": "n = 567\ns = 0\nwhile n > 0:\n    s += n % 10\n    n ___= 10\nprint(s)  # 18",
+   "expect": "18"
+  }
  },
  {
   "id": "T2-Q50",
   "topic": "T2",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để kiểm tra số đối xứng (palindrome).",
-  "code": "s = \"12321\"\nif ___:\n    print(\"YES\")\nelse:\n    print(\"NO\")",
+  "question": "Điền biểu thức slicing để đảo ngược chuỗi s nhằm kiểm tra tính đối xứng.",
+  "code": "s = \"12321\"\nif s == s[___]:\n    print(\"YES\")\nelse:\n    print(\"NO\")",
   "options": [
-   "s == reversed(s)",
-   "s == s.reverse()",
-   "s[:] == s[-1:0]",
-   "s == s[::-1]"
+   "::-1",
+   ":0",
+   "-1",
+   ":-1"
   ],
-  "answer": 3,
-  "explanation": "Slicing s[::-1] tạo ra một chuỗi đảo ngược. s.reverse() không tồn tại cho string, reversed(s) trả về iterator.",
-  "hint": "Slicing là cách nhanh nhất để đảo ngược chuỗi trong Python.",
+  "answer": 0,
+  "explanation": "Cấu trúc [start:stop:step] với step là -1 sẽ đảo ngược chuỗi. s[-1] chỉ lấy ký tự cuối cùng.",
+  "hint": "Slicing với bước nhảy âm sẽ đảo ngược chuỗi.",
   "errorCategory": "method",
   "tags": [
    "number-property"
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "YES"
+  "check": {
+   "code": "s = \"12321\"\nif s == s[___]:\n    print(\"YES\")\nelse:\n    print(\"NO\")",
+   "expect": "YES"
+  }
  },
  {
   "id": "T2-Q51",
@@ -2355,50 +2397,56 @@
  {
   "id": "T2-Q53",
   "topic": "T2",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để in ra các số từ 1 đến 5 trừ số 3.",
-  "code": "for i in range(1, 6):\n    if i == 3:\n        ___\n    print(i, end=\" \")",
+  "question": "Lệnh nào dùng để bỏ qua lần lặp hiện tại khi gặp số 3?",
+  "code": "for i in range(1, 6):\n    if i == 3:\n        ___\n    print(i, end=\" \")  # 1 2 4 5 ",
   "options": [
-   "break",
    "skip",
+   "continue",
    "pass",
-   "continue"
+   "break"
   ],
-  "answer": 3,
-  "explanation": "continue bỏ qua lệnh print phía dưới và chuyển sang lần lặp tiếp theo của i.",
-  "hint": "Lệnh nào dùng để nhảy qua một lần lặp?",
+  "answer": 1,
+  "explanation": "continue kết thúc lần lặp hiện tại và chuyển ngay sang lần lặp tiếp theo. break sẽ dừng hẳn vòng lặp.",
+  "hint": "Lệnh nào 'tiếp tục' vòng lặp nhưng bỏ qua các lệnh phía dưới?",
   "errorCategory": "theory",
   "tags": [
    "break-continue"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "1 2 4 5 "
+  "check": {
+   "code": "for i in range(1, 6):\n    if i == 3:\n        ___\n    print(i, end=\" \")  # 1 2 4 5 ",
+   "expect": "1 2 4 5 "
+  }
  },
  {
   "id": "T2-Q54",
   "topic": "T2",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để kiểm tra n có phải số hoàn hảo (tổng các ước thực sự bằng chính nó).",
-  "code": "n = 6\ns = 0\nfor i in range(1, n):\n    if ___:\n        s += i\nprint(s == n)",
+  "question": "Điền toán tử để kiểm tra i có phải là ước số của n hay không.",
+  "code": "n = 6\ns = 0\nfor i in range(1, n):\n    if n ___ i == 0:\n        s += i\nprint(s == n)  # True",
   "options": [
-   "i % n == 0",
-   "n % i == 0",
-   "n // i == 0",
-   "n % i != 0"
+   "/",
+   "%",
+   "//",
+   "=="
   ],
   "answer": 1,
-  "explanation": "Ước số của n là số mà n chia hết cho nó, tức là n % i == 0.",
-  "hint": "Số hoàn hảo ví dụ là 6 (1+2+3=6) hoặc 28.",
+  "explanation": "Một số là ước của n nếu n chia hết cho số đó, tức là phần dư bằng 0 (n % i == 0).",
+  "hint": "Toán tử nào dùng để lấy phần dư?",
   "errorCategory": "logic",
   "tags": [
    "number-property"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "True"
+  "check": {
+   "code": "n = 6\ns = 0\nfor i in range(1, n):\n    if n ___ i == 0:\n        s += i\nprint(s == n)  # True",
+   "expect": "True"
+  }
  },
  {
   "id": "T3-Q01",
@@ -3143,26 +3191,29 @@
  {
   "id": "T3-Q34",
   "topic": "T3",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là một vòng lặp for. Đoạn nào thay thế được dòng đó để kết quả không đổi?",
-  "code": "nums = [1, 2, 3, 4, 5]\n___\nprint(res)",
+  "question": "Hoàn thiện list comprehension để lọc ra các số chẵn từ danh sách nums.",
+  "code": "nums = [1, 2, 3, 4, 5]\nres = [x for x in nums ___ x % 2 == 0]\nprint(res)  # [2, 4]",
   "options": [
-   "res = [x for x in nums if x % 2 == 0]",
-   "res = [x if x % 2 == 0 for x in nums]",
-   "res = list(filter(nums, lambda x: x % 2 == 0))",
-   "res = [nums[x] for x in nums if x % 2 == 0]"
+   "when",
+   "for",
+   "where",
+   "if"
   ],
-  "answer": 0,
-  "explanation": "List comprehension có cấu trúc [expression for item in iterable if condition]. Phương án đúng lọc các số chẵn.",
-  "hint": "Cú pháp list comprehension có điều kiện lọc đặt ở cuối.",
+  "answer": 3,
+  "explanation": "Cấu trúc của list comprehension có điều kiện lọc là [expression for item in iterable if condition].",
+  "hint": "Từ khóa nào dùng để đặt điều kiện trong Python?",
   "errorCategory": "syntax",
   "tags": [
    "list-comprehension"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "[2, 4]"
+  "check": {
+   "code": "nums = [1, 2, 3, 4, 5]\nres = [x for x in nums ___ x % 2 == 0]\nprint(res)  # [2, 4]",
+   "expect": "[2, 4]"
+  }
  },
  {
   "id": "T3-Q35",
@@ -3194,72 +3245,81 @@
   "topic": "T3",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn câu lệnh điền vào ___ để chương trình xóa số 2 khỏi list.",
-  "code": "a = [1, 2, 3]\n___\nprint(a)",
+  "question": "Sử dụng phương thức nào để xóa giá trị 2 ra khỏi danh sách a?",
+  "code": "a = [1, 2, 3]\na.___(2)\nprint(a)  # [1, 3]",
   "options": [
-   "del a[2]",
-   "a.pop(2)",
-   "a.index(2)",
-   "a.remove(2)"
+   "pop",
+   "del",
+   "remove",
+   "discard"
   ],
-  "answer": 3,
-  "explanation": "remove(value) xóa phần tử theo giá trị. pop(index) và del a[index] xóa theo chỉ số (số 2 ở chỉ số 1).",
-  "hint": "Phân biệt xóa theo giá trị và xóa theo vị trí.",
+  "answer": 2,
+  "explanation": "remove(value) tìm và xóa phần tử đầu tiên có giá trị bằng value. pop() dùng chỉ số (index).",
+  "hint": "Phương thức xóa theo giá trị thực tế của phần tử.",
   "errorCategory": "method",
   "tags": [
    "list-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[1, 3]"
+  "check": {
+   "code": "a = [1, 2, 3]\na.___(2)\nprint(a)  # [1, 3]",
+   "expect": "[1, 3]"
+  }
  },
  {
   "id": "T3-Q37",
   "topic": "T3",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Điền vào ___ để chương trình in ra chỉ số và giá trị tương ứng.",
-  "code": "L = ['A', 'B']\nfor i, v in ___:\n    print(f\"{i}:{v}\", end=\" \")",
+  "question": "Hàm nào hỗ trợ lấy đồng thời chỉ số (index) và giá trị của danh sách?",
+  "code": "L = ['A', 'B']\nfor i, v in ___:\n    print(f\"{i}:{v}\", end=\" \")  # 0:A 1:B ",
   "options": [
-   "zip(L)",
    "range(len(L))",
    "enumerate(L)",
+   "zip(L)",
    "L.items()"
   ],
-  "answer": 2,
-  "explanation": "Hàm enumerate() trả về các cặp (chỉ số, giá trị) từ một danh sách.",
-  "hint": "Hàm nào giúp lấy cả index và value khi lặp?",
+  "answer": 1,
+  "explanation": "enumerate() tạo ra các cặp (index, value) từ một iterable. L.items() chỉ dùng cho dictionary.",
+  "hint": "Hàm này thường dùng để 'đánh số' các phần tử trong vòng lặp.",
   "errorCategory": "theory",
   "tags": [
    "enumerate-zip"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "0:A 1:B "
+  "check": {
+   "code": "L = ['A', 'B']\nfor i, v in ___:\n    print(f\"{i}:{v}\", end=\" \")  # 0:A 1:B ",
+   "expect": "0:A 1:B "
+  }
  },
  {
   "id": "T3-Q38",
   "topic": "T3",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Điền vào ___ để làm phẳng (flatten) list m lồng nhau.",
-  "code": "m = [[1], [2, 3]]\nflat = [___]\nprint(flat)",
+  "question": "Điền biến thích hợp để làm phẳng (flatten) danh sách lồng nhau m.",
+  "code": "m = [[1], [2, 3]]\nflat = [x for row in m for x in ___]\nprint(len(flat))  # 3",
   "options": [
-   "sub for x in sub for sub in m",
-   "x for sub in m for x in sub",
-   "x for x in sub for sub in m",
-   "m.extend()"
+   "row",
+   "m",
+   "x",
+   "flat"
   ],
-  "answer": 1,
-  "explanation": "Cấu trúc nested list comprehension: [item for sublist in main_list for item in sublist]. Thứ tự vòng lặp ngoài trước, vòng lặp trong sau.",
-  "hint": "Thứ tự các vòng for trong list comprehension tương đương với vòng lặp lồng nhau thông thường.",
+  "answer": 0,
+  "explanation": "Vòng lặp ngoài duyệt qua từng hàng 'row' trong m, vòng lặp trong duyệt qua từng phần tử 'x' trong 'row' đó.",
+  "hint": "Biến nào chứa danh sách con đang được xét?",
   "errorCategory": "syntax",
   "tags": [
    "list-comprehension"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "[1, 2, 3]"
+  "check": {
+   "code": "m = [[1], [2, 3]]\nflat = [x for row in m for x in ___]\nprint(len(flat))  # 3",
+   "expect": "3"
+  }
  },
  {
   "id": "T3-Q39",
@@ -3290,24 +3350,27 @@
   "topic": "T3",
   "difficulty": 1,
   "type": "replace",
-  "question": "Điền vào ___ để in ra phần tử cuối cùng của list.",
-  "code": "a = [10, 20, 30, 40]\nprint(___)",
+  "question": "Điền chỉ số (index) để truy cập phần tử cuối cùng của danh sách.",
+  "code": "a = [10, 20, 30, 40]\nprint(a[___])  # 40",
   "options": [
-   "a.pop(0)",
-   "a[-1]",
-   "a[len(a)]",
-   "a[4]"
+   "len(a)",
+   "0",
+   "4",
+   "-1"
   ],
-  "answer": 1,
-  "explanation": "Chỉ số -1 luôn trỏ đến phần tử cuối cùng của một sequence trong Python. a[4] và a[len(a)] gây IndexError vì chỉ số chạy từ 0 đến 3.",
-  "hint": "Sử dụng chỉ số âm để truy cập từ cuối danh sách.",
+  "answer": 3,
+  "explanation": "Trong Python, chỉ số -1 đại diện cho phần tử cuối cùng. a[len(a)] sẽ gây lỗi IndexError.",
+  "hint": "Sử dụng chỉ số âm để đếm ngược từ cuối danh sách.",
   "errorCategory": "syntax",
   "tags": [
    "list-index-slice"
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "40"
+  "check": {
+   "code": "a = [10, 20, 30, 40]\nprint(a[___])  # 40",
+   "expect": "40"
+  }
  },
  {
   "id": "T3-Q42",
@@ -3594,17 +3657,17 @@
   "topic": "T3",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "a = [[0]]\nb = ___\nb[0][0] = 1\nprint(a[0][0])",
+  "question": "Điền ký tự slicing để tạo bản sao (shallow copy) của danh sách con, tránh làm thay đổi danh sách gốc a.",
+  "code": "a = [[0]]\nb = [x[___] for x in a]\nb[0][0] = 1\nprint(a[0][0])  # 0",
   "options": [
-   "a[:]",
-   "list(a)",
-   "a.copy()",
-   "[x[:] for x in a]"
+   ":",
+   "-1",
+   "1",
+   "0"
   ],
-  "answer": 3,
-  "explanation": "Với list lồng nhau, a[:], a.copy() hay list(a) chỉ là copy nông (shallow copy), b[0] vẫn trỏ tới cùng một list với a[0]. Cần dùng list comprehension để copy từng list con (hoặc dùng deepcopy).",
-  "hint": "Copy nông không bảo vệ được các list nằm bên trong.",
+  "answer": 0,
+  "explanation": "Slicing [:] tạo một danh sách mới chứa các phần tử của danh sách cũ. Nếu không có [:], b[0] sẽ trỏ cùng vào a[0].",
+  "hint": "Ký tự dùng để lấy toàn bộ danh sách trong slicing.",
   "errorCategory": "concept",
   "tags": [
    "list-alias-copy",
@@ -3612,24 +3675,27 @@
   ],
   "source": "supplement",
   "reserve": true,
-  "expect": "0"
+  "check": {
+   "code": "a = [[0]]\nb = [x[___] for x in a]\nb[0][0] = 1\nprint(a[0][0])  # 0",
+   "expect": "0"
+  }
  },
  {
   "id": "T3-Q56",
   "topic": "T3",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "m = [[1, 2], [3, 4]]\ntr = ___\nprint(tr)",
+  "question": "Sử dụng toán tử nào để giải nén (unpack) ma trận m vào hàm zip nhằm thực hiện chuyển vị?",
+  "code": "m = [[1, 2], [3, 4]]\ntr = list(zip(___))\nprint(tr[0])  # (1, 3)",
   "options": [
-   "list(zip(m))",
-   "[m[j][i] for i in range(2) for j in range(2)]",
-   "m.reverse()",
-   "list(zip(*m))"
+   "m[:]",
+   "*m",
+   "**m",
+   "m"
   ],
-  "answer": 3,
-  "explanation": "Kỹ thuật zip(*matrix) là cách Pythonic để chuyển vị (transpose) một ma trận.",
-  "hint": "Giải nén các hàng của ma trận vào hàm zip.",
+  "answer": 1,
+  "explanation": "Toán tử * dùng để unpack danh sách m thành các đối số riêng biệt (các hàng) cho hàm zip.",
+  "hint": "Toán tử dùng để unpack các phần tử của một list.",
   "errorCategory": "method",
   "tags": [
    "matrix-2d",
@@ -3637,72 +3703,81 @@
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "[(1, 3), (2, 4)]"
+  "check": {
+   "code": "m = [[1, 2], [3, 4]]\ntr = list(zip(___))\nprint(tr[0])  # (1, 3)",
+   "expect": "(1, 3)"
+  }
  },
  {
   "id": "T3-Q57",
   "topic": "T3",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `res = list(filter(lambda x: x > 5, data))`. Đoạn nào thay thế được dòng đó mà kết quả không đổi?",
-  "code": "data = [1, 10, 5, 20]\n___\nprint(res)",
+  "question": "Điền vào chỗ trống để lọc ra các phần tử lớn hơn 5 từ danh sách data.",
+  "code": "data = [1, 10, 5, 20]\nres = [x for x in data ___]\nprint(res)  # [10, 20]",
   "options": [
-   "res = [x if x > 5 for x in data]",
-   "res = filter(x > 5, data)",
-   "res = [x for x in data if x > 5]",
-   "res = [x for x in data > 5]"
+   "if data > 5",
+   "if x > 5",
+   "where x > 5",
+   "if x >= 5"
   ],
-  "answer": 2,
-  "explanation": "List comprehension [x for x in data if condition] tương đương với việc dùng hàm filter.",
-  "hint": "Cú pháp lọc phần tử trong list comprehension.",
+  "answer": 1,
+  "explanation": "Cú pháp list comprehension để lọc phần tử là [biểu_thức for biến in danh_sách if điều_kiện].",
+  "hint": "Sử dụng từ khóa if để đặt điều kiện lọc trong list comprehension.",
   "errorCategory": "syntax",
   "tags": [
    "list-comprehension"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[10, 20]"
+  "check": {
+   "code": "data = [1, 10, 5, 20]\nres = [x for x in data ___]\nprint(res)  # [10, 20]",
+   "expect": "[10, 20]"
+  }
  },
  {
   "id": "T3-Q58",
   "topic": "T3",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "x = [10, 20, 30]\n___\nprint(x)",
+  "question": "Sử dụng phương thức nào để xóa phần tử tại chỉ số (index) 1?",
+  "code": "x = [10, 20, 30]\nx.___(1)\nprint(x)  # [10, 30]",
   "options": [
-   "del x[1]",
-   "x.del(1)",
-   "x.remove(1)",
-   "x.pop(20)"
+   "discard",
+   "delete",
+   "pop",
+   "remove"
   ],
-  "answer": 0,
-  "explanation": "Lệnh del xóa phần tử tại một chỉ số cụ thể. x[1] là giá trị 20.",
-  "hint": "Xóa phần tử theo chỉ số (index) dùng từ khóa del hoặc phương thức pop.",
+  "answer": 2,
+  "explanation": "Phương thức pop(index) xóa phần tử theo vị trí, trong khi remove(value) xóa theo giá trị.",
+  "hint": "Phân biệt giữa xóa theo vị trí (index) và xóa theo giá trị (value).",
   "errorCategory": "method",
   "tags": [
    "list-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[10, 30]"
+  "check": {
+   "code": "x = [10, 20, 30]\nx.___(1)\nprint(x)  # [10, 30]",
+   "expect": "[10, 30]"
+  }
  },
  {
   "id": "T3-Q59",
   "topic": "T3",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "m = [[1, 2], [3, 4]]\ns = ___\nprint(s)",
+  "question": "Điền chỉ số để tính tổng các phần tử trên đường chéo chính của ma trận vuông m.",
+  "code": "m = [[1, 2], [3, 4]]\ns = sum(m[i][___] for i in range(2))\nprint(s)  # 5",
   "options": [
-   "sum(m[:][:])",
-   "sum(m[i][j] for i in m for j in i)",
-   "sum(m[i][i] for i in range(len(m)))",
-   "m[0][0] + m[0][1]"
+   "j",
+   "0",
+   "i",
+   "1"
   ],
   "answer": 2,
-  "explanation": "Đường chéo chính của ma trận vuông là các phần tử có chỉ số hàng bằng chỉ số cột (m[0][0], m[1][1],...).",
-  "hint": "Chỉ số hàng và cột giống nhau trên đường chéo chính.",
+  "explanation": "Đường chéo chính của ma trận gồm các phần tử có chỉ số hàng và chỉ số cột bằng nhau (m[0][0], m[1][1],...).",
+  "hint": "Phần tử nằm trên đường chéo chính có đặc điểm gì về chỉ số hàng và cột?",
   "errorCategory": "logic",
   "tags": [
    "matrix-2d",
@@ -3710,7 +3785,10 @@
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "5"
+  "check": {
+   "code": "m = [[1, 2], [3, 4]]\ns = sum(m[i][___] for i in range(2))\nprint(s)  # 5",
+   "expect": "5"
+  }
  },
  {
   "id": "T3-Q60",
@@ -3858,24 +3936,27 @@
   "topic": "T3",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra độ dài của danh sách bằng 5.",
-  "code": "a = [1, 2, 3]\n___\nprint(len(a))",
+  "question": "Lệnh nào thêm các phần tử của [4, 5] vào cuối danh sách a để độ dài a thành 5?",
+  "code": "a = [1, 2, 3]\na.___([4, 5])\nprint(len(a))  # 5",
   "options": [
-   "a = a.append(4, 5)",
-   "a.insert(0, [4, 5])",
-   "a.extend([4, 5])",
-   "a.append([4, 5])"
+   "extend",
+   "append",
+   "insert",
+   "add"
   ],
-  "answer": 2,
-  "explanation": "extend() giải nén các phần tử của iterable và thêm vào list. append() sẽ thêm cả list [4, 5] như một phần tử duy nhất khiến len(a) chỉ bằng 4.",
-  "hint": "Hàm nào dùng để nối các phần tử của một list khác vào list hiện tại?",
+  "answer": 0,
+  "explanation": "extend() thêm từng phần tử của một iterable vào danh sách, trong khi append() thêm cả đối tượng đó như một phần tử duy nhất.",
+  "hint": "Cần phân biệt phương thức thêm từng phần tử và phương thức thêm cả một danh sách con.",
   "errorCategory": "method",
   "tags": [
    "list-methods"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "5"
+  "check": {
+   "code": "a = [1, 2, 3]\na.___([4, 5])\nprint(len(a))  # 5",
+   "expect": "5"
+  }
  },
  {
   "id": "T3-Q69",
@@ -3904,19 +3985,19 @@
  {
   "id": "T3-Q70",
   "topic": "T3",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tính tổng từng dòng của ma trận.",
-  "code": "m = [[1, 2], [3, 4], [5, 6]]\nrow_sums = [___ for row in m]\nprint(row_sums)",
+  "question": "Điền hàm để tính tổng giá trị của từng dòng trong ma trận m.",
+  "code": "m = [[1, 2], [3, 4]]\nres = [___ for row in m]\nprint(res)  # [3, 7]",
   "options": [
-   "m.count(row)",
    "sum(row)",
-   "sum(m)",
-   "row[0] + row[1] + row[2]"
+   "len(row)",
+   "row.sum()",
+   "max(row)"
   ],
-  "answer": 1,
-  "explanation": "Biến 'row' đại diện cho từng list con (từng dòng). sum(row) sẽ cộng các phần tử trong dòng đó.",
-  "hint": "Trong list comprehension duyệt qua ma trận, mỗi phần tử của list cha là một list con đại diện cho một dòng.",
+  "answer": 0,
+  "explanation": "Mỗi phần tử 'row' là một danh sách, hàm sum(row) sẽ trả về tổng các số trong danh sách đó.",
+  "hint": "Sử dụng hàm có sẵn của Python để tính tổng các phần tử trong một iterable.",
   "errorCategory": "method",
   "tags": [
    "matrix-2d",
@@ -3924,24 +4005,27 @@
   ],
   "source": "exam",
   "reserve": true,
-  "expect": "[3, 7, 11]"
+  "check": {
+   "code": "m = [[1, 2], [3, 4]]\nres = [___ for row in m]\nprint(res)  # [3, 7]",
+   "expect": "[3, 7]"
+  }
  },
  {
   "id": "T3-Q71",
   "topic": "T3",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `res = dict(zip(k, v))`. Đoạn nào thay thế được mà kết quả không đổi?",
-  "code": "k = ['id', 'name']\nv = [1, 'An']\n___\nprint(res['id'])",
+  "question": "Điền vào chỗ trống để tạo dictionary từ hai danh sách k (khóa) và v (giá trị).",
+  "code": "k, v = ['id', 'name'], [1, 'An']\nres = {k[i]: v[i] for i in ___}\nprint(res['id'])  # 1",
   "options": [
-   "res = dict([k, v])",
-   "res = {k[i]: v[i] for i in range(len(k))}",
-   "res = {k: v for k, v in (k, v)}",
-   "res = {key: val for key in k for val in v}"
+   "range(len(res))",
+   "range(len(k))",
+   "v",
+   "k"
   ],
   "answer": 1,
-  "explanation": "Sử dụng dictionary comprehension kết hợp với range(len()) là cách thủ công tương đương với zip() để tạo dict từ hai danh sách.",
-  "hint": "Cần lặp qua các chỉ số của danh sách để lấy cặp key-value tương ứng.",
+  "explanation": "Sử dụng range(len(k)) để lấy các chỉ số i từ 0 đến hết danh sách, từ đó truy xuất phần tử tương ứng của k và v.",
+  "hint": "Cần tạo một chuỗi số đại diện cho các chỉ số để truy cập đồng thời cả k và v.",
   "errorCategory": "implementation",
   "tags": [
    "enumerate-zip",
@@ -3949,7 +4033,10 @@
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "1"
+  "check": {
+   "code": "k, v = ['id', 'name'], [1, 'An']\nres = {k[i]: v[i] for i in ___}\nprint(res['id'])  # 1",
+   "expect": "1"
+  }
  },
  {
   "id": "T3-Q72",
@@ -4717,48 +4804,54 @@
   "topic": "T4",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "d = {}\n___ \nprint(len(d))",
+  "question": "Cú pháp nào đúng để thêm một cặp khóa-giá trị mới vào dictionary d?",
+  "code": "d = {}\n___ = 'value'\nprint(len(d))  # 1",
   "options": [
-   "d[\"key\"] = \"value\"",
-   "d.append(\"key\")",
-   "d.add(\"key\")",
-   "d.push(\"key\")"
+   "d.key",
+   "d('key')",
+   "d.add('key')",
+   "d['key']"
   ],
-  "answer": 0,
-  "explanation": "Để thêm một cặp key-value vào dictionary, ta dùng cú pháp d[key] = value. Các phương thức add (cho set), append (cho list) không tồn tại đối với dict.",
-  "hint": "Cách cơ bản nhất để thêm phần tử vào một dictionary là gì?",
+  "answer": 3,
+  "explanation": "Trong Python, ta thêm hoặc cập nhật phần tử của dict bằng cú pháp d[key] = value.",
+  "hint": "Dictionary sử dụng ngoặc vuông để truy cập hoặc gán giá trị cho một khóa.",
   "errorCategory": "syntax",
   "tags": [
    "dict-update-delete"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "1"
+  "check": {
+   "code": "d = {}\n___ = 'value'\nprint(len(d))  # 1",
+   "expect": "1"
+  }
  },
  {
   "id": "T4-Q38",
   "topic": "T4",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "a = {1, 2}\nb = {2, 3}\nc = ___\nprint(sorted(list(c)))",
+  "question": "Sử dụng toán tử nào để lấy hợp (union) của hai tập hợp a và b?",
+  "code": "a = {1, 2}\nb = {2, 3}\nc = a ___ b\nprint(len(c))  # 3",
   "options": [
-   "a & b",
-   "a.update(b)",
-   "a + b",
-   "a | b"
+   "^",
+   "&",
+   "|",
+   "+"
   ],
-  "answer": 3,
-  "explanation": "Phép hợp (|) trả về tập hợp các phần tử có trong a hoặc b. Phép cộng (+) không dùng được cho set. Phép giao (&) chỉ lấy phần tử chung {2}. update() trả về None.",
-  "hint": "Tìm phép toán 'hợp' của hai tập hợp.",
+  "answer": 2,
+  "explanation": "Toán tử | (hoặc phương thức union) dùng để kết hợp các phần tử của hai tập hợp mà không trùng lặp.",
+  "hint": "Toán tử này giống với phép OR trong logic.",
   "errorCategory": "concept",
   "tags": [
    "set-ops"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[1, 2, 3]"
+  "check": {
+   "code": "a = {1, 2}\nb = {2, 3}\nc = a ___ b\nprint(len(c))  # 3",
+   "expect": "3"
+  }
  },
  {
   "id": "T4-Q39",
@@ -5114,120 +5207,135 @@
   "topic": "T4",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để sắp xếp dictionary theo giá trị (value) tăng dần.",
-  "code": "d = {'a': 10, 'b': 2, 'c': 5}\nsorted_keys = ___\nprint(sorted_keys)",
+  "question": "Điền tham số key để sắp xếp các khóa của d dựa trên giá trị (value) tương ứng của chúng.",
+  "code": "d = {'a': 10, 'b': 2}\ns_keys = sorted(d, key=___)\nprint(s_keys[0])  # b",
   "options": [
-   "sorted(d)",
-   "sorted(d, key=lambda k: d[k])",
-   "sorted(d.values())",
-   "sorted(d.items())"
+   "d.keys()",
+   "lambda k: d[k]",
+   "d.values()",
+   "lambda k: k"
   ],
   "answer": 1,
-  "explanation": "Để sắp xếp các khóa dựa trên giá trị của chúng, ta dùng hàm sorted() trên d (danh sách các khóa) và truyền vào tham số key là một hàm lấy giá trị tương ứng d[k].",
-  "hint": "Bạn muốn sắp xếp các 'khóa' nhưng dựa vào tiêu chí 'giá trị'.",
+  "explanation": "sorted(d) duyệt qua các khóa. Để sắp xếp các khóa này theo giá trị, ta dùng lambda nhận vào khóa k và trả về d[k].",
+  "hint": "Cần một hàm ánh xạ từ khóa sang giá trị của nó trong dictionary d.",
   "errorCategory": "method",
   "tags": [
    "sort-dict"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "['b', 'c', 'a']"
+  "check": {
+   "code": "d = {'a': 10, 'b': 2}\ns_keys = sorted(d, key=___)\nprint(s_keys[0])  # b",
+   "expect": "b"
+  }
  },
  {
   "id": "T4-Q55",
   "topic": "T4",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để in ra các khóa có giá trị lớn hơn 50.",
-  "code": "results = {'Linh': 45, 'An': 80, 'Chi': 90}\nhigh_scores = ___\nprint(sorted(high_scores))",
+  "question": "Phương thức nào giúp duyệt qua cả khóa và giá trị trong dictionary để lọc dữ liệu?",
+  "code": "res = {'A': 80, 'B': 45}\nhigh = [k for k, v in res.___() if v > 50]\nprint(high)  # ['A']",
   "options": [
-   "[v for v in results.values() if v > 50]",
-   "results.filter(v > 50)",
-   "[k for k, v in results.items() if v > 50]",
-   "[k for k in results if k > 50]"
+   "keys",
+   "dict",
+   "items",
+   "values"
   ],
   "answer": 2,
-  "explanation": "Dùng list comprehension duyệt qua items() để truy cập cả khóa (k) và giá trị (v), sau đó lọc v > 50 và lấy k.",
-  "hint": "Cần cả key và value để vừa lọc vừa lấy kết quả.",
+  "explanation": "Phương thức items() trả về một view chứa các cặp (key, value), cho phép giải nén thành hai biến k và v.",
+  "hint": "Cần lấy ra cả khóa và giá trị cùng một lúc trong vòng lặp.",
   "errorCategory": "logic",
   "tags": [
    "dict-iteration"
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "['An', 'Chi']"
+  "check": {
+   "code": "res = {'A': 80, 'B': 45}\nhigh = [k for k, v in res.___() if v > 50]\nprint(high)  # ['A']",
+   "expect": "['A']"
+  }
  },
  {
   "id": "T4-Q57",
   "topic": "T4",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để loại bỏ các phần tử trùng lặp trong list và in ra theo thứ tự tăng dần.",
-  "code": "nums = [3, 1, 2, 1, 3]\nunique_sorted = ___\nprint(unique_sorted)",
+  "question": "Điền vào chỗ trống để loại bỏ các phần tử trùng lặp và sắp xếp danh sách tăng dần.",
+  "code": "nums = [3, 1, 2, 1, 3]\nunique_sorted = sorted(___)\nprint(unique_sorted)  # [1, 2, 3]",
   "options": [
-   "sorted(list(nums))",
-   "list(set(nums)).sort()",
-   "set(sorted(nums))",
-   "sorted(set(nums))"
+   "nums.unique()",
+   "dict(nums)",
+   "list(nums)",
+   "set(nums)"
   ],
   "answer": 3,
-  "explanation": "set(nums) loại bỏ các số trùng lặp {1, 2, 3}. sorted() nhận một iterable (kể cả set) và trả về một list đã sắp xếp.",
-  "hint": "Set giúp lọc trùng, sorted giúp sắp xếp và trả về list.",
+  "explanation": "set(nums) loại bỏ các phần tử trùng lặp. Sau đó hàm sorted() sẽ sắp xếp các phần tử của set đó và trả về một list.",
+  "hint": "Kiểu dữ liệu nào trong Python mặc định không chứa các phần tử trùng lặp?",
   "errorCategory": "method",
   "tags": [
    "set-ops"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[1, 2, 3]"
+  "check": {
+   "code": "nums = [3, 1, 2, 1, 3]\nunique_sorted = sorted(___)\nprint(unique_sorted)  # [1, 2, 3]",
+   "expect": "[1, 2, 3]"
+  }
  },
  {
   "id": "T4-Q58",
   "topic": "T4",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để tìm các phần tử chỉ xuất hiện ở một trong hai tập hợp (không xuất hiện ở cả hai).",
-  "code": "a = {1, 2, 3}\nb = {3, 4, 5}\ndiff = ___\nprint(sorted(list(diff)))",
+  "question": "Sử dụng toán tử nào để lấy các phần tử chỉ xuất hiện ở một trong hai tập hợp (hiệu đối xứng)?",
+  "code": "a = {1, 2, 3}\nb = {3, 4, 5}\ndiff = a ___ b\nprint(sorted(list(diff)))  # [1, 2, 4, 5]",
   "options": [
-   "a & b",
-   "a ^ b",
-   "a | b",
-   "a - b"
+   "&",
+   "^",
+   "-",
+   "|"
   ],
   "answer": 1,
-  "explanation": "Toán tử `^` là symmetric difference (hiệu đối xứng), trả về các phần tử thuộc a hoặc b nhưng không thuộc phần giao của cả hai.",
-  "hint": "Tìm phép toán tập hợp tương đương với XOR.",
+  "explanation": "Toán tử ^ (symmetric difference) trả về các phần tử thuộc tập A hoặc tập B nhưng không thuộc phần giao của cả hai.",
+  "hint": "Đây là phép toán XOR trên tập hợp.",
   "errorCategory": "concept",
   "tags": [
    "set-ops"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "[1, 2, 4, 5]"
+  "check": {
+   "code": "a = {1, 2, 3}\nb = {3, 4, 5}\ndiff = a ___ b\nprint(sorted(list(diff)))  # [1, 2, 4, 5]",
+   "expect": "[1, 2, 4, 5]"
+  }
  },
  {
   "id": "T4-Q59",
   "topic": "T4",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để tính tổng tất cả giá trị trong dictionary.",
-  "code": "bill = {'milk': 20, 'bread': 15}\ntotal = ___\nprint(total)",
+  "question": "Điền phương thức để lấy danh sách các con số và tính tổng hóa đơn.",
+  "code": "bill = {'milk': 20, 'bread': 15}\ntotal = sum(bill.___())\nprint(total)  # 35",
   "options": [
-   "sum(bill.values())",
-   "sum(bill)",
-   "bill.sum()",
-   "sum(bill.items())"
+   "get",
+   "items",
+   "values",
+   "keys"
   ],
-  "answer": 0,
-  "explanation": "bill.values() trả về một view chứa các con số [20, 15]. Hàm sum() sẽ cộng chúng lại. sum(bill) sẽ cố gắng cộng các chuỗi khóa ('milk' + 'bread') dẫn đến lỗi.",
-  "hint": "Bạn cần tính tổng của 'khóa' hay 'giá trị'?",
+  "answer": 2,
+  "explanation": "bill.values() trả về một đối tượng chứa tất cả giá trị (số tiền) trong dictionary, giúp hàm sum() có thể tính tổng.",
+  "hint": "Bạn cần lấy phần 'giá trị' chứ không phải phần 'khóa' (tên món hàng).",
   "errorCategory": "execution",
   "tags": [
    "dict-iteration"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "35"
+  "check": {
+   "code": "bill = {'milk': 20, 'bread': 15}\ntotal = sum(bill.___())\nprint(total)  # 35",
+   "expect": "35"
+  }
  },
  {
   "id": "T4-Q61",
@@ -5418,24 +5526,27 @@
   "topic": "T4",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để hợp nhất d2 vào d1.",
-  "code": "d1 = {'a': 1}\nd2 = {'b': 2}\n___\nprint(len(d1))",
+  "question": "Sử dụng phương thức nào để hợp nhất (gộp) các cặp key-value từ d2 vào d1?",
+  "code": "d1 = {'a': 1}\nd2 = {'b': 2}\nd1.___(d2)\nprint(len(d1))  # 2",
   "options": [
-   "d1.append(d2)",
-   "d1.update(d2)",
-   "d1.extend(d2)",
-   "d1.add(d2)"
+   "update",
+   "extend",
+   "append",
+   "add"
   ],
-  "answer": 1,
-  "explanation": "Phương thức update() được dùng để cập nhật dictionary bằng cách thêm các cặp key-value từ một dictionary khác. Các phương thức append, extend là của list, add là của set.",
-  "hint": "Tìm phương thức dùng để gộp một dictionary vào dictionary hiện có.",
+  "answer": 0,
+  "explanation": "Phương thức update() dùng để cập nhật dictionary hiện tại bằng các phần tử từ một iterable hoặc dictionary khác.",
+  "hint": "Dictionary không có phương thức append hay add như list/set.",
   "errorCategory": "method",
   "tags": [
    "dict-update-delete"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "2"
+  "check": {
+   "code": "d1 = {'a': 1}\nd2 = {'b': 2}\nd1.___(d2)\nprint(len(d1))  # 2",
+   "expect": "2"
+  }
  },
  {
   "id": "T4-Q70",
@@ -5466,72 +5577,81 @@
   "topic": "T4",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code để sắp xếp danh sách các tuple (khóa, giá trị) theo giá trị tăng dần.",
-  "code": "d = {'apple': 5, 'banana': 2, 'cherry': 8}\nitems = ___\nprint(items[0][0])",
+  "question": "Điền biểu thức lambda để sắp xếp danh sách các món đồ theo giá trị (số lượng) tăng dần.",
+  "code": "d = {'apple': 5, 'banana': 2}\nitems = sorted(d.items(), key=___)\nprint(items[0][0])  # banana",
   "options": [
-   "sorted(d.items())",
-   "sorted(d.keys())",
-   "d.sort(key=lambda x: x[1])",
-   "sorted(d.items(), key=lambda x: x[1])"
+   "lambda x: x[1]",
+   "lambda x: x",
+   "x[1]",
+   "lambda x: x[0]"
   ],
-  "answer": 3,
-  "explanation": "d.items() trả về các cặp (key, value). sorted() với key lambda x: x[1] sẽ sắp xếp dựa trên phần tử thứ hai của mỗi tuple (tức là giá trị). d.sort() không tồn tại vì dict không có phương thức sort.",
-  "hint": "Sử dụng hàm sorted và chỉ định tiêu chí sắp xếp qua tham số key.",
+  "answer": 0,
+  "explanation": "d.items() trả về các tuple (key, value). Để sắp xếp theo value, ta dùng lambda nhận vào tuple x và trả về x[1].",
+  "hint": "Trong tuple (key, value), giá trị nằm ở chỉ số mấy?",
   "errorCategory": "method",
   "tags": [
    "sort-dict"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "banana"
+  "check": {
+   "code": "d = {'apple': 5, 'banana': 2}\nitems = sorted(d.items(), key=___)\nprint(items[0][0])  # banana",
+   "expect": "banana"
+  }
  },
  {
   "id": "T4-Q72",
   "topic": "T4",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tìm các phần tử chỉ xuất hiện ở một trong hai tập hợp (không phải cả hai).",
-  "code": "s1 = {1, 2, 3}\ns2 = {3, 4, 5}\nres = ___\nprint(len(res))",
+  "question": "Điền toán tử để tìm các phần tử xuất hiện ở cả hai tập hợp.",
+  "code": "s1 = {1, 2, 3}\ns2 = {3, 4, 5}\nres = s1 ___ s2\nprint(res)  # {3}",
   "options": [
-   "s1 | s2",
-   "s1 - s2",
-   "s1 & s2",
-   "s1 ^ s2"
+   "|",
+   "&",
+   "^",
+   "-"
   ],
-  "answer": 3,
-  "explanation": "Phép toán ^ (Symmetric Difference) trả về tập hợp các phần tử thuộc s1 hoặc s2 nhưng không thuộc phần giao của cả hai. Ở đây là {1, 2, 4, 5}, có độ dài là 4.",
-  "hint": "Sử dụng phép toán tập hợp để tìm hiệu đối xứng.",
+  "answer": 1,
+  "explanation": "Toán tử & thực hiện phép giao (intersection), trả về các phần tử chung của cả hai tập hợp.",
+  "hint": "Ký hiệu này thường đại diện cho phép AND.",
   "errorCategory": "theory",
   "tags": [
    "set-ops"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "4"
+  "check": {
+   "code": "s1 = {1, 2, 3}\ns2 = {3, 4, 5}\nres = s1 ___ s2\nprint(res)  # {3}",
+   "expect": "{3}"
+  }
  },
  {
   "id": "T4-Q73",
   "topic": "T4",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `for k in d: print(k, d[k])`. Đoạn nào thay thế được dòng đó mà kết quả không đổi?",
-  "code": "d = {\"id\": 101, \"name\": \"An\"}\n___\n",
+  "question": "Điền phương thức để vòng lặp có thể truy cập đồng thời cả khóa (k) và giá trị (v).",
+  "code": "d = {\"id\": 101, \"name\": \"An\"}\nfor k, v in ___:\n    print(k, v)",
   "options": [
-   "for k, v in d.items(): print(k, v)",
-   "for k, v in d: print(k, v)",
-   "for k in d.keys(): print(k, d.get(v))",
-   "for v in d.values(): print(v)"
+   "d.items()",
+   "d.keys()",
+   "d",
+   "d.values()"
   ],
   "answer": 0,
-  "explanation": "d.items() trả về các cặp (key, value), cho phép unpack trực tiếp vào hai biến k, v trong vòng lặp. Các phương án khác đều sai cú pháp unpack hoặc sai logic lấy dữ liệu.",
-  "hint": "Phương thức nào trả về cả khóa và giá trị cùng lúc?",
+  "explanation": "d.items() trả về các cặp (khóa, giá trị) dưới dạng tuple, cho phép giải nén (unpack) vào hai biến k và v.",
+  "hint": "Phương thức nào trả về cả 'item' gồm key và value?",
   "errorCategory": "method",
   "tags": [
    "dict-iteration"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "id 101\nname An"
+  "check": {
+   "code": "d = {\"id\": 101, \"name\": \"An\"}\nfor k, v in ___:\n    print(k, v)",
+   "expect": "id 101\nname An"
+  }
  },
  {
   "id": "T5-Q01",
@@ -6258,41 +6378,44 @@
   "topic": "T5",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra đúng kỳ vọng.",
-  "code": "a = [5, 2, 8]\nb = ___\nprint(b, a)",
+  "question": "Sử dụng hàm nào để tạo ra một danh sách mới đã sắp xếp mà không làm thay đổi danh sách gốc a?",
+  "code": "a = [5, 2, 8]\nb = ___(a)\nprint(b, a)  # [2, 5, 8] [5, 2, 8]",
   "options": [
-   "a.sort()",
-   "sorted(a)",
-   "a.sorted()",
-   "list(a.sort())"
+   "list.sort",
+   "a.sort",
+   "sort",
+   "sorted"
   ],
-  "answer": 1,
-  "explanation": "Hàm sorted(a) trả về một danh sách mới đã sắp xếp, trong khi a.sort() sắp xếp tại chỗ (in-place) và trả về None.",
-  "hint": "Cần một hàm trả về list mới mà không làm thay đổi list ban đầu.",
+  "answer": 3,
+  "explanation": "Hàm sorted() trả về một bản sao mới đã sắp xếp, trong khi a.sort() sắp xếp trực tiếp trên danh sách gốc và trả về None.",
+  "hint": "Hàm này nhận vào một iterable và trả về một list mới.",
   "errorCategory": "method",
   "tags": [
    "sorted-key"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[2, 5, 8] [5, 2, 8]"
+  "check": {
+   "code": "a = [5, 2, 8]\nb = ___(a)\nprint(b, a)  # [2, 5, 8] [5, 2, 8]",
+   "expect": "[2, 5, 8] [5, 2, 8]"
+  }
  },
  {
   "id": "T5-Q34",
   "topic": "T5",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để tìm người có số tiền lớn nhất.",
-  "code": "wallets = {'An': 50, 'Binh': 120, 'Chi': 80}\nrichest = max(wallets, key=___)\nprint(richest)",
+  "question": "Tìm người giàu nhất bằng cách so sánh giá trị trong dictionary thông qua tham số key.",
+  "code": "w = {'An': 50, 'Binh': 120}\nrichest = max(w, key=___)\nprint(richest)  # Binh",
   "options": [
-   "max(wallets.values())",
-   "wallets.values()",
-   "lambda k: wallets[k]",
-   "lambda k: k"
+   "max",
+   "w",
+   "w.values",
+   "w.get"
   ],
-  "answer": 2,
-  "explanation": "Khi duyệt dictionary, mặc định sẽ duyệt qua các key. Ta cần dùng key của hàm max để so sánh dựa trên giá trị (wallets[k]) thay vì so sánh tên.",
-  "hint": "Hàm max sẽ truyền từng key vào hàm lambda, ta cần trả về giá trị tương ứng của key đó.",
+  "answer": 3,
+  "explanation": "max(w) mặc định so sánh các key. Bằng cách truyền key=w.get, hàm max sẽ dùng giá trị của các key để so sánh và trả về key có giá trị lớn nhất.",
+  "hint": "Phương thức nào của dictionary giúp lấy giá trị khi biết khóa?",
   "errorCategory": "logic",
   "tags": [
    "lambda",
@@ -6300,79 +6423,91 @@
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "Binh"
+  "check": {
+   "code": "w = {'An': 50, 'Binh': 120}\nrichest = max(w, key=___)\nprint(richest)  # Binh",
+   "expect": "Binh"
+  }
  },
  {
   "id": "T5-Q36",
   "topic": "T5",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code thay thế cho dòng ___ để có kết quả tương đương.",
-  "code": "nums = [1, 2, 3]\n# Dòng gốc: sq = list(map(lambda x: x**2, nums))\nsq = ___\nprint(sq)",
+  "question": "Sử dụng List Comprehension để tạo danh sách bình phương các số trong nums.",
+  "code": "nums = [1, 2, 3]\nsq = [x**2 ___ x in nums]\nprint(sq)  # [1, 4, 9]",
   "options": [
-   "[x**2 for x in nums]",
-   "{x**2 for x in nums}",
-   "[lambda x: x**2 for x in nums]",
-   "map(lambda x: x**2, nums)"
+   "each",
+   "for",
+   "in",
+   "if"
   ],
-  "answer": 0,
-  "explanation": "List comprehension [x**2 for x in nums] là cách viết Pythonic tương đương với việc map một hàm lambda lên list và chuyển về list.",
-  "hint": "Cú pháp rút gọn để tạo list mới từ một list cũ trong Python là gì?",
+  "answer": 1,
+  "explanation": "Cú pháp chuẩn của list comprehension là [expression for item in iterable].",
+  "hint": "Từ khóa dùng để bắt đầu vòng lặp duyệt phần tử.",
   "errorCategory": "method",
   "tags": [
    "map-filter"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "[1, 4, 9]"
+  "check": {
+   "code": "nums = [1, 2, 3]\nsq = [x**2 ___ x in nums]\nprint(sq)  # [1, 4, 9]",
+   "expect": "[1, 4, 9]"
+  }
  },
  {
   "id": "T5-Q37",
   "topic": "T5",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn cách định nghĩa hàm để lời gọi hàm `power(5)` trả về 25.",
-  "code": "___ \n    return base ** exp\n\nprint(power(5))",
+  "question": "Định nghĩa tham số mặc định cho hàm power sao cho khi gọi power(5) sẽ tính 5 mũ 2.",
+  "code": "def power(base, ___):\n    return base ** exp\nprint(power(5))  # 25",
   "options": [
-   "def power(base, exp):",
-   "def power(base, exp=2):",
-   "def power(base=5, exp):",
-   "def power(exp=2, base):"
+   "*exp",
+   "exp=2",
+   "exp",
+   "exp: 2"
   ],
   "answer": 1,
-  "explanation": "Để gọi power(5) mà không bị lỗi, tham số thứ hai (exp) phải có giá trị mặc định là 2. Tham số có giá trị mặc định phải đứng sau.",
-  "hint": "Hàm cần một giá trị mặc định cho số mũ.",
+  "explanation": "Để gọi hàm với 1 đối số trong khi hàm cần 2, tham số thứ hai (exp) phải có giá trị mặc định.",
+  "hint": "Sử dụng dấu bằng để gán giá trị mặc định ngay trong định nghĩa hàm.",
   "errorCategory": "syntax",
   "tags": [
    "default-args"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "25"
+  "check": {
+   "code": "def power(base, ___):\n    return base ** exp\nprint(power(5))  # 25",
+   "expect": "25"
+  }
  },
  {
   "id": "T5-Q38",
   "topic": "T5",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để in ra tổng các số.",
-  "code": "def total(*args):\n    return sum(args)\n\ndata = [10, 20, 30]\nprint(___)",
+  "question": "Sử dụng toán tử nào để giải nén (unpack) danh sách data thành các đối số rời rạc cho hàm total?",
+  "code": "def total(*args): return sum(args)\ndata = [10, 20, 30]\nprint(total(___))  # 60",
   "options": [
-   "total(data)",
-   "total([10, 20, 30])",
-   "total(10, 20, 30, data)",
-   "total(*data)"
+   "*data",
+   "&data",
+   "data",
+   "**data"
   ],
-  "answer": 3,
-  "explanation": "Hàm total nhận *args (gom các đối số rời rạc thành tuple). Khi truyền một list, ta cần dùng toán tử * để giải nén (unpack) list đó thành các đối số rời rạc.",
-  "hint": "Nếu truyền trực tiếp list, args sẽ trở thành ([10, 20, 30],) và hàm sum sẽ lỗi.",
+  "answer": 0,
+  "explanation": "Toán tử * dùng để unpack một list/tuple thành các đối số vị trí khi gọi hàm. Nếu truyền trực tiếp 'data', args sẽ là ([10, 20, 30],) và sum() sẽ lỗi.",
+  "hint": "Ký hiệu này giống ký hiệu dùng để nhận tham số biến thiên trong định nghĩa hàm.",
   "errorCategory": "execution",
   "tags": [
    "args-kwargs"
   ],
   "source": "supplement",
   "reserve": false,
-  "expect": "60"
+  "check": {
+   "code": "def total(*args): return sum(args)\ndata = [10, 20, 30]\nprint(total(___))  # 60",
+   "expect": "60"
+  }
  },
  {
   "id": "T5-Q39",
@@ -6540,24 +6675,27 @@
   "topic": "T5",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để định nghĩa hàm có tham số mặc định hợp lệ.",
-  "code": "def get_price(___):\n    return amount * price\n\nprint(get_price(10))",
+  "question": "Điền tham số có giá trị mặc định sao cho đúng quy tắc cú pháp của Python.",
+  "code": "def get_price(amount, ___):\n    return amount * price\nprint(get_price(10))  # 1000",
   "options": [
-   "amount=10, price",
-   "amount, price=100",
-   "price=100, amount",
-   "*args, amount=10"
+   "price",
+   "*price",
+   "price=100",
+   "**price"
   ],
-  "answer": 1,
-  "explanation": "Trong Python, các tham số có giá trị mặc định phải luôn nằm sau các tham số không có giá trị mặc định (non-default arguments follow default arguments error).",
-  "hint": "Thứ tự tham số: Tham số thường trước, tham số có giá trị mặc định sau.",
+  "answer": 2,
+  "explanation": "Trong Python, các tham số có giá trị mặc định phải nằm sau các tham số không có giá trị mặc định.",
+  "hint": "Tham số đứng sau thường là tham số có giá trị định sẵn.",
   "errorCategory": "syntax",
   "tags": [
    "default-args"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "1000"
+  "check": {
+   "code": "def get_price(amount, ___):\n    return amount * price\nprint(get_price(10))  # 1000",
+   "expect": "1000"
+  }
  },
  {
   "id": "T5-Q47",
@@ -6586,50 +6724,56 @@
  {
   "id": "T5-Q50",
   "topic": "T5",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để lấy các số lẻ từ danh sách và nhân chúng với 10.",
-  "code": "vals = [1, 2, 3, 4]\nres = ___\nprint(list(res))",
+  "question": "Điền từ khóa để lọc các số lẻ từ danh sách trước khi nhân chúng với 10.",
+  "code": "vals = [1, 2, 3, 4]\nres = map(lambda x: x*10, ___(lambda x: x%2!=0, vals))\nprint(list(res))  # [10, 30]",
   "options": [
-   "map(lambda x: x*10, filter(lambda x: x%2!=0, vals))",
-   "map(lambda x: x%2!=0, filter(lambda x: x*10, vals))",
-   "filter(lambda x: x*10, map(lambda x: x%2!=0, vals))",
-   "[x*10 if x%2!=0 for x in vals]"
+   "where",
+   "map",
+   "filter",
+   "select"
   ],
-  "answer": 0,
-  "explanation": "Cần lọc (filter) các số lẻ trước (1, 3), sau đó mới áp dụng phép nhân (map) lên các số đã lọc để có (10, 30).",
-  "hint": "Thứ tự đúng: Lọc điều kiện trước, biến đổi giá trị sau.",
+  "answer": 2,
+  "explanation": "Hàm filter(hàm_điều_kiện, iterable) được dùng để lọc các phần tử thỏa mãn điều kiện. Ở đây ta cần lọc số lẻ trước khi map chuyển đổi giá trị.",
+  "hint": "Hàm nào trong Python dùng để giữ lại các phần tử thỏa mãn một điều kiện lambda?",
   "errorCategory": "logic",
   "tags": [
    "map-filter"
   ],
   "source": "supplement",
   "reserve": true,
-  "expect": "[10, 30]"
+  "check": {
+   "code": "vals = [1, 2, 3, 4]\nres = map(lambda x: x*10, ___(lambda x: x%2!=0, vals))\nprint(list(res))  # [10, 30]",
+   "expect": "[10, 30]"
+  }
  },
  {
   "id": "T5-Q51",
   "topic": "T5",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `nums.sort(key=lambda x: abs(x))`. Đoạn nào thay thế được dòng đó mà kết quả không đổi?",
-  "code": "nums = [-5, 2, -1, 4]\n___\nprint(nums)",
+  "question": "Điền tên hàm để sắp xếp danh sách theo giá trị tuyệt đối.",
+  "code": "nums = [-5, 2, -1, 4]\nnums.sort(key=___)\nprint(nums)  # [-1, 2, 4, -5]",
   "options": [
-   "nums = sorted(abs(nums))",
-   "nums.sort(key=abs)",
-   "nums.sort(abs)",
-   "nums = nums.sort(key=abs)"
+   "abs",
+   "fabs",
+   "lambda x: x",
+   "absolute"
   ],
-  "answer": 1,
-  "explanation": "Hàm abs là hàm có sẵn trả về giá trị tuyệt đối. 'key=abs' tương đương với 'key=lambda x: abs(x)'. Phương án 'nums = nums.sort()' sai vì sort() trả về None.",
-  "hint": "Có thể dùng tên hàm trực tiếp làm key nếu hàm đó nhận vào một đối số.",
+  "answer": 0,
+  "explanation": "Hàm abs trả về giá trị tuyệt đối. Khi truyền vào key của sort, nó sẽ dùng kết quả của abs(x) để so sánh các phần tử.",
+  "hint": "Sử dụng hàm có sẵn của Python để lấy giá trị không âm của một số.",
   "errorCategory": "method",
   "tags": [
    "sorted-key"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "[-1, 2, 4, -5]"
+  "check": {
+   "code": "nums = [-5, 2, -1, 4]\nnums.sort(key=___)\nprint(nums)  # [-1, 2, 4, -5]",
+   "expect": "[-1, 2, 4, -5]"
+  }
  },
  {
   "id": "T6-Q01",
@@ -7337,26 +7481,29 @@
  {
   "id": "T6-Q33",
   "topic": "T6",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để in dictionary dưới dạng chuỗi JSON có thụt đầu dòng 4 khoảng trắng.",
-  "code": "import json\nstudent = {\"name\": \"Nam\", \"age\": 20}\njson_str = ___\nprint(json_str)",
+  "question": "Lệnh nào chuyển dictionary thành chuỗi (string) định dạng JSON?",
+  "code": "import json\nstudent = {\"name\": \"Nam\", \"age\": 20}\njson_str = json.___(student, indent=4)\nprint(type(json_str))  # <class 'str'>",
   "options": [
-   "json.loads(student, indent=4)",
-   "json.dumps(student, indent=4)",
-   "str(student)",
-   "json.dump(student, indent=4)"
+   "loads",
+   "dumps",
+   "encode",
+   "dump"
   ],
   "answer": 1,
-  "explanation": "json.dumps() (có 's') chuyển object thành chuỗi JSON. Tham số indent=4 quy định việc thụt đầu dòng để dễ đọc. json.dump() dùng để ghi thẳng vào file.",
-  "hint": "Phân biệt giữa dumps (to string) và dump (to file).",
+  "explanation": "json.dumps() (có 's' là viết tắt của string) dùng để chuyển đối tượng Python thành chuỗi JSON.",
+  "hint": "Phân biệt giữa việc ghi vào file (dump) và tạo ra một chuỗi (dumps).",
   "errorCategory": "method",
   "tags": [
    "json"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "{\n    \"name\": \"Nam\",\n    \"age\": 20\n}"
+  "check": {
+   "code": "import json\nstudent = {\"name\": \"Nam\", \"age\": 20}\njson_str = json.___(student, indent=4)\nprint(type(json_str))  # <class 'str'>",
+   "expect": "<class 'str'>"
+  }
  },
  {
   "id": "T6-Q34",
@@ -7604,50 +7751,56 @@
  {
   "id": "T6-Q46",
   "topic": "T6",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để chương trình in ra tổng số dòng của file (giả sử file có nội dung).",
-  "code": "f = [\"L1\\n\", \"L2\\n\", \"L3\\n\"]\n# f mo phong file object\ncount = ___\nprint(count)",
+  "question": "Điền lệnh để đếm số dòng trong danh sách 'f' (mô phỏng các dòng đọc từ file).",
+  "code": "f = [\"Line 1\\n\", \"Line 2\\n\", \"Line 3\\n\"]\ncount = ___\nprint(count)  # 3",
   "options": [
-   "f.readlines()",
    "f.count()",
    "len(f)",
-   "len(f.read())"
+   "count(f)",
+   "f.size()"
   ],
-  "answer": 2,
-  "explanation": "Trong Python, một file object là một iterable chứa các dòng. len() của một list các dòng (hoặc đếm vòng lặp) sẽ cho số dòng.",
-  "hint": "Duyệt qua file object tương đương với duyệt qua danh sách các dòng.",
+  "answer": 1,
+  "explanation": "Vì file object khi đọc thành list hoặc bản thân nó là một iterable các dòng, hàm len() sẽ trả về số lượng dòng đó.",
+  "hint": "Dùng hàm cơ bản để đo độ dài của một danh sách (list).",
   "errorCategory": "method",
   "tags": [
    "file-read-methods"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "3"
+  "check": {
+   "code": "f = [\"Line 1\\n\", \"Line 2\\n\", \"Line 3\\n\"]\ncount = ___\nprint(count)  # 3",
+   "expect": "3"
+  }
  },
  {
   "id": "T6-Q47",
   "topic": "T6",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Dòng ___ ban đầu là `f.write(json.dumps(info))`. Cách nào sau đây thay thế dòng đó mà kết quả ghi vào file tương đương?",
-  "code": "import json\ninfo = {\"name\": \"Nam\", \"age\": 20}\nwith open(\"data.json\", \"w\") as f:\n    ___",
+  "question": "Lệnh nào ghi trực tiếp đối tượng Python vào file dưới dạng JSON?",
+  "code": "import json\ninfo = {\"id\": 1}\nwith open(\"data.json\", \"w\") as f:\n    json.___(info, f)",
   "options": [
-   "json.dumps(info, f)",
-   "json.dump(info, f)",
-   "f.write(json.load(info))",
-   "f.json(info)"
+   "write",
+   "put",
+   "dump",
+   "dumps"
   ],
-  "answer": 1,
-  "explanation": "json.dump(obj, fp) ghi trực tiếp đối tượng Python vào file object. json.dumps(obj) trả về chuỗi JSON.",
-  "hint": "Phân biệt giữa dump (ghi file) và dumps (trả về chuỗi).",
+  "answer": 2,
+  "explanation": "json.dump() (không có 's') dùng để ghi trực tiếp dữ liệu vào một file object.",
+  "hint": "Hàm này nhận 2 đối số: đối tượng dữ liệu và đối tượng file.",
   "errorCategory": "method",
   "tags": [
    "json"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": ""
+  "check": {
+   "code": "import json\nimport os\ninfo = {\"id\": 1}\nwith open(\"data.json\", \"w\") as f:\n    json.___(info, f)\nwith open(\"data.json\", \"r\") as f: print(f.read())\nos.remove(\"data.json\")",
+   "expect": "{\"id\": 1}"
+  }
  },
  {
   "id": "T7-Q01",
@@ -8372,26 +8525,29 @@
  {
   "id": "T7-Q35",
   "topic": "T7",
-  "difficulty": 2,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra: Yes.",
-  "code": "class Animal: pass\nclass Dog(Animal): pass\nd = Dog()\nif ___:\n    print(\"Yes\")",
+  "question": "Hàm nào kiểm tra một đối tượng 'd' có thuộc lớp 'Animal' hay không?",
+  "code": "class Animal: pass\nclass Dog(Animal): pass\nd = Dog()\nif ___(d, Animal):\n    print(\"Yes\")",
   "options": [
-   "d == Animal",
-   "isinstance(d, Animal)",
-   "isinstance(Animal, d)",
-   "type(d) == Animal"
+   "isinstance",
+   "type",
+   "issubclass",
+   "checktype"
   ],
-  "answer": 1,
-  "explanation": "Hàm isinstance(obj, Class) kiểm tra xem một đối tượng có phải là thực thể của lớp đó hoặc lớp con của nó hay không. type(d) == Animal sẽ trả về False vì d thuộc lớp Dog.",
-  "hint": "Hàm nào kiểm tra quan hệ giữa đối tượng và lớp (bao gồm cả kế thừa)?",
+  "answer": 0,
+  "explanation": "isinstance(obj, Class) kiểm tra xem obj có phải thực thể của Class hoặc các lớp con của nó hay không.",
+  "hint": "Hàm này thường dùng để kiểm tra kiểu dữ liệu của đối tượng trong lập trình hướng đối tượng.",
   "errorCategory": "concept",
   "tags": [
    "inheritance-super"
   ],
   "source": "supplement",
   "reserve": true,
-  "expect": "Yes"
+  "check": {
+   "code": "class Animal: pass\nclass Dog(Animal): pass\nd = Dog()\nif ___(d, Animal):\n    print(\"Yes\")",
+   "expect": "Yes"
+  }
  },
  {
   "id": "T7-Q37",
@@ -8560,72 +8716,81 @@
   "topic": "T7",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để chương trình khởi tạo thành công thuộc tính 'brand' cho đối tượng.",
-  "code": "class Car:\n    ___\n        self.brand = brand\n\nc = Car(\"Toyota\")\nprint(c.brand)",
+  "question": "Điền tên phương thức đặc biệt dùng để khởi tạo đối tượng trong Python.",
+  "code": "class Car:\n    def ___(self, brand):\n        self.brand = brand\n\nc = Car(\"Toyota\")\nprint(c.brand)",
   "options": [
-   "def __init__(brand):",
-   "def create(self, brand):",
-   "def Car(self, brand):",
-   "def __init__(self, brand):"
+   "Car",
+   "__init__",
+   "constructor",
+   "__init__self"
   ],
-  "answer": 3,
-  "explanation": "Phương thức khởi tạo trong Python phải tên là __init__ và tham số đầu tiên phải là self để gán giá trị cho thực thể hiện tại.",
-  "hint": "Tên phương thức khởi tạo chuẩn trong Python là gì?",
+  "answer": 1,
+  "explanation": "Trong Python, phương thức khởi tạo (constructor) luôn phải có tên chính xác là __init__.",
+  "hint": "Tên phương thức này bắt đầu và kết thúc bằng hai dấu gạch dưới liên tiếp.",
   "errorCategory": "syntax",
   "tags": [
    "class-init"
   ],
   "source": "textbook",
   "reserve": true,
-  "expect": "Toyota"
+  "check": {
+   "code": "class Car:\n    def ___(self, brand):\n        self.brand = brand\n\nc = Car(\"Toyota\")\nprint(c.brand)",
+   "expect": "Toyota"
+  }
  },
  {
   "id": "T7-Q46",
   "topic": "T7",
   "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để danh sách sinh viên được sắp xếp giảm dần theo GPA.",
-  "code": "class Student:\n    def __init__(self, name, gpa): \n        self.name = name; self.gpa = gpa\nss = [Student(\"A\", 3.2), Student(\"B\", 3.8)]\nss.sort(key=___, reverse=True)\nprint(ss[0].name)",
+  "question": "Điền lambda để sắp xếp danh sách sinh viên theo thuộc tính gpa.",
+  "code": "class Student:\n    def __init__(self, gpa): self.gpa = gpa\nss = [Student(3.0), Student(4.0)]\nss.sort(key=___, reverse=True)\nprint(ss[0].gpa)  # 4.0",
   "options": [
    "gpa",
-   "lambda s: s[1]",
+   "s.gpa",
    "lambda s: gpa",
    "lambda s: s.gpa"
   ],
   "answer": 3,
-  "explanation": "Hàm sort yêu cầu một khóa (key) để so sánh. Vì ss chứa các đối tượng Student, ta dùng lambda để lấy thuộc tính gpa của từng đối tượng s.",
-  "hint": "Truy cập thuộc tính gpa của tham số s trong hàm lambda.",
+  "explanation": "Tham số key yêu cầu một hàm nhận vào phần tử (s) và trả về giá trị dùng để so sánh (s.gpa).",
+  "hint": "Cần một hàm ẩn danh (lambda) lấy ra thuộc tính gpa từ đối tượng sinh viên.",
   "errorCategory": "method",
   "tags": [
    "sort-filter-objects"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "B"
+  "check": {
+   "code": "class Student:\n    def __init__(self, gpa): self.gpa = gpa\nss = [Student(3.0), Student(4.0)]\nss.sort(key=___, reverse=True)\nprint(ss[0].gpa)  # 4.0",
+   "expect": "4.0"
+  }
  },
  {
   "id": "T7-Q47",
   "topic": "T7",
-  "difficulty": 3,
+  "difficulty": 2,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào ___ để in ra tổng giá trị của các món hàng có giá (price) lớn hơn 50.",
-  "code": "class Item:\n    def __init__(self, p): self.price = p\ncart = [Item(40), Item(60), Item(70)]\ntotal = ___\nprint(total)",
+  "question": "Điền điều kiện để tính tổng giá trị các món hàng có giá lớn hơn 50.",
+  "code": "class Item:\n    def __init__(self, p): self.price = p\ncart = [Item(40), Item(60), Item(70)]\ntotal = sum(i.price for i in cart if ___)\nprint(total)  # 130",
   "options": [
-   "sum(cart.price if price > 50)",
-   "sum(price for price in cart if price > 50)",
-   "sum(i.price for i in cart if i.price > 50)",
-   "sum(i for i in cart if i.price > 50)"
+   "i > 50",
+   "i.price > 50",
+   "Item.price > 50",
+   "price > 50"
   ],
-  "answer": 2,
-  "explanation": "Ta cần duyệt qua từng đối tượng 'i' trong 'cart', kiểm tra 'i.price > 50', và lấy ra giá trị 'i.price' để đưa vào hàm sum.",
-  "hint": "Sử dụng generator expression để lọc và trích xuất thuộc tính giá từ các đối tượng.",
+  "answer": 1,
+  "explanation": "Trong generator expression, 'i' đại diện cho từng đối tượng Item trong cart, nên ta phải truy cập thuộc tính qua 'i.price'.",
+  "hint": "Bạn đang duyệt qua từng đối tượng 'i', hãy kiểm tra giá của nó.",
   "errorCategory": "logic",
   "tags": [
    "list-of-objects"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": 130
+  "check": {
+   "code": "class Item:\n    def __init__(self, p): self.price = p\ncart = [Item(40), Item(60), Item(70)]\ntotal = sum(i.price for i in cart if ___)\nprint(total)  # 130",
+   "expect": "130"
+  }
  },
  {
   "id": "T7-Q48",
@@ -9352,48 +9517,54 @@
   "topic": "T8",
   "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để chương trình in ra kết quả mong muốn.",
-  "code": "import math\nprint(___(64))",
+  "question": "Điền tên hàm trong thư viện math để tính căn bậc hai của một số.",
+  "code": "import math\nres = math.___(100)\nprint(res)  # 10.0",
   "options": [
-   "math.square",
-   "math.sqrt",
-   "math.pow",
-   "sqrt"
+   "sqrt",
+   "root",
+   "sqr",
+   "square"
   ],
-  "answer": 1,
-  "explanation": "Hàm tính căn bậc hai trong module math là sqrt(). math.pow cần 2 tham số. math.square không tồn tại.",
-  "hint": "Hàm nào dùng để tính Square Root?",
+  "answer": 0,
+  "explanation": "math.sqrt(x) là hàm tiêu chuẩn trong Python để tính Square Root (căn bậc hai).",
+  "hint": "Viết tắt của từ 'Square Root'.",
   "errorCategory": "syntax",
   "tags": [
    "math-module"
   ],
   "source": "textbook",
   "reserve": false,
-  "expect": "8.0"
+  "check": {
+   "code": "import math\nres = math.___(100)\nprint(res)  # 10.0",
+   "expect": "10.0"
+  }
  },
  {
   "id": "T8-Q34",
   "topic": "T8",
-  "difficulty": 3,
+  "difficulty": 1,
   "type": "replace",
-  "question": "Chọn đoạn code điền vào chỗ ___ để tính tuổi dựa trên năm hiện tại.",
-  "code": "from datetime import date\nbirth_year = 2000\nage = ___ - birth_year\nprint(age > 20)",
+  "question": "Phương thức nào của lớp date trả về ngày hiện tại?",
+  "code": "from datetime import date\ntoday_date = date.___()\nprint(type(today_date))  # <class 'datetime.date'>",
   "options": [
-   "date.year",
-   "date.today().year",
-   "datetime.now().year",
-   "date.today"
+   "get_date",
+   "now",
+   "current",
+   "today"
   ],
-  "answer": 1,
-  "explanation": "Để lấy năm hiện tại, ta dùng date.today() để lấy đối tượng ngày hôm nay, sau đó truy cập thuộc tính .year. Lưu ý ta chỉ import 'date', không import 'datetime'.",
-  "hint": "Cần lấy đối tượng ngày hiện tại trước khi lấy thuộc tính năm.",
+  "answer": 3,
+  "explanation": "Trong module datetime, lớp date có phương thức .today() để lấy ngày hiện tại của hệ thống.",
+  "hint": "Từ tiếng Anh có nghĩa là 'hôm nay'.",
   "errorCategory": "implementation",
   "tags": [
    "datetime"
   ],
   "source": "exam",
   "reserve": false,
-  "expect": "True"
+  "check": {
+   "code": "from datetime import date\ntoday_date = date.___()\nprint(type(today_date))  # <class 'datetime.date'>",
+   "expect": "<class 'datetime.date'>"
+  }
  },
  {
   "id": "DM-01",

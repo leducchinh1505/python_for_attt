@@ -818,9 +818,13 @@ const MOCK_MIX={T1:10,T2:10,T3:10,T4:10,T5:5,T6:3,T7:2,T8:0};
 const DEMO_IDS=MCQ.filter(q=>q.demo).map(q=>q.id);
 function buildMock(demo){
   const st=S.settings,nM=st.mockMcq,nC=st.mockCode;
-  const pool=MCQ.filter(q=>EXAM_TYPES.includes(q.type)&&!q.demo);
+  // Vừa sức đề thật: đề minh họa không có câu mức khó và code hầu hết không quá 6 dòng.
+  const pool=MCQ.filter(q=>EXAM_TYPES.includes(q.type)&&!q.demo&&q.difficulty<=2&&(q.code||'').split('\n').filter(l=>l.trim()).length<=6);
   const pick=[],used=new Set();
-  const take=(ids,n)=>{const c=shuffle(pool.filter(q=>ids.includes(q.topic)&&!used.has(q.id))).sort((a,b)=>(isSeen(a)-isSeen(b))||(a.reserve-b.reserve));for(const q of c.slice(0,n)){pick.push(q.id);used.add(q.id)}};
+  // Đề minh họa có khoảng 1/4 là câu điền chỗ trống; giữ đúng tỉ lệ đó.
+  let fillLeft=Math.round(nM*0.25);
+  const take=(ids,n)=>{const c=shuffle(pool.filter(q=>ids.includes(q.topic)&&!used.has(q.id))).sort((a,b)=>(isSeen(a)-isSeen(b))||(a.reserve-b.reserve));
+    for(const q of c){if(n<=0)break;if(q.type==='replace'){if(fillLeft<=0)continue;fillLeft--}pick.push(q.id);used.add(q.id);n--}};
   const tot=Object.values(MOCK_MIX).reduce((a,b)=>a+b,0);
   for(const [t,k] of Object.entries(MOCK_MIX))take([t],Math.floor(k*nM/tot));
   take(TOPICS.map(t=>t.id),nM-pick.length);
